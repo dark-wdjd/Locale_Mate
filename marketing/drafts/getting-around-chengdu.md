@@ -8,7 +8,7 @@ category: Trip planning
 coverImageUrl: /images/chengdu-metro-train.webp
 targetQuery: getting around chengdu / chengdu metro foreigners / didi chengdu / chengdu airport to city
 relatedArticles: [chengdu-travel-guide, first-48-hours-in-chengdu, chengdu-panda-base-guide]
-status: DRAFT 2026-11-28 (awaiting owner review)
+status: published 2026-11-28
 lastChecked: 2026-11-28
 ---
 

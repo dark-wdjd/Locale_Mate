@@ -8,7 +8,7 @@ category: Guide matching
 coverImageUrl: /images/chengdu-kuanzhai-alley.webp
 targetQuery: english speaking guide chengdu price / chengdu travel service price / chengdu charter car price / chengdu private day tour price / chengdu private tour guide cost / how much is a tour guide in china
 relatedArticles: [how-to-hire-english-speaking-guide-chengdu, chengdu-travel-guide, chengdu-panda-base-guide, sanxingdui-from-chengdu]
-status: published 2026-11-12; revision DRAFT 2026-11-28 (awaiting owner review)
+status: published 2026-11-12; revised 2026-11-28 (charter cars, day tours, travel agencies)
 lastChecked: 2026-11-28
 ---
 

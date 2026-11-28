@@ -53,7 +53,7 @@ The ginkgo is Chengdu's city tree, and for a few weeks the streets and temples t
 
 ![Yellow wintersweet blossom on a bare branch in Chengdu's Culture Park](/images/chengdu-winter-wintersweet.webp)
 
-*Wintersweet flowering in Chengdu's Culture Park. Photo: [阿橋 HQ](https://commons.wikimedia.org/wiki/File:%E8%A0%9F%E6%A2%85_Chimonanthus_praecox_-%E6%88%90%E9%83%BD%E6%96%87%E5%8C%96%E5%85%AC%E5%9C%92_Chengdu,_China-_(9216102518).jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via Wikimedia Commons.*
+*Wintersweet flowering in Chengdu's Culture Park. Photo: [阿橋 HQ](https://commons.wikimedia.org/wiki/File:%E8%A0%9F%E6%A2%85_Chimonanthus_praecox_-%E6%88%90%E9%83%BD%E6%96%87%E5%8C%96%E5%85%AC%E5%9C%92_Chengdu,_China-_%289216102518%29.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), via Wikimedia Commons.*
 
 Fragrant yellow **wintersweet** flowers from about late December, and **plum blossoms** follow from late January into February. Du Fu Thatched Cottage and Huanhuaxi Park next to it are among the best places to see them.
 

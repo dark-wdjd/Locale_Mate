@@ -61,7 +61,7 @@ Tea culture is a big part of daily life here. Our guide to [tea, food and neighb
 
 ## Getting around and paying
 
-- **Metro:** Chengdu's metro is extensive, cheap and signposted in English. It's the easiest way to cross the city.
+- **Metro:** Chengdu's metro is extensive, cheap and signposted in English. It's the easiest way to cross the city. Our [guide to getting around Chengdu](/blog/getting-around-chengdu) explains how to pay with a foreign card, DiDi, taxis, bikes and both airports.
 - **Taxis and ride-hailing:** DiDi is widely used. Keep your destination written in Chinese on your phone to show drivers.
 - **Paying:** Alipay and WeChat Pay are used almost everywhere, and both let international visitors link a foreign Visa or Mastercard. Set them up before you arrive, and carry some cash as a backup. A small fee may apply to larger foreign-card payments.
 - **Booking attractions:** many sites, including the Panda Base and Sanxingdui, require advance, real-name booking with your passport, and you'll need the original passport at the gate.
