@@ -2,7 +2,8 @@ import type { Express, NextFunction, Request, Response } from "express";
 import { marked } from "marked";
 import { translations } from "../../client/src/lib/translations";
 import { forGuides } from "../../client/src/lib/forGuidesContent";
-import { getBlogPostBySlug, getGuideBySlug, listBlogPosts, listGuides } from "../db";
+import { TOPICS, topicByTag, topicPath, topicsForTags } from "../../client/src/lib/topics";
+import { getBlogPostBySlug, getGuideBySlug, getTopicPage, listBlogPosts, listGuides } from "../db";
 
 // Public origin used for canonical URLs, the sitemap and robots.txt.
 // Set SITE_URL (e.g. https://meetchengdu.com) in Render once the custom domain is live.
@@ -51,7 +52,7 @@ async function homeSectionsBody() {
     ["sichuan-opera", "home.interest.opera"],
     ["western-sichuan", "home.interest.west"],
   ]
-    .map(([tag, key]) => `<li>${link(`/guides?tag=${tag}`, en(`${key}.title`))}: ${escapeHtml(en(`${key}.copy`))}</li>`)
+    .map(([tag, key]) => `<li>${link(topicByTag(tag) ? topicPath(topicByTag(tag)!) : `/guides?tag=${tag}`, en(`${key}.title`))}: ${escapeHtml(en(`${key}.copy`))}</li>`)
     .join("");
   return [
     `<p>${link("/guides", en("home.findGuide"))} · ${link("/about", en("home.seeMethod"))}</p>`,
@@ -136,6 +137,39 @@ async function resolvePage(pathname: string): Promise<ResolvedPage> {
     return ok({ title: en("claim.metaTitle"), description: en("claim.metaDescription"), body: page(en("claim.metaTitle"), en("claim.metaDescription")) });
   }
 
+  const topicMatch = pathname.match(/^\/guides\/topic\/([^/]+)$/);
+  if (topicMatch) {
+    const slug = topicMatch[1];
+    if (slug !== slug.toLowerCase()) return { status: 301, location: `/guides/topic/${slug.toLowerCase()}` };
+    const topicPage = await getTopicPage(slug);
+    if (!topicPage) return { status: 404 };
+    const { topic } = topicPage;
+    const guideItems = topicPage.guides.map(guide => `<li>${link(`/guides/${guide.slug}`, guideName(guide))}: ${escapeHtml(guide.shortBio)}</li>`).join("");
+    const articleItems = topicPage.articles.map(article => `<li>${link(`/blog/${article.slug}`, article.title)}</li>`).join("");
+    const faq = topic.faq.map(item => `<h3>${escapeHtml(item.q)}</h3><p>${escapeHtml(item.a)}</p>`).join("");
+    const others = TOPICS.filter(other => other.slug !== topic.slug).map(other => link(topicPath(other), other.label)).join(" · ");
+    return ok({
+      title: topic.metaTitle,
+      description: topic.metaDescription,
+      body: page(
+        topic.metaTitle,
+        topic.intro[0],
+        `${topic.intro.slice(1).map(paragraph => `<p>${escapeHtml(paragraph)}</p>`).join("")}<h2>Guides (${topicPage.guides.length})</h2><ul>${guideItems}</ul>${articleItems ? `<h2>Related reading</h2><ul>${articleItems}</ul>` : ""}${faq ? `<h2>Common questions</h2>${faq}` : ""}<p>More topics: ${others}</p>`,
+      ),
+      jsonLd: {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        name: topic.metaTitle,
+        description: topic.metaDescription,
+        url: `${SITE_URL}${topicPath(topic)}`,
+        mainEntity: {
+          "@type": "ItemList",
+          itemListElement: topicPage.guides.map((guide, index) => ({ "@type": "ListItem", position: index + 1, url: `${SITE_URL}/guides/${guide.slug}`, name: guideName(guide) })),
+        },
+      },
+    });
+  }
+
   const guideMatch = pathname.match(/^\/guides\/([^/]+)$/);
   if (guideMatch) {
     const slug = guideMatch[1];
@@ -158,6 +192,11 @@ async function resolvePage(pathname: string): Promise<ResolvedPage> {
     const articles = guide.relatedArticles.length
       ? `<h2>${escapeHtml(en("guide.mentionedIn"))}</h2><ul>${guide.relatedArticles.map(article => `<li>${link(`/blog/${article.slug}`, article.title)}</li>`).join("")}</ul>`
       : "";
+    const reading = guide.relatedReading.length
+      ? `<h2>${escapeHtml(en("guide.relatedReading"))}</h2><ul>${guide.relatedReading.map(article => `<li>${link(`/blog/${article.slug}`, article.title)}</li>`).join("")}</ul>`
+      : "";
+    const guideTopics = topicsForTags(guide.tags.map(tag => tag.slug));
+    const topicLinks = guideTopics.length ? `<p>${escapeHtml(en("guide.topics"))}: ${guideTopics.map(topic => link(topicPath(topic), topic.label)).join(" · ")}</p>` : "";
     return ok({
       title: guide.seoTitle || guide.displayName,
       description: guide.shortBio,
@@ -165,7 +204,7 @@ async function resolvePage(pathname: string): Promise<ResolvedPage> {
       body: page(
         guideName(guide),
         guide.shortBio,
-        `${guide.englishName && guide.englishName !== guide.displayName ? `<p>Xiaohongshu account: ${escapeHtml(guide.displayName)}</p>` : ""}<p>${escapeHtml(guide.longBio ?? "")}</p><p>${escapeHtml(facts.join(" · "))}</p><h2>Public sources</h2><ul>${sources}</ul>${similar}${articles}<p>${escapeHtml(en("guide.disclaimer"))}</p>`,
+        `${guide.englishName && guide.englishName !== guide.displayName ? `<p>Xiaohongshu account: ${escapeHtml(guide.displayName)}</p>` : ""}<p>${escapeHtml(guide.longBio ?? "")}</p><p>${escapeHtml(facts.join(" · "))}</p><h2>Public sources</h2><ul>${sources}</ul>${similar}${articles}${reading}${topicLinks}<p>${escapeHtml(en("guide.disclaimer"))}</p>`,
       ),
       jsonLd: {
         "@context": "https://schema.org",
@@ -194,7 +233,15 @@ async function resolvePage(pathname: string): Promise<ResolvedPage> {
       description: post.seoDescription ?? post.excerpt ?? "",
       image: post.coverImageUrl,
       type: "article",
-      body: page(post.title, post.excerpt ?? "", `<article>${bodyHtml}</article>`),
+      body: page(
+        post.title,
+        post.excerpt ?? "",
+        `<article>${bodyHtml}</article>${
+          post.topic && post.topicGuides.length
+            ? `<aside><h2>${escapeHtml(post.topic.cardTitle)}</h2><ul>${post.topicGuides.map(guide => `<li>${link(`/guides/${guide.slug}`, guideName(guide))}: ${escapeHtml(guide.shortBio)}</li>`).join("")}</ul><p>${link(topicPath(post.topic), `See all ${post.topicGuideCount} ${post.topic.label.toLowerCase()}`)}</p></aside>`
+            : ""
+        }`,
+      ),
       jsonLd: {
         "@context": "https://schema.org",
         "@type": "BlogPosting",

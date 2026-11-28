@@ -18,6 +18,7 @@ import {
   GuideDetailPage,
   GuidesDirectoryPage,
   HomePage,
+  TopicPage,
 } from "@/pages/PublicPages";
 import { Route, Switch } from "wouter";
 import ErrorBoundary from "./components/ErrorBoundary";
@@ -28,6 +29,7 @@ function Router() {
     <Switch>
       <Route path="/" component={HomePage} />
       <Route path="/guides" component={GuidesDirectoryPage} />
+      <Route path="/guides/topic/:slug" component={TopicPage} />
       <Route path="/guides/:slug" component={GuideDetailPage} />
       <Route path="/blog" component={BlogIndexPage} />
       <Route path="/blog/:slug" component={BlogArticlePage} />

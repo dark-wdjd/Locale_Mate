@@ -31,6 +31,7 @@ import {
   users,
 } from "../drizzle/schema";
 import { ENV } from "./_core/env";
+import { ARTICLE_TOPIC, readingSlugsForTags, topicBySlug } from "../client/src/lib/topics";
 
 let _db: ReturnType<typeof drizzle> | null = null;
 
@@ -206,6 +207,36 @@ async function getRelatedArticlesForGuide(guideId: number) {
     .orderBy(asc(blogGuideLinks.sortOrder));
 }
 
+// Published posts for the given slugs, in the given order (missing/unpublished ones are skipped).
+async function getPublishedPostCardsBySlugs(slugs: string[]) {
+  if (!slugs.length) return [];
+  const db = await requireDb();
+  const rows = await db
+    .select({ id: blogPosts.id, slug: blogPosts.slug, title: blogPosts.title, excerpt: blogPosts.excerpt, coverImageUrl: blogPosts.coverImageUrl })
+    .from(blogPosts)
+    .where(and(inArray(blogPosts.slug, slugs), eq(blogPosts.status, "published")));
+  return slugs.map(slug => rows.find(row => row.slug === slug)).filter((row): row is (typeof rows)[number] => Boolean(row));
+}
+
+async function countGuidesWithTag(tagSlug: string) {
+  const db = await requireDb();
+  const rows = await db
+    .select({ value: count() })
+    .from(guideTagLinks)
+    .innerJoin(tags, eq(tags.id, guideTagLinks.tagId))
+    .innerJoin(guides, eq(guides.id, guideTagLinks.guideId))
+    .where(and(eq(tags.slug, tagSlug), or(eq(guides.status, "active"), eq(guides.status, "unclaimed"))));
+  return Number(rows[0]?.value ?? 0);
+}
+
+// A topic landing page: its guides (all of them) and related reading.
+export async function getTopicPage(slug: string) {
+  const topic = topicBySlug(slug);
+  if (!topic) return undefined;
+  const [topicGuides, articles] = await Promise.all([listGuides({ tagSlug: topic.tag, limit: 100, offset: 0 }), getPublishedPostCardsBySlugs(topic.articleSlugs)]);
+  return { topic, guides: topicGuides, articles };
+}
+
 export async function getGuideBySlug(slug: string, includeRemoved = false) {
   const db = await requireDb();
   const filters = [eq(guides.slug, slug)];
@@ -214,11 +245,14 @@ export async function getGuideBySlug(slug: string, includeRemoved = false) {
   const hydrated = await hydrateGuides(rows);
   const guide = hydrated[0];
   if (!guide) return guide;
-  const [similarGuides, relatedArticles] = await Promise.all([
+  const [similarGuides, relatedArticles, readingCandidates] = await Promise.all([
     getSimilarGuides(guide.id, guide.tags.map(tag => tag.id)),
     getRelatedArticlesForGuide(guide.id),
+    getPublishedPostCardsBySlugs(readingSlugsForTags(guide.tags.map(tag => tag.slug), 4)),
   ]);
-  return { ...guide, similarGuides, relatedArticles };
+  // Topic-based reading, minus articles that already mention this guide by name.
+  const relatedReading = readingCandidates.filter(post => !relatedArticles.some(article => article.id === post.id)).slice(0, 3);
+  return { ...guide, similarGuides, relatedArticles, relatedReading };
 }
 
 export async function getGuideById(id: number) {
@@ -334,9 +368,23 @@ export async function getBlogPostBySlug(slug: string, publishedOnly = true) {
     .where(and(eq(blogGuideLinks.blogPostId, post.id), or(eq(guides.status, "active"), eq(guides.status, "unclaimed"))))
     .orderBy(asc(blogGuideLinks.sortOrder));
   const hydrated = await hydrateGuides(linked.map(row => row.guide));
+  const relatedGuides = linked.map((row, index) => ({ ...hydrated[index], editorialNote: row.editorialNote }));
+
+  // Guides matching the article's topic (not hand-picked; shown as "guides who publicly do X").
+  const topic = ARTICLE_TOPIC[post.slug] ? topicBySlug(ARTICLE_TOPIC[post.slug]) : undefined;
+  let topicGuides: Awaited<ReturnType<typeof listGuides>> = [];
+  let topicGuideCount = 0;
+  if (topic) {
+    const [candidates, total] = await Promise.all([listGuides({ tagSlug: topic.tag, featuredOnly: false, limit: 8, offset: 0 }), countGuidesWithTag(topic.tag)]);
+    topicGuides = candidates.filter(guide => !relatedGuides.some(linkedGuide => linkedGuide.id === guide.id)).slice(0, 3);
+    topicGuideCount = total;
+  }
   return {
     ...post,
-    relatedGuides: linked.map((row, index) => ({ ...hydrated[index], editorialNote: row.editorialNote })),
+    relatedGuides,
+    topic: topic ? { slug: topic.slug, label: topic.label, cardTitle: topic.cardTitle } : null,
+    topicGuides,
+    topicGuideCount,
   };
 }
 

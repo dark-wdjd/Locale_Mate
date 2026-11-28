@@ -67,6 +67,12 @@ export const guidesRouter = router({
     return guide;
   }),
 
+  topic: publicProcedure.input(z.object({ slug: z.string().min(1).max(80) })).query(async ({ input }) => {
+    const page = await db.getTopicPage(input.slug);
+    if (!page) throw new TRPCError({ code: "NOT_FOUND", message: "Topic not found" });
+    return page;
+  }),
+
   tags: publicProcedure.query(() => db.listTags()),
 
   recordClick: publicProcedure

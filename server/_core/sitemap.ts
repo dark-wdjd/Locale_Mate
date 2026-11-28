@@ -1,6 +1,7 @@
 import type { Express } from "express";
 import { listBlogPosts, listGuides } from "../db";
 import { SITE_URL } from "./seo";
+import { TOPICS, topicPath } from "../../client/src/lib/topics";
 
 const STATIC_PATHS = ["/", "/guides", "/blog", "/about", "/for-guides"];
 
@@ -31,6 +32,7 @@ export function registerSitemapRoute(app: Express) {
 
       const urls = [
         ...STATIC_PATHS.map(path => urlTag(`${SITE_URL}${path}`)),
+        ...TOPICS.map(topic => urlTag(`${SITE_URL}${topicPath(topic)}`)),
         ...guides.map(guide => urlTag(`${SITE_URL}/guides/${guide.slug}`, guide.updatedAt ?? guide.lastVerifiedAt)),
         ...posts.map(post => urlTag(`${SITE_URL}/blog/${post.slug}`, post.updatedAt ?? post.publishedAt)),
       ];
