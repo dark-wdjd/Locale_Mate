@@ -1289,6 +1289,174 @@
           "verifiedAt": "2026-10-10T20:00:00.000Z"
         }
       ]
+    },
+    {
+      "slug": "gill",
+      "displayName": "成都英文导游金瑶Gill",
+      "englishName": "Gill",
+      "seoTitle": "Gill – Bilingual Sanxingdui Guide in Chengdu",
+      "shortBio": "A bilingual guide offering one-to-one and small-group English commentary at the Sanxingdui Museum and the Chengdu Panda Base.",
+      "longBio": "Gill's public Xiaohongshu profile describes in-depth bilingual commentary (双语深度讲解) at Sanxingdui and the Chengdu Panda Base, focused on one-to-one and small private groups with customised plans (专注1v1小包团，定制化). Her posts are almost all about English and Chinese commentary inside the Sanxingdui Museum, including feedback from clients and an offer to listen to a short sample before booking.",
+      "city": "Chengdu",
+      "languages": "English, Mandarin",
+      "status": "unclaimed",
+      "isClaimed": 0,
+      "isFeatured": 0,
+      "isEditorsPick": 0,
+      "avatarUrl": "/guide_profile/Gill.webp",
+      "lastVerifiedAt": "2026-11-28T08:00:00.000Z",
+      "tags": [
+        "english",
+        "city-classics",
+        "pandas",
+        "private-tour"
+      ],
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "sourceType": "profile",
+          "url": "https://www.xiaohongshu.com/user/profile/69281f3300000000370065e5",
+          "publicTitle": "成都英文导游金瑶Gill — Xiaohongshu profile",
+          "evidenceSummary": "Public bio: bilingual in-depth commentary at Sanxingdui and the Chengdu Panda Base; one-to-one and small private groups, customised. Posts focus on Sanxingdui English commentary.",
+          "isPrimary": 1,
+          "verifiedAt": "2026-11-28T08:00:00.000Z"
+        },
+        {
+          "platform": "xiaohongshu",
+          "sourceType": "post",
+          "url": "https://www.xiaohongshu.com/explore/6af9449d00000000240308ef",
+          "publicTitle": "三星堆英文讲解被夸夸highly recommend",
+          "evidenceSummary": "Post about English commentary at the Sanxingdui Museum and a client's \"highly recommend\" feedback. Posted November 2026.",
+          "isPrimary": 0,
+          "verifiedAt": "2026-11-28T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "alicia",
+      "displayName": "Alicia-成都英文导游",
+      "englishName": "Alicia",
+      "seoTitle": "Alicia – English Guide in Chengdu (Western Sichuan)",
+      "shortBio": "A Chengdu-based English-speaking guide whose posts follow trips with international visitors to Jiuzhaigou, Bipenggou and Siguniang Mountain.",
+      "longBio": "Alicia's public Xiaohongshu profile reads 'local tour guide' and 四川成都. Her posts follow trips with visitors from Indonesia to Jiuzhaigou in November, snow at Bipenggou, the road to Siguniang Mountain and Xiaojin County, and a rainy day at Qingcheng Mountain, along with practical road updates such as conditions on the Jiuzhai–Mianyang expressway.",
+      "city": "Chengdu",
+      "languages": "English, Mandarin",
+      "status": "unclaimed",
+      "isClaimed": 0,
+      "isFeatured": 0,
+      "isEditorsPick": 0,
+      "avatarUrl": "/guide_profile/Alicia.webp",
+      "lastVerifiedAt": "2026-11-28T08:00:00.000Z",
+      "tags": [
+        "english",
+        "western-sichuan",
+        "private-tour"
+      ],
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "sourceType": "profile",
+          "url": "https://www.xiaohongshu.com/user/profile/69ea00190000000002000c05",
+          "publicTitle": "Alicia-成都英文导游 — Xiaohongshu profile",
+          "evidenceSummary": "Public bio: 'local tour guide', Sichuan, Chengdu. Posts document trips with Indonesian visitors to Jiuzhaigou and western Sichuan.",
+          "isPrimary": 1,
+          "verifiedAt": "2026-11-28T08:00:00.000Z"
+        },
+        {
+          "platform": "xiaohongshu",
+          "sourceType": "post",
+          "url": "https://www.xiaohongshu.com/explore/6b09460d0000000018039d92",
+          "publicTitle": "成都英文导游🇨🇳接待印尼客人玩九寨沟🏔️",
+          "evidenceSummary": "Post about guiding visitors from Indonesia at Jiuzhaigou. Posted November 2026.",
+          "isPrimary": 0,
+          "verifiedAt": "2026-11-28T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "amber-zhao",
+      "displayName": "四川重庆英语导游Amber Zhao",
+      "englishName": "Amber Zhao",
+      "seoTitle": "Amber Zhao – English Guide in Chengdu & Chongqing",
+      "shortBio": "A national intermediate-level English guide working across Sichuan and Chongqing, with eight years' experience including international conferences and sports events.",
+      "longBio": "Amber's public Xiaohongshu profile describes her as a national intermediate-level English guide (国家中级英语导游) with eight years' experience, including work at UNWTO meetings and the Chengdu Universiade. Her posts include an English-language guide to Siguniang Mountain, Chunxi Road, Sichuan opera face-changing, Jiuzhaigou, in-depth museum commentary in Chengdu, and an introduction to her guiding work in Chongqing.",
+      "city": "Chengdu",
+      "languages": "English, Mandarin",
+      "status": "unclaimed",
+      "isClaimed": 0,
+      "isFeatured": 0,
+      "isEditorsPick": 0,
+      "avatarUrl": "/guide_profile/Amber.webp",
+      "lastVerifiedAt": "2026-11-28T08:00:00.000Z",
+      "tags": [
+        "english",
+        "city-classics",
+        "western-sichuan",
+        "sichuan-opera",
+        "private-tour"
+      ],
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "sourceType": "profile",
+          "url": "https://www.xiaohongshu.com/user/profile/5cdc44a50000000012023ea9",
+          "publicTitle": "四川重庆英语导游Amber Zhao — Xiaohongshu profile",
+          "evidenceSummary": "Public bio: national intermediate-level English guide; UNWTO and Universiade experience; eight years' work; based in Chengdu. Posts cover Sichuan and Chongqing guiding.",
+          "isPrimary": 1,
+          "verifiedAt": "2026-11-28T08:00:00.000Z"
+        },
+        {
+          "platform": "xiaohongshu",
+          "sourceType": "post",
+          "url": "https://www.xiaohongshu.com/explore/65c656a7000000000c005ae1",
+          "publicTitle": "四川成都的博物馆景区深度讲解",
+          "evidenceSummary": "Post about in-depth commentary at museums and scenic sites in Chengdu.",
+          "isPrimary": 0,
+          "verifiedAt": "2026-11-28T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "celine",
+      "displayName": "熊猫基地中英文讲解CELINE",
+      "englishName": "Celine",
+      "seoTitle": "Celine – English Panda Base Guide in Chengdu",
+      "shortBio": "A licensed docent at the Chengdu Panda Base offering bilingual Chinese–English tours along the base's highlight route.",
+      "longBio": "Celine's public Xiaohongshu profile describes her as a licensed docent (持证讲解员) and 'Professional tour guide at Chengdu Panda Base', offering a highlight route with commentary on panda behaviour and breeding science, including the nursery and the pandas' villa enclosures. She posts near-daily videos from the base, from walks with guests to weather updates and practical tips such as which gate has pandas on view and wearing dark clothes for better photos.",
+      "city": "Chengdu",
+      "languages": "English, Mandarin",
+      "status": "unclaimed",
+      "isClaimed": 0,
+      "isFeatured": 0,
+      "isEditorsPick": 0,
+      "avatarUrl": "/guide_profile/Celine.webp",
+      "lastVerifiedAt": "2026-11-28T08:00:00.000Z",
+      "tags": [
+        "english",
+        "pandas",
+        "first-time-visitors",
+        "private-tour"
+      ],
+      "sources": [
+        {
+          "platform": "xiaohongshu",
+          "sourceType": "profile",
+          "url": "https://www.xiaohongshu.com/user/profile/6133929b000000001f0382db",
+          "publicTitle": "熊猫基地中英文讲解CELINE — Xiaohongshu profile",
+          "evidenceSummary": "Public bio: licensed docent; 'Professional tour guide at Chengdu Panda Base'; highlight route with panda behaviour and breeding commentary; about 1,600 followers.",
+          "isPrimary": 1,
+          "verifiedAt": "2026-11-28T08:00:00.000Z"
+        },
+        {
+          "platform": "xiaohongshu",
+          "sourceType": "post",
+          "url": "https://www.xiaohongshu.com/explore/69ab94d5000000001a028937",
+          "publicTitle": "熊猫基地金牌讲解自荐｜不绕路、不瞎逛、秒懂滚滚🐼",
+          "evidenceSummary": "Pinned post introducing her guided Panda Base tours.",
+          "isPrimary": 0,
+          "verifiedAt": "2026-11-28T08:00:00.000Z"
+        }
+      ]
     }
   ],
   "articles": [
