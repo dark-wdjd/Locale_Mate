@@ -81,7 +81,7 @@ Weekends are busier than weekdays all year round. If you only have one weekday i
 - [Your First 48 Hours in Chengdu](/blog/first-48-hours-in-chengdu): how to fit the pandas into a short stay.
 - [Chengdu Travel Guide](/blog/chengdu-travel-guide): everything else for planning your trip.
 
-If you'd like someone to explain what you're seeing (which panda is which, and how the breeding programme works), you can browse our [directory of English-speaking guides in Chengdu](/guides?tag=pandas) and contact them directly.
+If you'd like someone to explain what you're seeing (which panda is which, and how the breeding programme works), you can browse our [directory of English-speaking guides in Chengdu](/guides/topic/pandas) and contact them directly.
 
 ## Sources
 

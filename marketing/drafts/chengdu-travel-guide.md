@@ -72,7 +72,7 @@ You don't need a guide to enjoy Chengdu, but a good one adds context: which pand
 
 - Read [How to Hire an English-Speaking Guide in Chengdu](/blog/how-to-hire-english-speaking-guide-chengdu) for how to check China's official guide ID card and what to agree in writing.
 - Read [How Much Does an English-Speaking Guide in Chengdu Cost?](/blog/english-speaking-guide-chengdu-cost) for typical 2026 day rates, what a quote includes, and tipping.
-- Browse our [directory of English-speaking guides in Chengdu](/guides), compiled from their public profiles. You can filter by interest: [pandas](/guides?tag=pandas), [tea culture](/guides?tag=tea-culture), [city classics](/guides?tag=city-classics) and [western Sichuan](/guides?tag=western-sichuan).
+- Browse our [directory of English-speaking guides in Chengdu](/guides), compiled from their public profiles. You can filter by interest: [pandas](/guides/topic/pandas), [tea culture](/guides/topic/tea-culture), [city classics](/guides/topic/city-tours) and [western Sichuan](/guides/topic/western-sichuan).
 
 MeetChengdu doesn't book or take payment; you contact guides directly. Always check identity, credentials and price yourself.
 

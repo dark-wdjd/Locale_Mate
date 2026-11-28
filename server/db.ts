@@ -31,7 +31,7 @@ import {
   users,
 } from "../drizzle/schema";
 import { ENV } from "./_core/env";
-import { ARTICLE_TOPIC, readingSlugsForTags, topicBySlug } from "../client/src/lib/topics";
+import { ARTICLE_TOPIC, HIRING_ARTICLE_SLUG, readingSlugsForTags, topicBySlug } from "../client/src/lib/topics";
 
 let _db: ReturnType<typeof drizzle> | null = null;
 
@@ -250,8 +250,11 @@ export async function getGuideBySlug(slug: string, includeRemoved = false) {
     getRelatedArticlesForGuide(guide.id),
     getPublishedPostCardsBySlugs(readingSlugsForTags(guide.tags.map(tag => tag.slug), 4)),
   ]);
-  // Topic-based reading, minus articles that already mention this guide by name.
-  const relatedReading = readingCandidates.filter(post => !relatedArticles.some(article => article.id === post.id)).slice(0, 3);
+  // Topic-based reading (minus articles that already mention this guide by name), always ending with the hiring checklist.
+  const unmentioned = readingCandidates.filter(post => !relatedArticles.some(article => article.id === post.id));
+  const hiring = unmentioned.find(post => post.slug === HIRING_ARTICLE_SLUG);
+  const topical = unmentioned.filter(post => post.slug !== HIRING_ARTICLE_SLUG).slice(0, hiring ? 2 : 3);
+  const relatedReading = hiring ? [...topical, hiring] : topical;
   return { ...guide, similarGuides, relatedArticles, relatedReading };
 }
 
