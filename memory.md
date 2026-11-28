@@ -6,6 +6,7 @@ _Last updated: 2026-11-28. This file records the project state, decisions, and n
 - Report `marketing/reports/2026-11-28.md`: 389 impressions / 2 clicks / avg position 20 (20–26 Nov). Sanxingdui 13.8 → 8.5 after the 20 Nov edit (#1 for "sanxingdui tickets").
 - Guides: +4 (38 public). Xiaohongshu logged the Chrome profile out after ~10 searches; next run should pace searches (and the owner may need to log back in).
 - Waiting for approval (to-do artifact): new article `drafts/getting-around-chengdu.md`, cost-article revision (baseline position 30.5), winter credit-link fix, re-request indexing for /guides/lucky, phase-2 prep (per-guide view counts + "For guides" page).
+- **Owner approved all 5 items (11-28) and they shipped the same day.** Phase-2 prep: `content_events.eventType` now includes `guide_view` (migration `drizzle/0005_guide_view_event.sql`, applied by the owner with `bash scripts/migrate-production.sh`); guide detail pages record one view per load; crawlers (bot/crawl/spider/headless… user agents) are skipped for all content events; failed analytics writes never break a page. Admin → Analytics shows guide-view total plus a per-guide 30-day table (views + source clicks). Shared copy for /for-guides lives in `client/src/lib/forGuidesContent.ts` (used by the page and by seo.ts).
 - To-do file is now `marketing/weekly-todo.html` (same artifact URL); old lists in `marketing/todo-archive/`.
 
 ## 🔁 2026-11-27: weekly routine and long-term goal
@@ -25,6 +26,10 @@ _Last updated: 2026-11-28. This file records the project state, decisions, and n
 | 2026-11-20 | /blog/chengdu-in-winter | Published (Nov–Feb; linked from hub "When to go" and best-time article) |
 | 2026-11-20 | /blog/sanxingdui-from-chengdu | Revised, URL unchanged: at-a-glance table, discounts, audio guide, "What a day trip costs" section, title now ticket-focused. Baseline before edit: avg position 13.8 (7 days to 11-18). Re-check around 12-05 |
 | 2026-11-28 | /guides/gill, /guides/alicia, /guides/amber-zhao, /guides/celine | Added (first weekly run); indexing requested |
+| 2026-11-28 | /blog/getting-around-chengdu | Published (metro, DiDi, taxis, bikes, airports, stations); linked from hub "Getting around" |
+| 2026-11-28 | /blog/english-speaking-guide-chengdu-cost | Revised, URL unchanged: "Charter cars, day tours and travel agencies" section + new description. Baseline: position 30.5, 26 impressions, 1 click (20–26 Nov). Re-check ~12-19 |
+| 2026-11-28 | /blog/chengdu-in-winter | Fixed broken wintersweet credit link (brackets encoded) |
+| 2026-11-28 | /for-guides (new) | Bilingual page for guides (free, no commission, claim/correct/remove → /claim); footer link; sitemap |
 
 - **Site:** favicon added (red "MC" badge, option C from `marketing/favicon-options.html`); Google's favicon service showed it by 11-17, search results still lagging. Images converted/recompressed to WebP (hero 271 KB → 89 KB), hero and article covers get `fetchPriority="high"`; JPGs kept for og:image and existing pins.
 - **Search Console (7 days to 11-18):** 332 impressions, 5 clicks, avg position 19.3. Best-time article ranks ~5 within days (99 impressions, 0 clicks so far; re-check CTR at ~300 impressions). Clicks came from guide-profile name searches (penny, libby) and the cost article; "meet chengdu" impressions are mostly the owner's own searches. 11-16 spike = one-day burst of odd machine-like queries at positions 44–131, ignore.
