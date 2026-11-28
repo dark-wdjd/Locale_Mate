@@ -1,5 +1,5 @@
 ---
-description: MeetChengdu weekly routine — report, ≥5 guides, 1 article + 1 SEO revision, forum replies, pins, to-do list, next week's schedule
+description: MeetChengdu weekly routine — report, ≥5 guides, 2 articles + 1 SEO revision, forum replies, pins, to-do list, next week's schedule
 ---
 
 Run the MeetChengdu weekly routine. Read `memory.md` (change log + latest state), `marketing/weekly-system.md` (the playbook) and `marketing/guide-candidates.md` first. The owner reads Chinese; write the final summary in Chinese, keep site content in English.
@@ -18,8 +18,8 @@ Node: `export NVM_DIR="$HOME/.nvm" && . "$NVM_DIR/nvm.sh" && nvm use 20`. Seed: 
 - Profile fields follow existing guides in `scripts/seed-data.json` (slug, displayName = their account name, englishName, seoTitle `<Name> – English Guide in Chengdu (<specialty>)` ≤ ~65 chars incl. " | MeetChengdu", shortBio, longBio describing only what the evidence shows (don't re-add the two boilerplate sentences removed earlier), city, languages, status `unclaimed`, tags from the existing tag set, avatarUrl `/guide_profile/<Name>.webp` 300×300 WebP if the public avatar is available, lastVerifiedAt, sources). Claims like "Senior" only if the profile says so.
 - If fewer than 5 qualify, add fewer and say so. Seed, commit, push (auto mode may ask the owner to confirm a push with personal data; that's expected), verify `/guides/<slug>` returns 200 with the right title, request indexing for new profiles (they have priority for the shared ~10/day quota). Record every added/held/rejected candidate in `marketing/guide-candidates.md`.
 
-## 3. Content: 1 new article draft + 1 SEO revision proposal
-- **New article** → `marketing/drafts/<slug>.md` in the existing format (front matter: slug, title ≤60, seoTitle ≤60, seoDescription ≤155, excerpt, category, coverImageUrl, targetQuery, relatedArticles, status DRAFT, lastChecked; body with "short answer", sourced facts, checklist, internal links to hub + 2–3 siblings + /guides, Sources with dates). Topic order: real search queries without a dedicated page → `marketing/content-plan.md` queue → recurring forum questions. Cover from Wikimedia Commons (CC0/CC BY/CC BY-SA, credited), converted with PIL to WebP ≤1200px; push the image with the draft. No named-guide promotion.
+## 3. Content: 2 new article drafts + 1 SEO revision proposal (owner decision 2026-11-28: 2 articles a week)
+- **Two new articles** (each) → `marketing/drafts/<slug>.md` in the existing format (front matter: slug, title ≤60, seoTitle ≤60, seoDescription ≤155, excerpt, category, coverImageUrl, targetQuery, relatedArticles, status DRAFT, lastChecked; body with "short answer", sourced facts, checklist, internal links to hub + 2–3 siblings + /guides, Sources with dates). Topic order: real search queries without a dedicated page → `marketing/content-plan.md` queue → recurring forum questions. Cover from Wikimedia Commons (CC0/CC BY/CC BY-SA, credited), converted with PIL to WebP ≤1200px; push the image with the draft. No named-guide promotion.
 - **SEO revision** → pick 1 page: positions 8–25 first, then positions 1–10 with many impressions and few clicks (title/description), then pages showing queries they don't answer. Skip any page edited in the last 3–4 weeks (check the change log). Prepare the edited draft in `marketing/drafts/` (URL unchanged, no deletions of useful content) and note the baseline (7-day position/impressions/clicks).
 - Do **not** publish either; put both on the to-do list for approval.
 

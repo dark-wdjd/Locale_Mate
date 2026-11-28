@@ -20,7 +20,7 @@ _2026-11-27 制定。完整计划见 `/Users/rl/.claude/plans/find-guide-noble-a
 **周六上午（自动）：Claude 运行 `/weekly`**
 1. 周报：Search Console 7 天数据，开头是"第 1 阶段记分卡"，写明离第 2 阶段门槛还差多少
 2. 导游：**每周至少新增 5 位**，符合规则的直接上线，然后告诉你
-3. 内容：**1 篇新文章（草稿）+ 1 次 SEO 修改（方案）**，都要等你批准
+3. 内容：**2 篇新文章（草稿）+ 1 次 SEO 修改（方案）**，都要等你批准（2026-11-28 起每周两篇）
 4. 社区：TripAdvisor 新帖子的回复草稿；根据你发来的截图写 Reddit 回复；2 个 Pinterest pin
 5. 技术 SEO 检查：发现问题列成清单，等你批准再修
 6. 更新待办清单（链接固定不变）：https://claude.ai/artifact/PFiX2JkaNhbtviZb6FzHbv
@@ -42,7 +42,7 @@ _2026-11-27 制定。完整计划见 `/Users/rl/.claude/plans/find-guide-noble-a
 |---|---|---|
 | 每周 | 周报 + 选下周的选题 | Claude |
 | 每周 | 新增 ≥5 位导游（按规则直接上线）并请求收录 | Claude |
-| 每周 | 1 篇新文章 + 1 次 SEO 修改 | Claude 写，你批准 |
+| 每周 | 2 篇新文章 + 1 次 SEO 修改 | Claude 写，你批准 |
 | 每周 | TripAdvisor 和 Reddit 回复、2 个 pin | Claude 写，你发 |
 | 每周 | 技术 SEO 检查 | Claude 查，你批准修复 |
 | 每两周 | 检查导游资料的来源链接是否还有效；有没有人通过 `/claim` 申请删除或修改 | Claude |
