@@ -1,6 +1,7 @@
 import type { Express, NextFunction, Request, Response } from "express";
 import { marked } from "marked";
 import { translations } from "../../client/src/lib/translations";
+import { forGuides } from "../../client/src/lib/forGuidesContent";
 import { getBlogPostBySlug, getGuideBySlug, listBlogPosts, listGuides } from "../db";
 
 // Public origin used for canonical URLs, the sitemap and robots.txt.
@@ -120,6 +121,16 @@ async function resolvePage(pathname: string): Promise<ResolvedPage> {
       body: page(en("about.title"), en("about.intro"), `<h2>${escapeHtml(en("about.disclaimerTitle"))}</h2><p>${escapeHtml(en("about.disclaimerCopy"))}</p>`),
       jsonLd: aboutFaq(),
     });
+  }
+  if (pathname === "/for-guides") {
+    const both = (text: { en: string; zh: string }) => `<p>${escapeHtml(text.en)}</p><p lang="zh-CN">${escapeHtml(text.zh)}</p>`;
+    const blocks = [
+      ...forGuides.sections.map(section => `<h2>${escapeHtml(section.title.en)} · ${escapeHtml(section.title.zh)}</h2>${both(section.body)}`),
+      `<h2>${escapeHtml(forGuides.actionsTitle.en)} · ${escapeHtml(forGuides.actionsTitle.zh)}</h2>`,
+      `<ul>${forGuides.actions.map(action => `<li><strong>${escapeHtml(action.title.en)} · ${escapeHtml(action.title.zh)}</strong>${both(action.body)}</li>`).join("")}</ul>`,
+      `<p>${link("/claim", `${forGuides.cta.en} · ${forGuides.cta.zh}`)}</p>`,
+    ].join("");
+    return ok({ title: forGuides.metaTitle, description: forGuides.metaDescription, body: page(`${forGuides.title.en} · ${forGuides.title.zh}`, forGuides.intro.en, blocks) });
   }
   if (pathname === "/claim") {
     return ok({ title: en("claim.metaTitle"), description: en("claim.metaDescription"), body: page(en("claim.metaTitle"), en("claim.metaDescription")) });

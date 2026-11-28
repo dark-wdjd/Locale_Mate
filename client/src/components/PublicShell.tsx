@@ -138,6 +138,9 @@ export function PublicShell({ children }: { children: ReactNode }) {
             <Link href="/claim" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-[#efb055]">
               {t("footer.action")} <ArrowUpRight className="size-4" />
             </Link>
+            <Link href="/for-guides" className="mt-3 block text-sm text-[#f7f0df]/78 hover:text-white">
+              {t("footer.forGuides")}
+            </Link>
           </div>
         </div>
         <div className="border-t border-white/10">

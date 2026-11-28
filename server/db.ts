@@ -414,7 +414,7 @@ export async function getAnalyticsSummary() {
   const db = await requireDb();
   const recentWindowStart = new Date();
   recentWindowStart.setUTCDate(recentWindowStart.getUTCDate() - 30);
-  const [guideCount, postCount, requestCount, blogViewCount, guideCardClickCount, clickCount, topGuides, recentClickRows] = await Promise.all([
+  const [guideCount, postCount, requestCount, blogViewCount, guideCardClickCount, clickCount, topGuides, recentClickRows, guideViewCount, guideViewRows, guideClickRows] = await Promise.all([
     db.select({ value: count() }).from(guides).where(or(eq(guides.status, "active"), eq(guides.status, "unclaimed"))),
     db.select({ value: count() }).from(blogPosts).where(eq(blogPosts.status, "published")),
     db.select({ value: count() }).from(claimRequests).where(eq(claimRequests.status, "pending")),
@@ -433,7 +433,41 @@ export async function getAnalyticsSummary() {
       .from(outboundClicks)
       .where(gte(outboundClicks.clickedAt, recentWindowStart))
       .orderBy(desc(outboundClicks.clickedAt)),
+    db.select({ value: count() }).from(contentEvents).where(eq(contentEvents.eventType, "guide_view")),
+    // Per-guide numbers for the last 30 days: profile views and exits to the guide's own channels.
+    db
+      .select({ guideId: contentEvents.guideId, slug: guides.slug, displayName: guides.displayName, englishName: guides.englishName, views: count() })
+      .from(contentEvents)
+      .leftJoin(guides, eq(guides.id, contentEvents.guideId))
+      .where(and(eq(contentEvents.eventType, "guide_view"), gte(contentEvents.occurredAt, recentWindowStart)))
+      .groupBy(contentEvents.guideId, guides.slug, guides.displayName, guides.englishName),
+    db
+      .select({ guideId: outboundClicks.guideId, slug: guides.slug, displayName: guides.displayName, englishName: guides.englishName, clicks: count() })
+      .from(outboundClicks)
+      .leftJoin(guides, eq(guides.id, outboundClicks.guideId))
+      .where(gte(outboundClicks.clickedAt, recentWindowStart))
+      .groupBy(outboundClicks.guideId, guides.slug, guides.displayName, guides.englishName),
   ]);
+
+  const guideStatsById = new Map<number, { guideId: number; slug: string; name: string; views: number; clicks: number }>();
+  const statFor = (row: { guideId: number | null; slug: string | null; displayName: string | null; englishName: string | null }) => {
+    if (row.guideId == null) return null;
+    let stat = guideStatsById.get(row.guideId);
+    if (!stat) {
+      stat = { guideId: row.guideId, slug: row.slug ?? "", name: row.englishName || row.displayName || "Unknown guide", views: 0, clicks: 0 };
+      guideStatsById.set(row.guideId, stat);
+    }
+    return stat;
+  };
+  for (const row of guideViewRows) {
+    const stat = statFor(row);
+    if (stat) stat.views = Number(row.views);
+  }
+  for (const row of guideClickRows) {
+    const stat = statFor(row);
+    if (stat) stat.clicks = Number(row.clicks);
+  }
+  const guideStats = Array.from(guideStatsById.values()).sort((a, b) => b.views - a.views || b.clicks - a.clicks);
 
   const clicksByDate = new Map<string, number>();
   for (const row of recentClickRows) {
@@ -450,7 +484,9 @@ export async function getAnalyticsSummary() {
       blogViews: Number(blogViewCount[0]?.value ?? 0),
       guideCardClicks: Number(guideCardClickCount[0]?.value ?? 0),
       outboundClicks: Number(clickCount[0]?.value ?? 0),
+      guideViews: Number(guideViewCount[0]?.value ?? 0),
     },
+    guideStats,
     topGuides: topGuides.map(row => ({ ...row, clicks: Number(row.clicks) })),
     recentClicks: recentClicks.map(row => ({ ...row, clicks: Number(row.clicks) })).reverse(),
   };

@@ -2,7 +2,7 @@ import type { Express } from "express";
 import { listBlogPosts, listGuides } from "../db";
 import { SITE_URL } from "./seo";
 
-const STATIC_PATHS = ["/", "/guides", "/blog", "/about"];
+const STATIC_PATHS = ["/", "/guides", "/blog", "/about", "/for-guides"];
 
 async function listAllGuides() {
   const all = [];

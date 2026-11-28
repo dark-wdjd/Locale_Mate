@@ -157,7 +157,7 @@ export const contentEvents = mysqlTable(
   "content_events",
   {
     id: int("id").autoincrement().primaryKey(),
-    eventType: mysqlEnum("eventType", ["blog_view", "guide_card_click"]).notNull(),
+    eventType: mysqlEnum("eventType", ["blog_view", "guide_card_click", "guide_view"]).notNull(),
     pagePath: varchar("pagePath", { length: 500 }).notNull(),
     guideId: int("guideId").references(() => guides.id, { onDelete: "set null" }),
     blogPostId: int("blogPostId").references(() => blogPosts.id, { onDelete: "set null" }),

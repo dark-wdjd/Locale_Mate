@@ -24,6 +24,7 @@ export const translations: Record<string, Record<Language, string>> = {
   "footer.accuracy": { en: "Keep it accurate", zh: "共同维护准确性" },
   "footer.question": { en: "Are you shown here, or did we miss something?", zh: "资料中的人是你，或信息有误吗？" },
   "footer.action": { en: "Claim, correct, or remove", zh: "认领、纠错或申请移除" },
+  "footer.forGuides": { en: "For guides", zh: "导游入口" },
   "footer.copyright": { en: "© 2026 MeetChengdu. Chengdu.", zh: "© 2026 MeetChengdu · 成都" },
   "footer.disclaimer": { en: "No ratings. No fabricated testimonials. Verify before arranging.", zh: "不虚构评价；安排服务前请自行核验。" },
   "footer.credits": { en: "Photo credits", zh: "图片来源" },

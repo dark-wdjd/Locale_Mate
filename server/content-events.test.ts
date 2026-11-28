@@ -12,14 +12,14 @@ vi.mock("./db", async importOriginal => {
 import * as db from "./db";
 import { appRouter } from "./routers";
 
-function createPublicContext(): TrpcContext {
+function createPublicContext(userAgent = "LocalMate test agent"): TrpcContext {
   return {
     user: null,
     req: {
       ip: "203.0.113.7",
       headers: {
         "x-forwarded-for": "203.0.113.7",
-        "user-agent": "LocalMate test agent",
+        "user-agent": userAgent,
       },
     } as TrpcContext["req"],
     res: {} as TrpcContext["res"],
@@ -41,7 +41,7 @@ describe("operations.recordContentEvent", () => {
       referrerPath: "/blog",
     });
 
-    expect(result).toEqual({ success: true });
+    expect(result).toEqual({ success: true, recorded: true });
     expect(db.recordContentEvent).toHaveBeenCalledOnce();
     expect(db.recordContentEvent).toHaveBeenCalledWith({
       eventType: "blog_view",
@@ -71,9 +71,48 @@ describe("operations.recordContentEvent", () => {
     );
   });
 
+  it("records a guide profile view with the associated guide", async () => {
+    const caller = appRouter.createCaller(createPublicContext());
+
+    const result = await caller.operations.recordContentEvent({
+      eventType: "guide_view",
+      guideId: 12,
+      pagePath: "/guides/celine",
+      referrerPath: "/blog/chengdu-panda-base-guide",
+    });
+
+    expect(result).toEqual({ success: true, recorded: true });
+    expect(db.recordContentEvent).toHaveBeenCalledWith(
+      expect.objectContaining({ eventType: "guide_view", guideId: 12, pagePath: "/guides/celine" }),
+    );
+  });
+
+  it("skips search-engine crawlers without writing", async () => {
+    const caller = appRouter.createCaller(
+      createPublicContext("Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)"),
+    );
+
+    const result = await caller.operations.recordContentEvent({ eventType: "guide_view", guideId: 12, pagePath: "/guides/celine" });
+
+    expect(result).toEqual({ success: true, recorded: false });
+    expect(db.recordContentEvent).not.toHaveBeenCalled();
+  });
+
+  it("does not fail the request when the database write fails", async () => {
+    vi.mocked(db.recordContentEvent).mockRejectedValueOnce(new Error("Data truncated for column 'eventType'"));
+    const warn = vi.spyOn(console, "warn").mockImplementation(() => {});
+    const caller = appRouter.createCaller(createPublicContext());
+
+    const result = await caller.operations.recordContentEvent({ eventType: "guide_view", guideId: 12, pagePath: "/guides/celine" });
+
+    expect(result).toEqual({ success: true, recorded: false });
+    warn.mockRestore();
+  });
+
   it.each([
     { eventType: "blog_view" as const, pagePath: "/blog/missing-post" },
     { eventType: "guide_card_click" as const, pagePath: "/guides" },
+    { eventType: "guide_view" as const, pagePath: "/guides/celine" },
   ])("rejects $eventType when its content identifier is missing", async input => {
     const caller = appRouter.createCaller(createPublicContext());
 

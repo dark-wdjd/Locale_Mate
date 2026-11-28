@@ -31,6 +31,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Skeleton } from "@/components/ui/skeleton";
 import { trpc } from "@/lib/trpc";
 import { cn } from "@/lib/utils";
+import { forGuides, type Bilingual } from "@/lib/forGuidesContent";
 
 // The JPG stays as the social-share (og:image) default; the page itself shows the lighter WebP.
 const HERO_IMAGE = "/images/chengdu-hero-anshun-bridge.jpg";
@@ -483,6 +484,20 @@ export function GuideDetailPage() {
       : guide.isLoading ? undefined : null,
   );
 
+  // One anonymous view per profile load; these counts are what we can show guides later.
+  const recordEvent = trpc.operations.recordContentEvent.useMutation();
+  const recordedGuideId = useRef<number | null>(null);
+  useEffect(() => {
+    if (!guide.data || recordedGuideId.current === guide.data.id) return;
+    recordedGuideId.current = guide.data.id;
+    recordEvent.mutate({
+      eventType: "guide_view",
+      guideId: guide.data.id,
+      pagePath: window.location.pathname,
+      referrerPath: document.referrer ? new URL(document.referrer).pathname : undefined,
+    });
+  }, [guide.data, recordEvent]);
+
   if (guide.isLoading) return <PublicShell><div className="container py-20"><Skeleton className="h-[35rem] rounded-[2rem]" /></div></PublicShell>;
   if (guide.error || !guide.data) return <PublicShell><div className="container py-20"><ErrorPanel message={guide.error?.message ?? t("guide.notFound")} /></div></PublicShell>;
   const item = guide.data as GuideSummary;
@@ -578,6 +593,73 @@ export function AboutPage() {
   });
   const steps = [["01", t("about.step1.title"), t("about.step1.copy")], ["02", t("about.step2.title"), t("about.step2.copy")], ["03", t("about.step3.title"), t("about.step3.copy")], ["04", t("about.step4.title"), t("about.step4.copy")]];
   return <PublicShell><section className="border-b border-border bg-[#f5eddf] py-14 sm:py-20"><div className="container grid gap-10 lg:grid-cols-[1fr_.7fr] lg:items-end"><div><SectionLabel>{t("about.label")}</SectionLabel><h1 className="mt-5 max-w-4xl font-serif text-5xl font-semibold tracking-[-0.05em] text-[#17382f] sm:text-7xl">{t("about.title")}</h1></div><p className="text-base leading-8 text-[#4f5b53]">{t("about.intro")}</p></div></section><section className="container py-14 sm:py-20"><div className="grid gap-5 md:grid-cols-2">{steps.map(([number, title, copy]) => <article key={number} className="rounded-[1.75rem] border border-border bg-card p-6 sm:p-8"><span className="font-serif text-4xl font-semibold text-primary/35">{number}</span><h2 className="mt-8 font-serif text-2xl font-semibold">{title}</h2><p className="mt-3 text-sm leading-7 text-muted-foreground">{copy}</p></article>)}</div><div className="mt-16 grid gap-10 lg:grid-cols-[.7fr_1.3fr]"><div><SectionLabel>{t("about.rulesLabel")}</SectionLabel><h2 className="mt-4 font-serif text-4xl font-semibold tracking-[-0.04em]">{t("about.rulesTitle")}</h2></div><div className="grid gap-4">{[[t("about.publish.title"), t("about.publish.copy")], [t("about.notPublish.title"), t("about.notPublish.copy")], [t("about.verify.title"), t("about.verify.copy")], [t("about.optOut.title"), t("about.optOut.copy")]].map(([title, copy]) => <div key={title} className="flex gap-4 rounded-[1.25rem] bg-muted/60 p-5"><ShieldCheck className="mt-0.5 size-5 shrink-0 text-primary" /><div><h3 className="font-semibold">{title}</h3><p className="mt-2 text-sm leading-6 text-muted-foreground">{copy}</p></div></div>)}</div></div><div className="mt-16 rounded-[1.75rem] border border-border bg-card p-6 sm:p-8"><SectionLabel>{t("about.disclaimerLabel")}</SectionLabel><h2 className="mt-4 font-serif text-3xl font-semibold tracking-[-0.03em]">{t("about.disclaimerTitle")}</h2><p className="mt-4 max-w-3xl text-sm leading-7 text-muted-foreground">{t("about.disclaimerCopy")}</p></div><div className="mt-16 rounded-[2rem] bg-[#17382f] p-7 text-[#f7f0df] sm:p-10"><div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center"><div><p className="text-xs font-bold uppercase tracking-[0.18em] text-[#efb055]">{t("about.accuracyLabel")}</p><h2 className="mt-3 font-serif text-3xl font-semibold">{t("about.correctionTitle")}</h2><p className="mt-3 max-w-2xl text-sm leading-7 text-white/68">{t("about.correctionCopy")}</p></div><Button asChild className="rounded-full bg-[#f7f0df] text-[#17382f] hover:bg-white"><Link href="/claim">{t("about.openForm")} <ArrowRight className="size-4" /></Link></Button></div></div><p className="mt-10 text-xs leading-6 text-muted-foreground">Photography via Wikimedia Commons: <a className="underline" href="https://commons.wikimedia.org/wiki/File:Anshun_Bridge_Jin_River_Chengdu_night_2026_dllu.jpg" target="_blank" rel="noreferrer">Anshun Bridge dusk panorama</a> by Daniel Lu (CC BY-SA 4.0) · <a className="underline" href="https://commons.wikimedia.org/wiki/File:Panda_eating_bamboo_in_Panda_Base.jpg" target="_blank" rel="noreferrer">Giant panda at the Chengdu Panda Base</a> by MspreilsCN (CC BY 4.0) · <a className="underline" href="https://commons.wikimedia.org/wiki/File:China_-_Chengdu_4_-_green_tea_in_the_park_(135953545).jpg" target="_blank" rel="noreferrer">Green tea in a Chengdu park</a> by McKay Savage (CC BY 2.0) · <a className="underline" href="https://commons.wikimedia.org/wiki/File:%E5%AE%89%E9%A1%BA%E5%BB%8A%E6%A1%A5%E5%A4%9C%E6%99%AF.jpg" target="_blank" rel="noreferrer">Anshun Bridge night view</a> by Prcmise (CC BY-SA 4.0) · <a className="underline" href="https://commons.wikimedia.org/wiki/File:Panda_in_Chengdu_Research_Base_of_Giant_Panda_Breeding_-_7708872342.jpg" target="_blank" rel="noreferrer">Young giant panda at the Chengdu Panda Base</a> by George Lu (CC BY 2.0). Photos inside articles are credited in their captions.</p></section></PublicShell>;
+}
+
+// Bilingual on purpose: guides mostly read Chinese, visitors and Google read English.
+function BilingualText({ text, className }: { text: Bilingual; className?: string }) {
+  return (
+    <div className={cn("grid gap-2", className)}>
+      <p>{text.en}</p>
+      <p lang="zh-CN" className="text-muted-foreground">{text.zh}</p>
+    </div>
+  );
+}
+
+export function ForGuidesPage() {
+  usePageMeta(forGuides.metaTitle, forGuides.metaDescription);
+  useStructuredData(null);
+  return (
+    <PublicShell>
+      <section className="border-b border-border bg-[#f5eddf] py-14 sm:py-20">
+        <div className="container max-w-4xl">
+          <SectionLabel>MeetChengdu · 导游</SectionLabel>
+          <h1 className="mt-5 font-serif text-5xl font-semibold tracking-[-0.05em] text-[#17382f] sm:text-6xl">
+            {forGuides.title.en} <span lang="zh-CN" className="text-[#17382f]/55">{forGuides.title.zh}</span>
+          </h1>
+          <BilingualText text={forGuides.intro} className="mt-6 max-w-3xl text-base leading-8 text-[#4f5b53]" />
+        </div>
+      </section>
+      <section className="container max-w-4xl py-14 sm:py-20">
+        <div className="grid gap-5">
+          {forGuides.sections.map(section => (
+            <article key={section.title.en} className="rounded-[1.75rem] border border-border bg-card p-6 sm:p-8">
+              <h2 className="font-serif text-2xl font-semibold tracking-[-0.02em]">
+                {section.title.en} <span lang="zh-CN" className="text-muted-foreground">· {section.title.zh}</span>
+              </h2>
+              <BilingualText text={section.body} className="mt-4 text-sm leading-7" />
+            </article>
+          ))}
+        </div>
+        <h2 className="mt-16 font-serif text-3xl font-semibold tracking-[-0.03em]">
+          {forGuides.actionsTitle.en} <span lang="zh-CN" className="text-muted-foreground">· {forGuides.actionsTitle.zh}</span>
+        </h2>
+        <div className="mt-6 grid gap-4 md:grid-cols-3">
+          {forGuides.actions.map(action => (
+            <div key={action.title.en} className="flex gap-4 rounded-[1.25rem] bg-muted/60 p-5">
+              <ShieldCheck className="mt-0.5 size-5 shrink-0 text-primary" />
+              <div className="min-w-0">
+                <h3 className="font-semibold">
+                  {action.title.en} <span lang="zh-CN" className="font-normal text-muted-foreground">· {action.title.zh}</span>
+                </h3>
+                <BilingualText text={action.body} className="mt-2 text-sm leading-6" />
+              </div>
+            </div>
+          ))}
+        </div>
+        <div className="mt-12 rounded-[2rem] bg-[#17382f] p-7 text-[#f7f0df] sm:p-10">
+          <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-center">
+            <div className="grid gap-2 text-sm leading-7 text-white/75">
+              <p>{forGuides.ctaNote.en}</p>
+              <p lang="zh-CN">{forGuides.ctaNote.zh}</p>
+            </div>
+            <Button asChild className="rounded-full bg-[#f7f0df] text-[#17382f] hover:bg-white">
+              <Link href="/claim">{forGuides.cta.en} · <span lang="zh-CN">{forGuides.cta.zh}</span> <ArrowRight className="size-4" /></Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+    </PublicShell>
+  );
 }
 
 export function ClaimPage() {

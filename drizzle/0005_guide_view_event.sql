@@ -1,0 +1,1 @@
+ALTER TABLE `content_events` MODIFY COLUMN `eventType` enum('blog_view','guide_card_click','guide_view') NOT NULL;

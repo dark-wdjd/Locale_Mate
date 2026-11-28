@@ -14,6 +14,7 @@ import {
   BlogArticlePage,
   BlogIndexPage,
   ClaimPage,
+  ForGuidesPage,
   GuideDetailPage,
   GuidesDirectoryPage,
   HomePage,
@@ -32,6 +33,7 @@ function Router() {
       <Route path="/blog/:slug" component={BlogArticlePage} />
       <Route path="/about" component={AboutPage} />
       <Route path="/claim" component={ClaimPage} />
+      <Route path="/for-guides" component={ForGuidesPage} />
       <Route path="/admin" component={AdminOverviewPage} />
       <Route path="/admin/guides" component={AdminGuidesPage} />
       <Route path="/admin/articles" component={AdminArticlesPage} />
