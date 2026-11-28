@@ -117,4 +117,4 @@ If you'd rather not deal with transport at all, an English-speaking guide can ar
 - TripChina.me, Chengdu airport to city: CTU vs TFU (Line 10 and Line 18 times and fares): https://tripchina.me/chengdu-airport-to-city-transport-guide/
 - Travel China Guide, Chengdu train stations (which trains use East, South, West and North): https://www.travelchinaguide.com/cityguides/sichuan/chengdu/train/
 - Chengdu taxi fares: Travellerspoint Chengdu guide (8 RMB flag fall, 9 RMB in some models, 1.9 RMB/km daytime): https://guide.travellerspoint.com/Chengdu/
-- Cover photo: a Chengdu Metro train at Futian station, May 2026, by [酥段𝟕𝟎𝟎𝟎𝟑](https://commons.wikimedia.org/wiki/File:Chengdu_Metro_SFM121-S3004_at_Futian_Station_(May_2026).jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons.
+- Cover photo: a Chengdu Metro train at Futian station, May 2026, by [酥段𝟕𝟎𝟎𝟎𝟑](https://commons.wikimedia.org/wiki/File:Chengdu_Metro_SFM121-S3004_at_Futian_Station_%28May_2026%29.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons.

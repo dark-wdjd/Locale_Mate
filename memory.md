@@ -1,6 +1,12 @@
 # LocalMate China — Project Memory
 
-_Last updated: 2026-11-27. This file records the project state, decisions, and next steps so work can resume at any time._
+_Last updated: 2026-11-28. This file records the project state, decisions, and next steps so work can resume at any time._
+
+## 🗓️ 2026-11-28: first weekly run
+- Report `marketing/reports/2026-11-28.md`: 389 impressions / 2 clicks / avg position 20 (20–26 Nov). Sanxingdui 13.8 → 8.5 after the 20 Nov edit (#1 for "sanxingdui tickets").
+- Guides: +4 (38 public). Xiaohongshu logged the Chrome profile out after ~10 searches; next run should pace searches (and the owner may need to log back in).
+- Waiting for approval (to-do artifact): new article `drafts/getting-around-chengdu.md`, cost-article revision (baseline position 30.5), winter credit-link fix, re-request indexing for /guides/lucky, phase-2 prep (per-guide view counts + "For guides" page).
+- To-do file is now `marketing/weekly-todo.html` (same artifact URL); old lists in `marketing/todo-archive/`.
 
 ## 🔁 2026-11-27: weekly routine and long-term goal
 
@@ -18,6 +24,7 @@ _Last updated: 2026-11-27. This file records the project state, decisions, and n
 | 2026-11-15 | /blog/best-time-to-visit-chengdu-panda-base | Published (month-by-month; linked from hub and panda guide) |
 | 2026-11-20 | /blog/chengdu-in-winter | Published (Nov–Feb; linked from hub "When to go" and best-time article) |
 | 2026-11-20 | /blog/sanxingdui-from-chengdu | Revised, URL unchanged: at-a-glance table, discounts, audio guide, "What a day trip costs" section, title now ticket-focused. Baseline before edit: avg position 13.8 (7 days to 11-18). Re-check around 12-05 |
+| 2026-11-28 | /guides/gill, /guides/alicia, /guides/amber-zhao, /guides/celine | Added (first weekly run); indexing requested |
 
 - **Site:** favicon added (red "MC" badge, option C from `marketing/favicon-options.html`); Google's favicon service showed it by 11-17, search results still lagging. Images converted/recompressed to WebP (hero 271 KB → 89 KB), hero and article covers get `fetchPriority="high"`; JPGs kept for og:image and existing pins.
 - **Search Console (7 days to 11-18):** 332 impressions, 5 clicks, avg position 19.3. Best-time article ranks ~5 within days (99 impressions, 0 clicks so far; re-check CTR at ~300 impressions). Clicks came from guide-profile name searches (penny, libby) and the cost article; "meet chengdu" impressions are mostly the owner's own searches. 11-16 spike = one-day burst of odd machine-like queries at positions 44–131, ignore.

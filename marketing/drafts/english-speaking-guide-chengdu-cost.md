@@ -2,14 +2,14 @@
 slug: english-speaking-guide-chengdu-cost
 title: How Much Does an English-Speaking Guide in Chengdu Cost?
 seoTitle: Chengdu Private Guide Cost 2026: Prices & What's Included
-seoDescription: What an English-speaking private guide in Chengdu costs in 2026: typical day rates, what a quote includes, car and driver prices, overtime and tipping.
+seoDescription: What an English-speaking guide in Chengdu costs in 2026: day rates, charter cars, bookable day tours, what a quote includes, overtime and tipping.
 excerpt: Typical 2026 day rates for an English-speaking guide in Chengdu, what a "day" includes, the costs that are usually extra, and how to compare quotes.
 category: Guide matching
 coverImageUrl: /images/chengdu-kuanzhai-alley.webp
-targetQuery: english speaking guide chengdu price / chengdu private tour guide cost / how much is a tour guide in china
+targetQuery: english speaking guide chengdu price / chengdu travel service price / chengdu charter car price / chengdu private day tour price / chengdu private tour guide cost / how much is a tour guide in china
 relatedArticles: [how-to-hire-english-speaking-guide-chengdu, chengdu-travel-guide, chengdu-panda-base-guide, sanxingdui-from-chengdu]
-status: published 2026-11-12
-lastChecked: 2026-11-12
+status: published 2026-11-12; revision DRAFT 2026-11-28 (awaiting owner review)
+lastChecked: 2026-11-28
 ---
 
 ![Kuanzhai Alley, one of Chengdu's old lanes, on a weekday afternoon](/images/chengdu-kuanzhai-alley.webp)
@@ -84,6 +84,18 @@ See [Visiting Sanxingdui from Chengdu](/blog/sanxingdui-from-chengdu) for what t
 
 The train is usually the cheaper option for a small group; a car makes more sense for families, older travellers or anyone combining Leshan with other stops.
 
+## Charter cars, day tours and travel agencies
+
+If you search for prices in Chengdu you'll also see three other kinds of offer. They overlap with hiring a guide, so it helps to know what each one is.
+
+**A charter car with driver (包车).** You hire the car and driver for the day; a guide is extra. Published rates start at about **US$147 for 8 hours / 100 km** in a 5-seat car and **US$168** in a 7-seat car, with fuel, tolls, parking and the driver's meals included. Longer day trips, like Leshan (often 300 km or more round trip), cost more because of the distance. Most drivers don't speak much English, so this works best with a guide or with your plans written in Chinese.
+
+**A bookable private day tour.** Booking platforms list private day tours from Chengdu with an English-speaking guide and a car, priced **per person**. In November 2026, listings for a private Panda Base + Leshan Giant Buddha day started at about **US$170–200 per person**, and a private Panda Base + Sanxingdui day at about **US$210 per person**, usually including hotel pick-up and often the entrance tickets. Check exactly what's included, and note that the per-person price usually drops as your group gets bigger.
+
+**A travel agency ("travel service", 旅行社).** Large agencies such as branches of China International Travel Service or China Youth Travel Service, and many smaller local ones, sell packages that bundle a guide, car, tickets and sometimes hotels. Ask for an itemised quote, so you can compare it with the guide-plus-car prices above.
+
+**Which is cheapest?** For one or two people, a bookable day tour can be good value because tickets and transport are bundled. For a family or a small group, hiring a guide (priced per group) plus a car or train tickets is often cheaper per person.
+
 ## Tipping your guide and driver
 
 Tipping isn't part of everyday life in China, and guides aren't supposed to ask for tips. On private tours with foreign visitors, though, a tip at the end is common and appreciated. Published guidance for 2026 suggests about:
@@ -124,6 +136,9 @@ For everything else about planning your trip, start with our [Chengdu Travel Gui
 - HeroGuide, English tour guide in Chengdu (US$90–220 half day, US$160–380 full day, excluding tickets): https://www.hero-guide.com/chengdu-guide/english
 - QuietRoutes, Chengdu private tour guide (updated 20 Sep 2026; USD 75–450 / RMB 500–3,000 per day): https://quietroutes.com/travel-guide/chengdu-private-tour-guide/
 - Trip.com, Chengdu East to Leshan trains (fastest about 41 minutes; from CNY 30 second class): https://us.trip.com/trains/china/route/chengdu-east-to-leshan/
+- GetYourGuide, "Private tour in Chengdu Panda Base and Leshan Giant Buddha" (per-person price, checked Nov 2026): https://www.getyourguide.com/chengdu-l1697/private-tour-in-chengdu-panda-base-and-leshan-giant-buddha-t844635/
+- GetYourGuide, "Chengdu: Private Day Trip to Sanxingdui and Panda Base" (per-person price, checked Nov 2026): https://www.getyourguide.com/deyang-l154347/chengdu-private-day-trip-to-sanxingdui-and-panda-base-t895293/
+- Tripadvisor, Chengdu private tours with prices (range of private day-tour prices, checked Nov 2026): https://www.tripadvisor.com/Attractions-g297463-Activities-c42-t235-Chengdu_Sichuan.html
 - Into Travel China, "Should I Tip in China?" (2026; ¥100–200 guide, ¥50–100 driver per day on private tours): https://intotravelchina.com/articles/should-i-tip-in-china.html
 - Ticket prices: see the sources in our Panda Base and Sanxingdui guides.
 - Cover photo: Street scene, Kuanzhai Alleys, Chengdu, by Daderot, CC0, via Wikimedia Commons.
