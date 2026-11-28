@@ -14,6 +14,8 @@ _Prepared 2026-10-15. Draft for owner review. Nothing here has been published._
 
 **Published so far:** first-48-hours, tea-food-neighborhoods, after-sunset, panda-base guide, Sanxingdui (revised 11-20), how-to-hire, travel-guide hub, guide cost (11-12), best time for the Panda Base (11-15), Chengdu in winter (11-20).
 
+**Growth backlog (added 2026-11-28, owner request; tracked on the weekly to-do):** backlinks (chengdu-expat follow-up + guest article, Featured.com, Qwoted, outreach to Baba Goes China / ChengduMemo / China Travel Places / WaysChina / Chengdu Travels, Bing Webmaster + IndexNow); r/MeetChengdu per `marketing/reddit/plan.md` then 1 post a week; site SEO (guide↔article "related reading" links, real interest landing pages for /guides?tag=…); 2 articles a week for 4–6 weeks; panda-season title test at ~300 impressions; 5 pins a week.
+
 **New articles (1 a week; reorder when Search Console shows demand):**
 1. Chengdu to Chongqing day trip (asked on Reddit 11-16)
 2. Getting around Chengdu as a foreigner (metro, DiDi, Alipay/WeChat Pay)
