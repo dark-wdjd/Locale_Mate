@@ -1468,6 +1468,172 @@
           "verifiedAt": "2026-11-28T08:00:00.000Z"
         }
       ]
+    },
+    {
+      "slug": "haba",
+      "displayName": "Chengdu Tour Guide Haba",
+      "englishName": "Haba",
+      "seoTitle": "Haba – English Guide & Driver in Chengdu",
+      "shortBio": "An English-speaking guide and driver based in Chengdu since 2007, covering pandas, Dujiangyan, Leshan and western Sichuan routes to Jiuzhaigou and Siguniang.",
+      "longBio": "Haba's public TripAdvisor listing (about 190 reviews) introduces him as an English-speaking tour guide and driver based in Chengdu, guiding since 2007 after graduating from a tourism college. His listed tours include panda visits, Dujiangyan, Mount Qingcheng, the Leshan Giant Buddha, Chengdu city sightseeing, and western Sichuan routes to Siguniang Mountain, Jiuzhaigou, Huanglong and the Zoige grassland. He says he avoids unnecessary shopping stops.",
+      "city": "Chengdu",
+      "languages": "English, Mandarin",
+      "status": "unclaimed",
+      "isClaimed": 0,
+      "isFeatured": 0,
+      "isEditorsPick": 0,
+      "avatarUrl": null,
+      "lastVerifiedAt": "2026-12-05T08:00:00.000Z",
+      "tags": [
+        "english",
+        "pandas",
+        "western-sichuan",
+        "city-classics",
+        "private-tour"
+      ],
+      "sources": [
+        {
+          "platform": "website",
+          "sourceType": "profile",
+          "url": "https://www.tripadvisor.com/Attraction_Review-g297463-d2415503-Reviews-Chengdu_Tour_Guide_Haba-Chengdu_Sichuan.html",
+          "publicTitle": "Chengdu Tour Guide Haba — TripAdvisor listing",
+          "evidenceSummary": "Public 'About': English-speaking tour guide and driver based in Chengdu, guiding since 2007; panda, Dujiangyan, Leshan, city and western Sichuan tours; about 190 reviews.",
+          "isPrimary": 1,
+          "verifiedAt": "2026-12-05T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "summer",
+      "displayName": "Chengdu-Private One-day Tour Guide Summer",
+      "englishName": "Summer",
+      "seoTitle": "Summer – English Guide in Sichuan (Birdwatching)",
+      "shortBio": "A licensed, English-speaking guide based in Chengdu covering Leshan, Emei, Jiuzhaigou and western Sichuan, who also leads birdwatching trips.",
+      "longBio": "Summer's public TripAdvisor listing describes a fully licensed tour operator based in Chengdu who speaks fluent English, with tour experience around Chengdu, Leshan, Mount Emei, Jiuzhaigou, Dujiangyan, Mount Qingcheng, the Shunan Bamboo Forest, Kangding, Danba and the Tibetan areas of Sichuan, and who also works as a professional birdwatching guide.",
+      "city": "Chengdu",
+      "languages": "English, Mandarin",
+      "status": "unclaimed",
+      "isClaimed": 0,
+      "isFeatured": 0,
+      "isEditorsPick": 0,
+      "avatarUrl": null,
+      "lastVerifiedAt": "2026-12-05T08:00:00.000Z",
+      "tags": [
+        "english",
+        "western-sichuan",
+        "private-tour"
+      ],
+      "sources": [
+        {
+          "platform": "website",
+          "sourceType": "profile",
+          "url": "https://www.tripadvisor.com/Attraction_Review-g297463-d7053752-Reviews-Chengdu_Private_One_day_Tour_Guide_Summer-Chengdu_Sichuan.html",
+          "publicTitle": "Chengdu-Private One-day Tour Guide Summer — TripAdvisor listing",
+          "evidenceSummary": "Public 'About': fully licensed, fluent English, based in Chengdu; Leshan, Emei, Jiuzhaigou, Dujiangyan, Kangding, Danba; professional birdwatching guide.",
+          "isPrimary": 1,
+          "verifiedAt": "2026-12-05T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "amy-x",
+      "displayName": "Amy X.",
+      "englishName": "Amy X.",
+      "seoTitle": "Amy X. – Licensed English Guide in Chengdu",
+      "shortBio": "A nationally licensed English-speaking guide (TEM-8) in tourism since 2011, designing private tours in Chengdu and beyond, from panda days to tea and craft experiences.",
+      "longBio": "Amy's public ToursByLocals profile describes her as a nationally licensed English-speaking guide with an English degree and the TEM-8 certificate, working in tourism since 2011. She designs private, customised tours for international guests in Chengdu and the surrounding region, as well as Chongqing, Yunnan, Beijing, Xi'an and Zhangjiajie, including family-friendly panda days, slow city walks and cultural experiences such as tea ceremonies, traditional Chinese medicine and local crafts.",
+      "city": "Chengdu",
+      "languages": "English, Mandarin",
+      "status": "unclaimed",
+      "isClaimed": 0,
+      "isFeatured": 0,
+      "isEditorsPick": 0,
+      "avatarUrl": null,
+      "lastVerifiedAt": "2026-12-05T08:00:00.000Z",
+      "tags": [
+        "english",
+        "pandas",
+        "tea-culture",
+        "city-classics",
+        "private-tour"
+      ],
+      "sources": [
+        {
+          "platform": "website",
+          "sourceType": "profile",
+          "url": "https://www.toursbylocals.com/tour-guides/china/chengdu/guide-profile/amy-x-664d222a96689af34337077b",
+          "publicTitle": "Amy X. — ToursByLocals guide profile",
+          "evidenceSummary": "Public 'About Me': nationally licensed English-speaking guide, TEM-8, in tourism since 2011; private tours in Chengdu and other Chinese cities.",
+          "isPrimary": 1,
+          "verifiedAt": "2026-12-05T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "jason-h",
+      "displayName": "Jason H.",
+      "englishName": "Jason H.",
+      "seoTitle": "Jason H. – English Guide in Chengdu (Private Tours)",
+      "shortBio": "A Chengdu-based English-speaking guide with more than a decade in the travel industry, offering private Panda Base and multi-day Sichuan tours.",
+      "longBio": "Jason's public ToursByLocals profile says he is a Chengdu-based guide with more than a decade of experience in the travel industry, including work with travel agencies in Australia and the UK. His listed tours include a private half-day Panda Base visit and a 10-day nature itinerary, and the profile shows 13 tours delivered with five 5-star reviews.",
+      "city": "Chengdu",
+      "languages": "English, Mandarin",
+      "status": "unclaimed",
+      "isClaimed": 0,
+      "isFeatured": 0,
+      "isEditorsPick": 0,
+      "avatarUrl": null,
+      "lastVerifiedAt": "2026-12-05T08:00:00.000Z",
+      "tags": [
+        "english",
+        "pandas",
+        "city-classics",
+        "private-tour"
+      ],
+      "sources": [
+        {
+          "platform": "website",
+          "sourceType": "profile",
+          "url": "https://www.toursbylocals.com/tour-guides/china/chengdu/guide-profile/jason-h-678c6eb32460319aec435c49",
+          "publicTitle": "Jason H. — ToursByLocals guide profile",
+          "evidenceSummary": "Public profile: Chengdu-based guide, more than a decade in travel, worked with Australian and UK agencies; 13 tours delivered, five 5-star reviews (as of Dec 2026).",
+          "isPrimary": 1,
+          "verifiedAt": "2026-12-05T08:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "slug": "cade-j",
+      "displayName": "Cade J.",
+      "englishName": "Cade J.",
+      "seoTitle": "Cade J. – English Guide in Chengdu (Custom Trips)",
+      "shortBio": "A professional tour guide in Chengdu who helps international visitors plan and customise trips around Chengdu and Sichuan.",
+      "longBio": "Cade's public ToursByLocals profile introduces him as a professional tour guide who helps visitors from around the world customise their trips in Chengdu and Sichuan, especially first-time visitors unsure how things work there. He joined the platform in October 2026.",
+      "city": "Chengdu",
+      "languages": "English, Mandarin",
+      "status": "unclaimed",
+      "isClaimed": 0,
+      "isFeatured": 0,
+      "isEditorsPick": 0,
+      "avatarUrl": null,
+      "lastVerifiedAt": "2026-12-05T08:00:00.000Z",
+      "tags": [
+        "english",
+        "city-classics",
+        "private-tour",
+        "first-time-visitors"
+      ],
+      "sources": [
+        {
+          "platform": "website",
+          "sourceType": "profile",
+          "url": "https://www.toursbylocals.com/tour-guides/china/chengdu/guide-profile/cade-j-69c28fee96c011378e92a1ea",
+          "publicTitle": "Cade J. — ToursByLocals guide profile",
+          "evidenceSummary": "Public profile: professional tour guide in Chengdu customising trips in Chengdu and Sichuan; on the platform since October 2026.",
+          "isPrimary": 1,
+          "verifiedAt": "2026-12-05T08:00:00.000Z"
+        }
+      ]
     }
   ],
   "articles": [
