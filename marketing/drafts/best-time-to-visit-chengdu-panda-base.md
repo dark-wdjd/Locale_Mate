@@ -1,15 +1,15 @@
 ---
 slug: best-time-to-visit-chengdu-panda-base
 title: "Best Time to Visit the Chengdu Panda Base: Month by Month"
-seoTitle: Best Time to Visit Chengdu Panda Base (Season & Month Guide)
-seoDescription: When to visit the Chengdu Panda Base: the best months for active pandas and cubs, how summer heat and winter cold change things, and which dates to avoid.
+seoTitle: "Best Time to See Pandas in Chengdu: Oct–Nov (Month by Month)"
+seoDescription: October–November and March–April are best, and pandas stay active all winter. Month-by-month weather, cubs, crowds and the dates to avoid.
 excerpt: The best season and month to see active giant pandas in Chengdu, when the new cubs go on show, how heat and cold change what you'll see, and the holiday dates to avoid.
 category: Trip planning
 coverImageUrl: /images/panda-base-trio-autumn.webp
 targetQuery: best time to visit chengdu panda base / best season to visit the panda base / when are panda cubs born chengdu
 relatedArticles: [chengdu-panda-base-guide, first-48-hours-in-chengdu, chengdu-travel-guide]
-status: published 2026-11-15
-lastChecked: 2026-11-15
+status: published 2026-11-15; revision DRAFT 2026-12-05 (awaiting owner review)
+lastChecked: 2026-12-05
 ---
 
 ## The short answer
@@ -41,6 +41,10 @@ So a cool morning is the best combination you can get.
 | **December** | Cold | Active; cubs still small | Quiet | Very good |
 
 Weather figures are long-term averages; check the forecast for your dates. Visiting between November and February? See [Chengdu in Winter](/blog/chengdu-in-winter) for what else the city offers in winter.
+
+## Visiting in winter (December to February)
+
+Winter is a good time for the pandas, and a quiet time for the Panda Base. Pandas are built for cold and stay active outdoors through the morning, and outside Chinese New Year the crowds are among the lightest of the year. The base opens at 8:00 from November to February. December and January are cold and often grey, so dress warmly, and see [Chengdu in Winter](/blog/chengdu-in-winter) for what else the city offers at that time of year.
 
 ## When can you see panda cubs?
 
