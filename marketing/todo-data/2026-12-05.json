@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-05",
+ "title": "MeetChengdu this week · 5 Dec",
+ "lede": "Weekly run of 5 December 2026. Approve the items under \"For your approval\" with one message in chat, post the replies and pins, then tick them off. Ticks are saved in this browser.",
+ "scorecard": {
+  "heading": "Scorecard · Google, 27 Nov – 3 Dec",
+  "stats": [
+   {
+    "label": "Impressions (7 days)",
+    "value": "533",
+    "sub": "Goal 1,000/week · 53% (last week 389)",
+    "pct": 53
+   },
+   {
+    "label": "Clicks (7 days)",
+    "value": "4",
+    "sub": "Goal 30/week · 13% (last week 2)",
+    "pct": 13
+   },
+   {
+    "label": "Average position",
+    "value": "20.9",
+    "sub": "Last week 20.0"
+   },
+   {
+    "label": "Indexed pages",
+    "value": "55",
+    "sub": "Last week 45"
+   },
+   {
+    "label": "Public guides",
+    "value": "43",
+    "sub": "+5 this week"
+   },
+   {
+    "label": "Guide profile views",
+    "value": "16",
+    "sub": "New metric, since 28 Nov (bots excluded)"
+   }
+  ],
+  "note": "<b>Highlights:</b> the panda-season article got its first click (137 impressions, position 7.3); someone clicked through on \"chengdu local guide\" (position 8); \"sanxingdui museum tickets\" and \"best time to see pandas in chengdu\" rank #1. The new topic pages already show up in Google (western Sichuan earned a click), and new guide Amber Zhao ranks #5 for her own name. Full report: <span class=\"mono\">marketing/reports/2026-12-05.md</span>."
+ },
+ "approvals": [
+  {
+   "id": "ap-1",
+   "title": "New article: Leshan Giant Buddha Day Trip from Chengdu",
+   "prio": "New",
+   "meta": "~1,020 words · 6 sources",
+   "ctx": "Train, tickets with a passport (80 RMB), stairway vs boat, beating the queues and a day plan. Two new CC0 photos of the Buddha. Draft: <span class=\"mono\">marketing/drafts/leshan-giant-buddha-day-trip.md</span>"
+  },
+  {
+   "id": "ap-2",
+   "title": "New article: Chengdu to Chongqing – Is a Day Trip Worth It?",
+   "prio": "New",
+   "meta": "~730 words · 5 sources",
+   "ctx": "Asked on Reddit (16 Nov). Train (1–1.5 h), a one-day route (Liziba, cableway, Hongyadong at night) and when to stay a night instead. Cover: Hongyadong at night. Draft: <span class=\"mono\">marketing/drafts/chengdu-to-chongqing-day-trip.md</span>"
+  },
+  {
+   "id": "ap-3",
+   "title": "SEO revision: panda-season article title test + winter section",
+   "prio": "Revision",
+   "meta": "baseline (28 days): 366 impressions · position 6.1 · 1 click (0.3% CTR)",
+   "ctx": "It ranks on page 1 but almost nobody clicks. New title puts the answer in the result (\"Best Time to See Pandas in Chengdu: Oct–Nov (Month by Month)\"), a new description says pandas stay active all winter, and a short \"Visiting in winter\" section answers the December/January searches it already gets. Also removes a source whose website has gone offline. URL unchanged. Draft: <span class=\"mono\">marketing/drafts/best-time-to-visit-chengdu-panda-base.md</span>"
+  }
+ ],
+ "guides": [
+  {
+   "slug": "haba",
+   "name": "Haba",
+   "why": "TripAdvisor: English-speaking guide and driver in Chengdu since 2007, ~190 reviews"
+  },
+  {
+   "slug": "summer",
+   "name": "Summer",
+   "why": "TripAdvisor: licensed, fluent English, Sichuan routes; also a birdwatching guide"
+  },
+  {
+   "slug": "amy-x",
+   "name": "Amy X.",
+   "why": "ToursByLocals: nationally licensed English guide, TEM-8, since 2011"
+  },
+  {
+   "slug": "jason-h",
+   "name": "Jason H.",
+   "why": "ToursByLocals: 10+ years in travel, 13 tours delivered, five 5-star reviews"
+  },
+  {
+   "slug": "cade-j",
+   "name": "Cade J.",
+   "why": "ToursByLocals: guide who customises Chengdu and Sichuan trips (new on the platform)"
+  }
+ ],
+ "guide_note": "Xiaohongshu was still logged out in Chrome, so this week's guides come from TripAdvisor and ToursByLocals instead (individual guides only, no photos copied, names as shown on the platforms). One company found (Guide China Tour / \"Jay\") was not added; it's noted for a possible tour-companies section. <b>Please log back in to Xiaohongshu in Chrome</b> before next Saturday.",
+ "tripadvisor": [
+  {
+   "id": "ta-7",
+   "title": "Visit to chengdu late May 2027",
+   "prio": "Do this",
+   "meta": "Chengdu forum · 8 posts, yesterday",
+   "ctx": "Solo traveller, 5 days after 3 days in Chengdu; culture, history, landscapes; ChatGPT suggested Emei and \"Lushan\". Others covered Emei/Leshan; nobody has addressed Lushan or a quieter alternative.",
+   "reply": "Others have covered Emei and Leshan well, so just one thing on the ChatGPT suggestion: the famous Lushan (Mount Lu) is in Jiangxi province, roughly a day's travel from Chengdu, so it doesn't really fit a 5-day trip from there. There is a Lushan county in Ya'an, Sichuan, but it isn't a major sight, so I suspect the two got mixed up.\n\nIf you'd like a quieter second base after Emei and Leshan, Ya'an is worth a look. It's about an hour west of Chengdu by train:\n- Mengding Mountain (Mengdingshan), traditionally called one of the birthplaces of tea growing, with old temples and tea terraces.\n- Bifengxia Panda Base, in green mountains and much quieter than the base in Chengdu.\n- Shangli, a well-preserved old riverside village.\n\nLate May is a nice time for Emei: the summit is much cooler than the city and the forests are green. Take the bus and cable car up to the Golden Summit early in the morning for the best chance of clear views, and walk part of the way down if you enjoy hiking.",
+   "link": "https://www.tripadvisor.com/ShowTopic-g297463-i8702-k15609280-Visit_to_chengdu_late_May_2027-Chengdu_Sichuan.html",
+   "check": "The Ya'an details (Mengding Mountain, Bifengxia, Shangli, about an hour by train) are from my own knowledge, not looked up this week."
+  }
+ ],
+ "tripadvisor_note": "Checked but skipped: \"Late March In Chengdu\" (already answered in detail), older threads unchanged.",
+ "pins": [
+  {
+   "id": "pin-x1",
+   "day": "Day 1",
+   "title": "English-Speaking Sanxingdui Museum Guides",
+   "desc": "The Bronze Age masks of Sanxingdui need interpreting: English-speaking guides who offer commentary at the museum near Chengdu, and how to plan the day trip. #Sanxingdui #Chengdu #ChinaTravel #Museum\nPhoto: Thoslee, CC BY-SA 4.0, via Wikimedia Commons.",
+   "link": "https://www.meetchengdu.com/guides/topic/sanxingdui",
+   "image": "https://www.meetchengdu.com/images/sanxingdui-gold-mask.webp"
+  },
+  {
+   "id": "pin-x2",
+   "day": "Day 2",
+   "title": "Sanxingdui Museum Tickets: Price, Booking & the 18-Minute Train",
+   "desc": "Sanxingdui tickets cost 72 RMB and are booked in advance with your passport. Discounts, opening hours, the train from Chengdu and what a day trip costs. #Sanxingdui #Chengdu #ChinaTravel #TravelTips\nPhoto: Gary Todd, CC0, via Wikimedia Commons.",
+   "link": "https://www.meetchengdu.com/blog/sanxingdui-from-chengdu",
+   "image": "https://www.meetchengdu.com/images/sanxingdui-bronze-heads.webp"
+  },
+  {
+   "id": "pin-x3",
+   "day": "Day 3",
+   "title": "Chengdu Teahouse & Tea Culture Guides",
+   "desc": "Tea in People's Park, mahjong and the slow side of Chengdu life: local English-speaking guides who share the city's teahouse culture. #Chengdu #TeaCulture #ChinaTravel #Teahouse\nPhoto: Daderot, CC0, via Wikimedia Commons.",
+   "link": "https://www.meetchengdu.com/guides/topic/tea-culture",
+   "image": "https://www.meetchengdu.com/images/chengdu-teahouse-peoples-park.webp"
+  },
+  {
+   "id": "pin-x4",
+   "day": "Day 4",
+   "title": "Tea, Food and Neighbourhoods: Plan a Chengdu Day Around What You Love",
+   "desc": "Teahouses, Sichuan food and Chengdu's old neighbourhoods: how to choose experiences, and a local guide, by interest rather than popularity. #Chengdu #SichuanFood #Tea #ChinaTravel\nPhoto: McKay Savage, CC BY 2.0, via Wikimedia Commons.",
+   "link": "https://www.meetchengdu.com/blog/tea-food-and-neighborhoods-chengdu",
+   "image": "https://www.meetchengdu.com/images/cover-tea-food-neighborhoods.webp"
+  },
+  {
+   "id": "pin-x5",
+   "day": "Day 5",
+   "title": "English-Speaking Chengdu City Tour Guides",
+   "desc": "People's Park, Wenshu Monastery, Kuanzhai Alley, Wuhou Shrine and hot pot: English-speaking guides for Chengdu's classic sights. #Chengdu #ChinaTravel #CityTour #Sichuan\nPhoto: Prcmise, CC BY-SA 4.0, via Wikimedia Commons.",
+   "link": "https://www.meetchengdu.com/guides/topic/city-tours",
+   "image": "https://www.meetchengdu.com/images/cover-after-sunset-night.webp"
+  }
+ ],
+ "carryover": [
+  {
+   "id": "co-1",
+   "title": "chengdu-expat follow-up email (+ ask about a guest article)",
+   "prio": "You · 2 min",
+   "meta": "",
+   "ctx": "Listing still not live (checked today, 20 days after submitting). Email text is in chat (27 Nov)."
+  },
+  {
+   "id": "co-2",
+   "title": "Bing Webmaster Tools: import from Search Console",
+   "prio": "You · 5 min",
+   "meta": "",
+   "ctx": "bing.com/webmasters → Import from Google Search Console."
+  },
+  {
+   "id": "co-3",
+   "title": "Featured.com and Qwoted sign-ups",
+   "prio": "You · 30 min",
+   "meta": "",
+   "ctx": "Forward any China/Chengdu travel questions to me and I'll draft answers."
+  },
+  {
+   "id": "co-4",
+   "title": "Create r/MeetChengdu",
+   "prio": "You · 30 min",
+   "meta": "",
+   "ctx": "Steps in marketing/reddit/plan.md; tell me when it exists and I'll prepare the first posts."
+  }
+ ],
+ "asks": [
+  {
+   "id": "ask-1",
+   "title": "Log back in to Xiaohongshu in Chrome",
+   "prio": "Needed",
+   "meta": "",
+   "ctx": "Guide search there has been blocked for two weeks."
+  },
+  {
+   "id": "ask-2",
+   "title": "Monthly screenshots: Cloudflare + Pinterest",
+   "prio": "Due",
+   "meta": "first week of December",
+   "ctx": "Cloudflare Web Analytics (visitors, Core Web Vitals after the image speed-up) and Pinterest analytics.",
+   "label": "Sent"
+  },
+  {
+   "id": "ask-3",
+   "title": "3–5 Reddit posts (screenshots)",
+   "prio": "Ask",
+   "meta": "r/chengdu, r/chinatravel · New",
+   "ctx": "No new screenshots this week, so no Reddit drafts.",
+   "label": "Sent"
+  },
+  {
+   "id": "ask-4",
+   "title": "Decisions",
+   "prio": "Open",
+   "meta": "",
+   "ctx": "(1) Is \"四川英语老导游 nick\" the same person as our Nick? (2) The two Susans and two Shirleys. (3) Tour-companies pilot: should I research 10 small Chengdu agencies next week?",
+   "label": "Answered"
+  }
+ ]
+}

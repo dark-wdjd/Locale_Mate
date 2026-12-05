@@ -8,7 +8,7 @@ category: Trip planning
 coverImageUrl: /images/panda-base-trio-autumn.webp
 targetQuery: best time to visit chengdu panda base / best season to visit the panda base / when are panda cubs born chengdu
 relatedArticles: [chengdu-panda-base-guide, first-48-hours-in-chengdu, chengdu-travel-guide]
-status: published 2026-11-15; revision DRAFT 2026-12-05 (awaiting owner review)
+status: published 2026-11-15; revision DRAFT 2026-12-05 (awaiting owner review: title/description test, winter section, dead source removed)
 lastChecked: 2026-12-05
 ---
 
@@ -52,7 +52,7 @@ Most of the Panda Base's cubs are born between **July and September**, many of t
 
 Visitor guides put the cubs' **public debut around late September or early October**, and the best window for seeing them as small, fluffy, rolling youngsters is roughly **October to December**, when they're two to five months old.
 
-A caveat: whether any cubs are on view depends on that year's births and on the base's daily arrangements. Some days the nurseries have nothing on show, so treat cubs as a bonus rather than a promise.
+A caveat: whether any cubs are on view depends on that year's births and on the base's daily arrangements, so treat cubs as a bonus rather than a promise.
 
 ## Dates to avoid
 
@@ -91,7 +91,6 @@ If you'd like someone to explain what you're seeing (which panda is which, and h
 
 - Travel China With Me, "Best Time to See Pandas in Chengdu" (2026; best months, cub births and debut, nurseries, heat threshold about 26°C, crowd periods): https://travelchinawith.me/giant-panda/best-time-to-see-pandas-in-chengdu/
 - Chengdu Giant Panda Breeding Research Foundation, "Pandas are Very Active in Winter!": https://www.pandafoundation.cn/en/News/PNews/2016-11-04/3976.html
-- GoChinaTravel, Chengdu Panda Base (last verified 5 Nov 2026; pandas moved indoors in heat; nurseries can have nothing on view): https://gochinatravel.org/en/chengdu/chengdu-panda-base
 - Climates to Travel, Chengdu climate (monthly averages; April and October most comfortable): https://www.climatestotravel.com/climate/china/chengdu
 - China Travel, Chengdu weather by month (rainy season June–September; July and August wettest): https://www.chinatravel.com/chengdu/weather
 - Travel China Guide, Chinese New Year 2027 (6 February; public holiday 5–12 February): https://www.travelchinaguide.com/essential/holidays/chinese-new-year.htm

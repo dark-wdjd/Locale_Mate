@@ -17,4 +17,10 @@ _Board: Chengdu Travel Tips (pinterest.com/meetchengdu). 5 pins a week from 2026
 | w4 | 2026-11-28 | /blog/best-time-to-visit-chengdu-panda-base | panda-base-trio-autumn.webp | Drafted |
 | w5 | 2026-11-28 | /guides/topic/pandas | panda-base-sleeping.webp | Drafted |
 
-**Not pinned yet:** /blog/tea-food-and-neighborhoods-chengdu, /guides/topic/sanxingdui, /guides/topic/western-sichuan, /guides/topic/tea-culture, /guides/topic/city-tours, /for-guides (skip: for guides, not travellers).
+| x1 | 2026-12-05 | /guides/topic/sanxingdui | sanxingdui-gold-mask.webp | Drafted |
+| x2 | 2026-12-05 | /blog/sanxingdui-from-chengdu | sanxingdui-bronze-heads.webp | Drafted |
+| x3 | 2026-12-05 | /guides/topic/tea-culture | chengdu-teahouse-peoples-park.webp | Drafted |
+| x4 | 2026-12-05 | /blog/tea-food-and-neighborhoods-chengdu | cover-tea-food-neighborhoods.webp | Drafted |
+| x5 | 2026-12-05 | /guides/topic/city-tours | cover-after-sunset-night.webp | Drafted |
+
+**Not pinned yet:** /guides/topic/western-sichuan (needs a Jiuzhaigou/western Sichuan photo), /blog/getting-around-chengdu (pinned once), Leshan and Chongqing articles once published.
