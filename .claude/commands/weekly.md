@@ -6,6 +6,8 @@ Run the MeetChengdu weekly routine. Read `memory.md` (change log + latest state)
 
 **Goal:** phase 1 of the marketplace plan — maximum English-language impressions and clicks. Standing rules: no outreach to guides; the owner posts everything; no links in TripAdvisor replies; Reddit replies disclose ("I run…") if they link; ≤2 sources per guide; never change URLs; edit each page at most once every 3–4 weeks; new articles, revisions and SEO fixes wait for the owner's approval (guides are the exception, see step 2).
 
+**After anything goes live** (new/changed articles, new guides, topic pages): also run `node scripts/indexnow.mjs <url> [url…]` to notify Bing/IndexNow (no daily quota; Google still needs Search Console requests).
+
 Node: `export NVM_DIR="$HOME/.nvm" && . "$NVM_DIR/nvm.sh" && nvm use 20`. Seed: `node --env-file=.env.production scripts/seed-content.mjs`. Push static images before seeding content that references them.
 
 ## 1. Data and scorecard
