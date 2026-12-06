@@ -3,6 +3,7 @@ import { marked } from "marked";
 import { translations } from "../../client/src/lib/translations";
 import { forGuides } from "../../client/src/lib/forGuidesContent";
 import { TOPICS, topicByTag, topicPath, topicsForTags } from "../../client/src/lib/topics";
+import { primarySourcePlatform, sourcePlatformName } from "../../client/src/lib/sources";
 import { getBlogPostBySlug, getGuideBySlug, getTopicPage, listBlogPosts, listGuides } from "../db";
 
 // Public origin used for canonical URLs, the sitemap and robots.txt.
@@ -184,7 +185,7 @@ async function resolvePage(pathname: string): Promise<ResolvedPage> {
       guide.tags.length && `Interests: ${guide.tags.map(tag => tag.name).join(", ")}`,
     ].filter(Boolean) as string[];
     const sources = guide.sources
-      .map(source => `<li>${link(source.url, source.publicTitle ?? "Public source")} (${escapeHtml(PLATFORM_LABELS[source.platform] ?? source.platform)} ${escapeHtml(source.sourceType)})${source.evidenceSummary ? `<p>${escapeHtml(source.evidenceSummary)}</p>` : ""}</li>`)
+      .map(source => `<li>${link(source.url, source.publicTitle ?? "Public source")} (${escapeHtml(source.platform === "media" ? "Media" : sourcePlatformName(source))} ${escapeHtml(source.sourceType)})${source.evidenceSummary ? `<p>${escapeHtml(source.evidenceSummary)}</p>` : ""}</li>`)
       .join("");
     const similar = guide.similarGuides.length
       ? `<h2>${escapeHtml(en("guide.similarGuides"))}</h2><ul>${guide.similarGuides.map(other => `<li>${link(`/guides/${other.slug}`, guideName(other))}</li>`).join("")}</ul>`
@@ -204,7 +205,7 @@ async function resolvePage(pathname: string): Promise<ResolvedPage> {
       body: page(
         guideName(guide),
         guide.shortBio,
-        `${guide.englishName && guide.englishName !== guide.displayName ? `<p>Xiaohongshu account: ${escapeHtml(guide.displayName)}</p>` : ""}<p>${escapeHtml(guide.longBio ?? "")}</p><p>${escapeHtml(facts.join(" · "))}</p><h2>Public sources</h2><ul>${sources}</ul>${similar}${articles}${reading}${topicLinks}<p>${escapeHtml(en("guide.disclaimer"))}</p>`,
+        `${guide.englishName && guide.englishName !== guide.displayName ? `<p>Name on ${escapeHtml(primarySourcePlatform(guide.sources) ?? "Xiaohongshu")}: ${escapeHtml(guide.displayName)}</p>` : ""}<p>${escapeHtml(guide.longBio ?? "")}</p><p>${escapeHtml(facts.join(" · "))}</p><h2>Public sources</h2><ul>${sources}</ul>${similar}${articles}${reading}${topicLinks}<p>${escapeHtml(en("guide.disclaimer"))}</p>`,
       ),
       jsonLd: {
         "@context": "https://schema.org",
@@ -267,7 +268,6 @@ function setTag(html: string, pattern: RegExp, replacement: string) {
   return pattern.test(html) ? html.replace(pattern, replacement) : html.replace("</head>", `    ${replacement}\n  </head>`);
 }
 
-const PLATFORM_LABELS: Record<string, string> = { xiaohongshu: "Xiaohongshu", douyin: "Douyin", media: "Media", website: "Website" };
 
 const NOINDEX = `<meta name="robots" content="noindex" />`;
 

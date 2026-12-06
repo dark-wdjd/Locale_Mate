@@ -33,6 +33,7 @@ import { trpc } from "@/lib/trpc";
 import { cn } from "@/lib/utils";
 import { forGuides, type Bilingual } from "@/lib/forGuidesContent";
 import { TOPICS, topicByTag, topicPath, topicsForTags } from "@/lib/topics";
+import { primarySourcePlatform, sourcePlatformName } from "@/lib/sources";
 
 // The JPG stays as the social-share (og:image) default; the page itself shows the lighter WebP.
 const HERO_IMAGE = "/images/chengdu-hero-anshun-bridge.jpg";
@@ -424,8 +425,8 @@ export function GuidesDirectoryPage() {
 
 function SourcePlatform({ source }: { source: GuideSource }) {
   const { t } = useLanguage();
-  const labels = { xiaohongshu: "Xiaohongshu", douyin: "Douyin", media: t("common.source.media"), website: t("common.source.website") };
-  return <span>{labels[source.platform]} · {t(`common.source.${source.sourceType}`)}</span>;
+  const name = source.platform === "media" ? t("common.source.media") : sourcePlatformName(source, t("common.source.website"));
+  return <span>{name} · {t(`common.source.${source.sourceType}`)}</span>;
 }
 
 function OffsiteSourceButton({ guide, source }: { guide: GuideSummary; source: GuideSource }) {
@@ -456,7 +457,7 @@ function OffsiteSourceButton({ guide, source }: { guide: GuideSummary; source: G
       </Button>
       <Dialog open={open} onOpenChange={setOpen}>
         <DialogContent className="rounded-[1.5rem] sm:max-w-lg">
-          <DialogHeader><DialogTitle className="font-serif text-2xl">{t("guide.offsiteTitle")}</DialogTitle><DialogDescription className="pt-2 leading-6">{t("guide.offsiteDescription", { platform: source.platform === "xiaohongshu" ? "Xiaohongshu" : source.platform === "douyin" ? "Douyin" : t("common.source.website") })}</DialogDescription></DialogHeader>
+          <DialogHeader><DialogTitle className="font-serif text-2xl">{t("guide.offsiteTitle")}</DialogTitle><DialogDescription className="pt-2 leading-6">{t("guide.offsiteDescription", { platform: sourcePlatformName(source, t("common.source.website")) })}</DialogDescription></DialogHeader>
           <div className="rounded-xl bg-muted p-4 text-sm leading-6 text-muted-foreground"><strong className="text-foreground">{t("guide.beforeArrange")}</strong> {t("guide.beforeArrangeCopy")}</div>
           <DialogFooter><Button variant="outline" onClick={() => setOpen(false)} className="rounded-full">{t("guide.stay")}</Button><Button onClick={leave} disabled={record.isPending} className="rounded-full">{record.isPending ? t("guide.recording") : t("guide.continue")}<ArrowUpRight className="size-4" /></Button></DialogFooter>
         </DialogContent>
@@ -512,7 +513,7 @@ export function GuideDetailPage() {
           <Link href="/guides" className="inline-flex items-center gap-2 text-sm font-semibold text-[#4f5b53] hover:text-[#17382f]"><ArrowLeft className="size-4" /> {t("guide.back")}</Link>
           <div className="mt-9 grid gap-8 lg:grid-cols-[auto_1fr_.42fr] lg:items-start">
             <GuideAvatar name={item.displayName} avatarUrl={item.avatarUrl} large />
-            <div><div className="flex flex-wrap gap-2">{item.isEditorsPick && <Tag active>{t("common.editorReviewed")}</Tag>}<Tag>{item.isClaimed ? t("common.claimed") : t("common.unclaimedProfile")}</Tag></div><h1 className="mt-5 font-serif text-5xl font-semibold tracking-[-0.05em] text-[#17382f] sm:text-6xl">{guideName(item)}</h1>{item.englishName && item.englishName !== item.displayName && <p className="mt-3 text-sm text-muted-foreground">{t("guide.accountName", { name: item.displayName })}</p>}<p className="mt-5 max-w-3xl text-base leading-8 text-[#4f5b53]">{item.shortBio}</p><div className="mt-6 flex flex-wrap gap-2">{item.tags.map(tag => <Tag key={tag.id}>{language === "zh" ? t(`tag.${tag.slug}`) : tag.name}</Tag>)}</div></div>
+            <div><div className="flex flex-wrap gap-2">{item.isEditorsPick && <Tag active>{t("common.editorReviewed")}</Tag>}<Tag>{item.isClaimed ? t("common.claimed") : t("common.unclaimedProfile")}</Tag></div><h1 className="mt-5 font-serif text-5xl font-semibold tracking-[-0.05em] text-[#17382f] sm:text-6xl">{guideName(item)}</h1>{item.englishName && item.englishName !== item.displayName && <p className="mt-3 text-sm text-muted-foreground">{t("guide.accountName", { platform: primarySourcePlatform(item.sources) ?? "Xiaohongshu", name: item.displayName })}</p>}<p className="mt-5 max-w-3xl text-base leading-8 text-[#4f5b53]">{item.shortBio}</p><div className="mt-6 flex flex-wrap gap-2">{item.tags.map(tag => <Tag key={tag.id}>{language === "zh" ? t(`tag.${tag.slug}`) : tag.name}</Tag>)}</div></div>
             <div className="rounded-[1.5rem] border border-[#17382f]/12 bg-white/55 p-5"><p className="text-xs font-bold uppercase tracking-[0.18em] text-[#743926]">{t("guide.status")}</p><dl className="mt-4 grid gap-4 text-sm"><div><dt className="text-[#4f5b53]">{t("guide.location")}</dt><dd className="mt-1 font-semibold text-[#17382f]">{item.city}</dd></div><div><dt className="text-[#4f5b53]">{t("guide.languages")}</dt><dd className="mt-1 font-semibold text-[#17382f]">{item.languages}</dd></div><div><dt className="text-[#4f5b53]">{t("guide.reviewed")}</dt><dd className="mt-1 font-semibold text-[#17382f]">{item.lastVerifiedAt ? new Date(item.lastVerifiedAt).toLocaleDateString(language === "zh" ? "zh-CN" : "en-US", { year: "numeric", month: "short", day: "numeric" }) : t("guide.reviewUnavailable")}</dd></div></dl></div>
           </div>
         </div>
