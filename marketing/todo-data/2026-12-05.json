@@ -44,21 +44,21 @@
   {
    "id": "ap-1",
    "title": "New article: Leshan Giant Buddha Day Trip from Chengdu",
-   "prio": "New",
+   "prio": "Approved · live 5 Dec ✓",
    "meta": "~1,020 words · 6 sources",
    "ctx": "Train, tickets with a passport (80 RMB), stairway vs boat, beating the queues and a day plan. Two new CC0 photos of the Buddha. Draft: <span class=\"mono\">marketing/drafts/leshan-giant-buddha-day-trip.md</span>"
   },
   {
    "id": "ap-2",
    "title": "New article: Chengdu to Chongqing – Is a Day Trip Worth It?",
-   "prio": "New",
+   "prio": "Approved · live 5 Dec ✓",
    "meta": "~730 words · 5 sources",
    "ctx": "Asked on Reddit (16 Nov). Train (1–1.5 h), a one-day route (Liziba, cableway, Hongyadong at night) and when to stay a night instead. Cover: Hongyadong at night. Draft: <span class=\"mono\">marketing/drafts/chengdu-to-chongqing-day-trip.md</span>"
   },
   {
    "id": "ap-3",
    "title": "SEO revision: panda-season article title test + winter section",
-   "prio": "Revision",
+   "prio": "Approved · live 5 Dec ✓",
    "meta": "baseline (28 days): 366 impressions · position 6.1 · 1 click (0.3% CTR)",
    "ctx": "It ranks on page 1 but almost nobody clicks. New title puts the answer in the result (\"Best Time to See Pandas in Chengdu: Oct–Nov (Month by Month)\"), a new description says pandas stay active all winter, and a short \"Visiting in winter\" section answers the December/January searches it already gets. Also removes a source whose website has gone offline. URL unchanged. Draft: <span class=\"mono\">marketing/drafts/best-time-to-visit-chengdu-panda-base.md</span>"
   }
