@@ -84,7 +84,7 @@ export const TOPICS: Topic[] = [
       "Western Sichuan's mountain routes (Jiuzhaigou and Huanglong, Siguniang Mountain, Bipenggou, and the Tibetan areas of Ganzi and Aba) involve long drives, altitude and changing road conditions. An English-speaking guide who knows the routes can handle the logistics and explain the culture along the way.",
       DIRECTORY_NOTE,
     ],
-    articleSlugs: ["chengdu-travel-guide", "chengdu-in-winter", "english-speaking-guide-chengdu-cost"],
+    articleSlugs: ["leshan-giant-buddha-day-trip", "chengdu-travel-guide", "chengdu-in-winter"],
     faq: [
       {
         q: "Can I visit Jiuzhaigou as a day trip from Chengdu?",
@@ -153,6 +153,8 @@ export const ARTICLE_TOPIC: Record<string, string> = {
   "chengdu-travel-guide": "city-tours",
   "chengdu-in-winter": "city-tours",
   "english-speaking-guide-chengdu-cost": "city-tours",
+  "leshan-giant-buddha-day-trip": "western-sichuan",
+  "chengdu-to-chongqing-day-trip": "city-tours",
 };
 
 // Always worth reading before contacting any guide.

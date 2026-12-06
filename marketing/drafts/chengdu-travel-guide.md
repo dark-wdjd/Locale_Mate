@@ -55,8 +55,9 @@ Tea culture is a big part of daily life here. Our guide to [tea, food and neighb
 ## Day trips from Chengdu
 
 - **Sanxingdui.** Extraordinary Bronze Age masks and figures, 20 minutes away by high-speed train. Full guide: [Visiting Sanxingdui from Chengdu](/blog/sanxingdui-from-chengdu).
-- **Leshan Giant Buddha.** The world's largest ancient stone Buddha, carved into a cliff above the river. It's a classic day trip; many visitors combine it with Mount Emei over two days.
+- **Leshan Giant Buddha.** The world's largest ancient stone Buddha, carved into a cliff above the river. It's a classic day trip; many visitors combine it with Mount Emei over two days. Full guide: [Leshan Giant Buddha Day Trip from Chengdu](/blog/leshan-giant-buddha-day-trip).
 - **Dujiangyan and Qingcheng Mountain.** A 2,000-year-old irrigation system that still works, paired with one of the birthplaces of Taoism.
+- **Chongqing.** The mountain city of stacked streets, river views and fiery hot pot, about an hour away by high-speed train. See [Chengdu to Chongqing: Is a Day Trip Worth It?](/blog/chengdu-to-chongqing-day-trip).
 - **Jiuzhaigou and Huanglong.** Turquoise lakes and travertine terraces in the mountains north of Chengdu. Too far for a day trip; plan at least two nights.
 
 ## Getting around and paying

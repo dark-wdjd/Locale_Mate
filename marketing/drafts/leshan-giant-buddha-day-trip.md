@@ -8,7 +8,7 @@ category: Trip planning
 coverImageUrl: /images/leshan-giant-buddha-head.webp
 targetQuery: leshan giant buddha day trip from chengdu / leshan giant buddha tickets / chengdu to leshan train / leshan buddha boat or walk
 relatedArticles: [chengdu-travel-guide, sanxingdui-from-chengdu, getting-around-chengdu]
-status: DRAFT 2026-12-05 (awaiting owner review)
+status: published 2026-12-05
 lastChecked: 2026-12-05
 ---
 

@@ -8,7 +8,7 @@ category: Trip planning
 coverImageUrl: /images/chongqing-hongyadong-night.webp
 targetQuery: chengdu to chongqing day trip / chengdu to chongqing train / chongqing one day itinerary / is chongqing worth a day trip
 relatedArticles: [getting-around-chengdu, chengdu-travel-guide, leshan-giant-buddha-day-trip]
-status: DRAFT 2026-12-05 (awaiting owner review)
+status: published 2026-12-05
 lastChecked: 2026-12-05
 ---
 
