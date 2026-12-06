@@ -8,6 +8,7 @@ Styles live in tools/todo-head.html; the output reuses the same artifact URL.
 """
 import html
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -102,6 +103,18 @@ def build(data):
         inner = '\n    <div style="display:grid;gap:14px">' + "".join(pin(p) for p in data["pins"]) + "\n    </div>"
         parts.append(section("pin", "Pinterest", "pin", f'{len(data["pins"])} pins this week (one a day)', inner))
 
+    carry = data.get("carry")
+    carry_ids = []
+    if carry:
+        old = (ROOT / carry["from"]).read_text()
+        blocks = []
+        for cid in carry["ids"]:
+            m = re.search(r'\n\s*<article class="card" data-id="' + re.escape(cid) + r'">.*?</article>', old, re.S)
+            if m:
+                blocks.append(m.group(0))
+                carry_ids.append(cid)
+        parts.append(section("cw", "Last week", "site", carry.get("heading", "Still open from last week"), "".join(blocks), carry.get("note", "")))
+
     if data.get("carryover"):
         inner = "".join(card(x["id"], x["title"], x["prio"], x.get("meta", ""), x["ctx"]) for x in data["carryover"])
         parts.append(section("co", "Still open", "site", "Carried over from previous weeks", inner))
@@ -130,6 +143,14 @@ document.addEventListener("click", ev => {{
 const KEY = "{key}";
 let state = {{}};
 try {{ state = JSON.parse(localStorage.getItem(KEY) || "{{}}"); }} catch (_) {{ state = {{}}; }}
+// Items carried over from last week keep the ticks made on last week's page.
+const PREV_KEY = {json.dumps(carry["key"]) if carry else "null"};
+const CARRIED = {json.dumps(carry_ids)};
+if (PREV_KEY) {{
+  let prev = {{}};
+  try {{ prev = JSON.parse(localStorage.getItem(PREV_KEY) || "{{}}"); }} catch (_) {{ prev = {{}}; }}
+  CARRIED.forEach(id => {{ const k = "done-" + id; if (state[k] === undefined && prev[k]) state[k] = true; }});
+}}
 const boxes = [...document.querySelectorAll('label.posted input[type="checkbox"]')];
 function render() {{
   let done = 0;

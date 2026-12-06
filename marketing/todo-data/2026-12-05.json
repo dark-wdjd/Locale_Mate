@@ -146,36 +146,6 @@
    "image": "https://www.meetchengdu.com/images/cover-after-sunset-night.webp"
   }
  ],
- "carryover": [
-  {
-   "id": "co-1",
-   "title": "chengdu-expat follow-up email (+ ask about a guest article)",
-   "prio": "You · 2 min",
-   "meta": "",
-   "ctx": "Listing still not live (checked today, 20 days after submitting). Email text is in chat (27 Nov)."
-  },
-  {
-   "id": "co-2",
-   "title": "Bing Webmaster Tools: import from Search Console",
-   "prio": "You · 5 min",
-   "meta": "",
-   "ctx": "bing.com/webmasters → Import from Google Search Console."
-  },
-  {
-   "id": "co-3",
-   "title": "Featured.com and Qwoted sign-ups",
-   "prio": "You · 30 min",
-   "meta": "",
-   "ctx": "Forward any China/Chengdu travel questions to me and I'll draft answers."
-  },
-  {
-   "id": "co-4",
-   "title": "Create r/MeetChengdu",
-   "prio": "You · 30 min",
-   "meta": "",
-   "ctx": "Steps in marketing/reddit/plan.md; tell me when it exists and I'll prepare the first posts."
-  }
- ],
  "asks": [
   {
    "id": "ask-1",
@@ -208,5 +178,28 @@
    "ctx": "(1) Is \"四川英语老导游 nick\" the same person as our Nick? (2) The two Susans and two Shirleys. (3) Tour-companies pilot: should I research 10 small Chengdu agencies next week?",
    "label": "Answered"
   }
- ]
+ ],
+ "carry": {
+  "from": "todo-archive/todo-2026-11-28.html",
+  "key": "meetchengdu-todo-2026-11-28",
+  "ids": [
+   "ta-5",
+   "ta-6",
+   "rd-7",
+   "rd-8",
+   "rd-9",
+   "pin-w1",
+   "pin-w2",
+   "pin-w3",
+   "pin-w4",
+   "pin-w5",
+   "gr-1",
+   "gr-5",
+   "gr-2",
+   "gr-3",
+   "gr-6"
+  ],
+  "heading": "Still open from last week (28 Nov)",
+  "note": "Everything from last week's page that you post or do yourself. Anything you already ticked there shows as done here. Approvals from last week all shipped on 28 Nov."
+ }
 }
