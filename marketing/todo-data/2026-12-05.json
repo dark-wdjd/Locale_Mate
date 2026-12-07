@@ -201,5 +201,44 @@
   ],
   "heading": "Still open from last week (28 Nov)",
   "note": "Everything from last week's page that you post or do yourself. Anything you already ticked there shows as done here. Approvals from last week all shipped on 28 Nov."
- }
+ },
+ "reddit": [
+  {
+   "id": "rd-10",
+   "title": "Any advice on my China budget? Would love some insight",
+   "prio": "Do this",
+   "meta": "r/chinatravel · posted 6 Dec, 1 comment",
+   "ctx": "Australian, solo, 20 days in February 2027: Chongqing, Chengdu, Beijing, Shanghai. Flights ~850 AUD, hotels ~200 AUD/night (4–5 star, central). Asks whether that's overboard and what on-the-ground costs look like.",
+   "reply": "Your budget looks comfortable rather than overboard. A few notes:\n\n- **Check your dates against Chinese New Year:** in 2027 it falls on 6 February. The week or two around it is the busiest travel period of the year: trains and flights sell out, hotel prices jump, and some small restaurants close for a few days. If you overlap, book intercity trains the moment they go on sale (usually 15 days ahead, on Trip.com) and lock in hotels early. The upside is that the big cities get quieter and festive.\n- **Hotels:** AUD 200 a night goes a long way in China. In Chongqing and Chengdu that's international 5-star territory; Beijing and Shanghai cost more but it's still fine.\n- **On the ground, per day (rough):**\n  - Food: 100–250 RMB mixing noodles, dumplings and hot pot with the odd nicer dinner (hotel restaurants and Western food cost more).\n  - City transport: metro rides 2–7 RMB; DiDi rides across town mostly 20–50 RMB.\n  - Sights are cheap: e.g. Chengdu Panda Base 55 RMB, Forbidden City 60 RMB; the Great Wall at Mutianyu is about 40 RMB plus 100–140 for the cable car.\n  - So roughly 300–500 RMB (about AUD 65–110) a day, before intercity travel and splurges.\n- **Intercity (high-speed, 2nd class):** Chongqing–Chengdu about 100 RMB (1–1.5 h); Beijing–Shanghai about 550–700 RMB (4.5–6 h). Chengdu–Beijing is 7–8+ hours by train, so a domestic flight often makes more sense.\n- Set up Alipay (or WeChat Pay) with your card before you go; almost everything is paid by phone.\n\nHave a great trip!",
+   "check": "Uses Reddit markdown (bold, bullets). Prices are approximate ranges; CNY 2027 = 6 Feb. No link."
+  },
+  {
+   "id": "rd-11",
+   "title": "Chengdu hotel: Upper House or Six Senses?",
+   "prio": "If time",
+   "meta": "r/chinatravel · 6 days ago, 7 comments",
+   "ctx": "Leaning towards Six Senses (other hotels are in big cities) but wants to walk around Chengdu too. Is the city far from Six Senses, and which is more convenient for the pandas?",
+   "reply": "They're really two different trips:\n\n- **Six Senses Qing Cheng Mountain** is a mountain resort near Dujiangyan, about 60–70 km from central Chengdu, so an hour or more each way by car. You won't be strolling around the city from there; every visit to Chengdu becomes a planned outing.\n- **Upper House** is in Taikoo Li, right in the centre. You can walk to Chunxi Road, Daci Temple and the Taikoo Li lanes, and Kuanzhai Alley and People's Park are a short metro or taxi ride away.\n\n**Pandas depend on which base you mean.** The main Chengdu Panda Base is in the north of the city, roughly 30–40 minutes by car from Upper House and well over an hour from Six Senses. But Six Senses is only 10–15 minutes from the Dujiangyan panda centres (Panda Valley and the Dujiangyan base), which are smaller and much quieter, and the hotel runs trips there.\n\nIf you have 4+ nights, a common split is 2 in the city (food, walking, the main panda base early in the morning) and 2 at Six Senses (Qingcheng Mountain, the Dujiangyan irrigation system, the Dujiangyan pandas). If you can only pick one and walking the city matters, I'd go Upper House.\n\nI run a small Chengdu travel site and wrote up how to do the main panda base, if it helps: https://www.meetchengdu.com/blog/chengdu-panda-base-guide",
+   "check": "Read the 7 existing comments first; if someone already gave the same split, shorten to the panda-base point. Link is disclosed (\"I run…\")."
+  },
+  {
+   "id": "rd-12",
+   "title": "Affordable bathhouse recommendations in Chengdu?",
+   "prio": "Do this",
+   "meta": "r/chinatravel · 2 days ago",
+   "ctx": "Wants a big 洗浴中心 with hot pools, saunas, relaxation areas, ideally buffet or cinema. Can't find reliable prices; asks about 24-hour vs day/hourly tickets. Budget 250 RMB max, wants to walk in without booking.",
+   "reply": "250 RMB is plenty for a Chengdu bathhouse. Rough idea of how it works:\n\n- **Price:** a standard ticket at a big spa complex (pools, saunas, steam rooms, lounge, nap area, usually fruit and drinks) is typically around 100–250 RMB, and most let you stay overnight on the same ticket. Some include a buffet; at others it's an add-on. Massages and treatments are always extra.\n- **Shorter visits:** hourly tickets are rare. A few hours usually costs the same as the full ticket, though some places have a cheaper daytime ticket.\n- **Walk-ins are normal.** You'll pay the counter price; the cheapest deals are vouchers on Meituan/Dianping, which may need a Chinese phone number.\n- **Finding one:** search 洗浴 or 汗蒸 in Dianping or Amap and sort by rating; the big ones advertise 自助餐 (buffet) and 影院 (cinema) in their photos. Pick somewhere with a high rating and lots of reviews.\n\nTips: bring your passport for registration at the front desk. You get a wristband that you use for everything inside and settle when you leave. The bathing areas are separated by gender and you bathe nude; in the shared lounges, restaurant and cinema everyone wears the pyjamas they give you.",
+   "check": "No specific venue named (couldn't verify current prices of individual places). No link."
+  },
+  {
+   "id": "rd-13",
+   "title": "Affordable gyms in Chengdu that accept foreigners?",
+   "prio": "If time",
+   "meta": "r/chinatravel · 4 days ago, 5 comments",
+   "ctx": "Wants a cheap gym day pass or short-term membership; some gyms required a Chinese ID number to buy a day pass.",
+   "reply": "That ID problem is common: many chain gyms' booking systems are built around Chinese ID numbers and a Chinese phone number. What tends to work:\n\n- **Hotel gyms:** many international hotels sell day passes to non-guests for the gym and pool (one central hotel charges 180 RMB a day, for example), and some do weekly or monthly passes. Ask at the front desk.\n- **Leke Fitness (乐刻):** a big pay-per-use chain with lots of branches in Chengdu. Booking is through their app/mini-program, which usually wants a Chinese number, but some branches will register you with a passport at the desk if you ask in person.\n- **Independent gyms, boxing gyms and CrossFit boxes** are usually more flexible than the chains, especially in areas with lots of foreigners (Tongzilin, the Hi-Tech Zone, Financial City). Ask for a 次卡 (pay-per-visit card) or 月卡 (monthly card).\n\nBring your passport, and it helps to have this ready on your phone: 我是外国人，可以用护照办单次卡吗？(\"I'm a foreigner; can I buy a single-visit pass with my passport?\")",
+   "check": "Read the 5 existing comments first; add only what's missing. No link."
+  }
+ ],
+ "reddit_note": "Drafted 6 Dec from your 4 screenshots. Only rd-11 has a link (disclosed). Carried Reddit items from last week are in the carry-over section below."
 }
