@@ -27,6 +27,7 @@ Node: `export NVM_DIR="$HOME/.nvm" && . "$NVM_DIR/nvm.sh" && nvm use 20`. Seed: 
 
 ## 4. Community
 - TripAdvisor: Chengdu forum `ShowForum-g297463-i8702`, Sichuan `ShowForum-g297462-i8701`, China `ShowForum-g294211-i501` (scan for Chengdu/Sichuan questions). Read whole threads (page text can be blocked; strip non-ASCII via javascript if needed). Draft replies only for threads where the question is still open and recent; no links.
+- Featured.com / HARO: the owner gets a daily Featured "All-in-One" digest; ask in the to-do for any relevant journalist requests, and draft 100–200 word answers for the ones they forward (check deadlines and whether the outlet allows AI-assisted answers).
 - Reddit: blocked for our tools. Draft replies only from screenshots/text the owner sent this week; ask for 3–5 new ones in the to-do list.
 - Pinterest: **5 pins a week** (owner decision 2026-11-28): pins for the newest live articles plus topic pages (/guides/topic/…) and older articles that haven't had a pin yet; vary the photos (each pin a different image). Title ≤100, description with hashtags + photo credit, link, image URL. Keep a running list of what has been pinned in `marketing/pins.md` to avoid repeats.
 
