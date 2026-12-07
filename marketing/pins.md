@@ -9,13 +9,13 @@ _Board: Chengdu Travel Tips (pinterest.com/meetchengdu). 5 pins a week from 2026
 | 3 | 2026-11-08 | /blog/chengdu-travel-guide | chengdu-hero-anshun-bridge.jpg | Posted |
 | 4 | 2026-11-08 | /blog/how-to-hire-english-speaking-guide-chengdu | chengdu-teahouse-peoples-park.webp | Posted |
 | 5 | 2026-11-08 | /blog/chengdu-panda-base-guide | panda-base-red-pandas.webp | Posted |
-| 6 | 2026-11-12 | /blog/english-speaking-guide-chengdu-cost | chengdu-kuanzhai-alley.webp | Drafted (to-do 12 Nov) |
-| 7 | 2026-11-12 | /blog/first-48-hours-in-chengdu | cover-first-48-hours-panda.jpg | Drafted (to-do 12 Nov) |
-| w1 | 2026-11-28 | /blog/chengdu-in-winter | chengdu-winter-hotpot.webp | Drafted |
-| w2 | 2026-11-28 | /blog/chengdu-in-winter | chengdu-winter-wintersweet.webp | Drafted |
-| w3 | 2026-11-28 | /blog/getting-around-chengdu | chengdu-metro-train.webp | Drafted |
-| w4 | 2026-11-28 | /blog/best-time-to-visit-chengdu-panda-base | panda-base-trio-autumn.webp | Drafted |
-| w5 | 2026-11-28 | /guides/topic/pandas | panda-base-sleeping.webp | Drafted |
+| 6 | 2026-11-12 | /blog/english-speaking-guide-chengdu-cost | chengdu-kuanzhai-alley.webp | Posted |
+| 7 | 2026-11-12 | /blog/first-48-hours-in-chengdu | cover-first-48-hours-panda.jpg | Posted |
+| w1 | 2026-11-28 | /blog/chengdu-in-winter | chengdu-winter-hotpot.webp | Posted |
+| w2 | 2026-11-28 | /blog/chengdu-in-winter | chengdu-winter-wintersweet.webp | Posted |
+| w3 | 2026-11-28 | /blog/getting-around-chengdu | chengdu-metro-train.webp | Posted |
+| w4 | 2026-11-28 | /blog/best-time-to-visit-chengdu-panda-base | panda-base-trio-autumn.webp | Posted |
+| w5 | 2026-11-28 | /guides/topic/pandas | panda-base-sleeping.webp | Posted |
 
 | x1 | 2026-12-05 | /guides/topic/sanxingdui | sanxingdui-gold-mask.webp | Drafted |
 | x2 | 2026-12-05 | /blog/sanxingdui-from-chengdu | sanxingdui-bronze-heads.webp | Drafted |
@@ -24,3 +24,6 @@ _Board: Chengdu Travel Tips (pinterest.com/meetchengdu). 5 pins a week from 2026
 | x5 | 2026-12-05 | /guides/topic/city-tours | cover-after-sunset-night.webp | Drafted |
 
 **Not pinned yet:** /guides/topic/western-sichuan (needs a Jiuzhaigou/western Sichuan photo), /blog/getting-around-chengdu (pinned once), /blog/leshan-giant-buddha-day-trip (leshan-giant-buddha-full.webp / -head.webp), /blog/chengdu-to-chongqing-day-trip (chongqing-hongyadong-night.webp) — live since 2026-12-05.
+
+## Stats snapshot 2026-12-06 (owner screenshot; impressions / saves / outbound clicks)
+Hire guide 60/1/1 · First 48 hours 42/0/1 · Panda base guide 26/0/0 · Sanxingdui 26/0/0 · Travel guide 25/0/0 · Red pandas 19/0/0 · Cost (Kuanzhai) 11/0/0 · Wintersweet 4 · Winter hotpot 3 · Metro 1 · Best time (trio) 0 · Pandas topic (sleeping) 0 — new pins 2026-12-06. Total ≈217 impressions, 2 clicks. x1–x5 not posted yet.
