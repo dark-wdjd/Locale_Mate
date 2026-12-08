@@ -1,6 +1,13 @@
-# LocalMate China — Project Memory
+# MeetChengdu (ex-LocalMate China) — Project Memory
 
 _Last updated: 2026-12-07. This file records the project state, decisions, and next steps so work can resume at any time._
+
+## 📍 Current status (2026-12-07, checked against the live sitemap)
+- **Phase 1 (traffic).** Live: **40 public guides** (43 rows in seed-data, 3 `removed`), **13 published articles** (+1 archived), 5 topic pages, /for-guides. ⚠️ The 11-28 and 12-05 reports said 38 and 43 guides because they counted the 3 removed rows. The real numbers were 35 and 40. From now on, count only non-`removed` guides.
+- **Scorecard (27 Nov–3 Dec):** 533 impressions (53% of the 1,000 target), 4 clicks (target 30), average position 20.9, 55 pages indexed. Phase-2 trigger not met yet. That needs 4 weeks in a row at ≥1,000 impressions and ≥30 clicks.
+- **Next weekly run: Sat 12-12.** Owner-requested items: Bing Webmaster check plus a screenshot; the chengdu-expat listing/reply; pitches to GoKunming and ArdorAsia; Qwoted and Featured scan; ≥5 guides; 2 articles plus 1 SEO revision.
+- **Re-checks due:** cost article ~12-19 (baseline position 30.5); panda-season revision ~12-26 (baseline position 6.1, CTR 0.3%); "2026"→"2027" titles in late December; Pinterest screenshot in early January.
+- **Waiting on the owner:** create r/MeetChengdu; post pins x1–x5 and Reddit replies rd-10..13; decide on the two Susans, the two Shirleys and nick; decide on the tour-company pilot; say whether they have their own Chengdu photos for guest posts; say whether to keep the 7 guide names in the how-to-hire article; find the Cloudflare login email; Render Starter upgrade (still free plan).
 
 ## 🗓️ 2026-12-06: growth channels day (Bing, Featured, Qwoted, site email, Pinterest/Cloudflare review, Reddit)
 Detailed notes for each item are in the 12-05 section below (Bing/IndexNow, guest posts, site email, Qwoted, Cloudflare). Summary and decisions:
@@ -278,7 +285,8 @@ Typecheck (`pnpm check`) passes as of this session's changes; the 19-test suite 
 
 GitHub pushes from this machine use the `dark-wdjd` account via the `gh` CLI (`gh auth status` to confirm).
 
-## Remaining work (in priority order)
+## Remaining work (in priority order) — ⚠️ STALE (written 2026-08/10)
+_Superseded by "Current status" at the top and by the weekly to-do. Items 1 and 4 are done (indexing is tracked weekly; the how-to-hire article is published). Item 3 (guide outreach) is on hold until the owner starts phase 2. Kept for history._
 
 1. **Check Google Search Console indexing status** (new property: https://www.meetchengdu.com, set up 2026-10-14). The sitemap has shown "Success" since 2026-09-09, but nobody has checked indexed-page counts since. Also confirm that UptimeRobot is still pinging and that the new FAQ / internal-link changes look right in URL Inspection. Original note: 0 pages were indexed as of the 2026-08-30 pause; check the **Pages** report, and use **URL Inspection → Request Indexing** on the homepage if it's still empty. (Sitemap already submitted; verification already done — see 2026-08-26–30 session above.)
 2. **Resolve the two-"Susan" situation** (see 2026-08-23 note above) — confirm with owner whether both are wanted, and if so consider a small copy tweak so visitors can tell them apart.
@@ -296,4 +304,4 @@ GitHub pushes from this machine use the `dark-wdjd` account via the `gh` CLI (`g
 - Public blog list orders by `sortOrder` asc, then featured/date (`server/db.ts` `listBlogPosts`); only `published` status is shown — the methodology post is `archived`, not deleted.
 - Content lives in the database; `scripts/seed-content.mjs` is idempotent (safe to re-run) and is the source of truth for re-creating it.
 - `listGuides()` in `server/db.ts` hard-caps `limit` at 100 (`Math.min(input.limit ?? 24, 100)`) regardless of what's requested — anything that needs *all* guides (like the sitemap route) must loop with `offset` rather than requesting a huge limit.
-- This is a fully client-side-rendered SPA (wouter router, no SSR/prerendering) — `server/_core/vite.ts` serves the same `index.html` for every route in both dev and prod via a catch-all. Per-page `<title>`/meta/JSON-LD is all injected client-side after React mounts (`usePageMeta`/`useStructuredData` hooks in `PublicPages.tsx`), which works for Google but not for crawlers that don't execute JS — a known, accepted tradeoff, not a bug.
+- (Partly outdated since 2026-10-14/15: `server/_core/seo.ts` now injects per-route title/meta/canonical, server-side JSON-LD and full article bodies into the HTML. The rest of the app still renders client-side.) This is a fully client-side-rendered SPA (wouter router, no SSR/prerendering) — `server/_core/vite.ts` serves the same `index.html` for every route in both dev and prod via a catch-all. Per-page `<title>`/meta/JSON-LD is all injected client-side after React mounts (`usePageMeta`/`useStructuredData` hooks in `PublicPages.tsx`), which works for Google but not for crawlers that don't execute JS — a known, accepted tradeoff, not a bug.
