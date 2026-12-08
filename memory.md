@@ -1,6 +1,18 @@
 # LocalMate China — Project Memory
 
-_Last updated: 2026-12-05. This file records the project state, decisions, and next steps so work can resume at any time._
+_Last updated: 2026-12-07. This file records the project state, decisions, and next steps so work can resume at any time._
+
+## 🗓️ 2026-12-06: growth channels day (Bing, Featured, Qwoted, site email, Pinterest/Cloudflare review, Reddit)
+Detailed notes for each item are in the 12-05 section below (Bing/IndexNow, guest posts, site email, Qwoted, Cloudflare). Summary and decisions:
+- **Bing Webmaster Tools:** imported www.meetchengdu.com only (onrender URL 301s). IndexNow live: `node scripts/indexnow.mjs <urls>` / `--all` after every publish (63 URLs submitted 12-06, HTTP 202). Owner asked to be reminded in the 12-12 run to check Bing (Sitemaps, IndexNow, URL Inspection, Search Performance; `site:meetchengdu.com` on bing.com). Bing clicks show only in Bing Webmaster; Google only in Search Console; DuckDuckGo/ChatGPT referrals only in Cloudflare.
+- **Featured.com:** now an AI PR search tool (old expert Q&A moved to Connectively; HARO is free at helpareporter.com). Owner set up the daily "All-in-One" workflow (email). First search: only 1 request (Transit Tomorrow, AI travel apps, unlinked mention, due 12-16 — optional, low value). Its 40-name journalist list was unfiltered; Steven Jiang/Denni Hu not pitched.
+- **Guest posts:** `marketing/outreach/guest-posts.md` (GoKunming, ArdorAsia first; avoid link-selling "write for us" sites; xyzAsia etc. forbid AI content and need original photos → asked the owner whether they have own Chengdu photos — unanswered).
+- **Site email:** hello@meetchengdu.com (Porkbun forwarding to the owner's Gmail; "20" = 20 free forwarding addresses, not 20 emails).
+- **Qwoted:** registered with hello@ (Gmail rejected). Chrome is logged in; 7 pitch credits on 12-06. First scan found nothing suitable. Weekly routine now scans Qwoted every Saturday, saves only open China/Asia-travel requests, drafts answers; the owner sends. **If Qwoted (or Xiaohongshu) is logged out: never log in; ask the owner at the top of the to-do + final message, then rescan when they say they've logged in.**
+- **Pinterest stats 12-06** (impressions/saves/clicks): hire-guide 60/1/1, first-48h 42/0/1, panda guide 26, Sanxingdui 26, travel guide 25, red pandas 19, cost 11, new pins 0–4 → total ≈217 impressions, 2 clicks. Practical "how-to/cost/itinerary" titles do best; panda pins underperform. pins.md updated (#6, #7, w1–w5 posted; x1–x5 still to post). Next Pinterest screenshot early January.
+- **Cloudflare:** the owner doesn't know which email the Cloudflare account uses (not recorded anywhere); told them how to find it (search mail for "Cloudflare", Chrome password manager, Google sign-in). Record the login email (never the password) once known. **Owner decision: phase-2 metrics = Search Console (≥1,000 impr + ≥30 clicks/week × 4) + /admin/analytics guide views & source clicks (read from the DB in the weekly run); Cloudflare only a monthly side note.**
+- **Reddit:** 4 replies drafted into the 12-05 to-do (rd-10 China budget 20 days/CNY 2027 = 6 Feb; rd-11 Upper House vs Six Senses, link to panda-base guide with "I run…"; rd-12 bathhouses, no venue names; rd-13 gyms for foreigners). To-do artifact now version 12.
+- Still open from the owner: create r/MeetChengdu; post x1–x5 pins and rd-10..13; decisions on nick/Susans/Shirleys and the tour-company pilot; whether they have own photos for guest posts.
 
 ## 🗓️ 2026-12-05: second weekly run
 - Report `marketing/reports/2026-12-05.md`: 533 impressions / 4 clicks / avg position 20.9 (27 Nov–3 Dec); 55 pages indexed; first click on the panda-season article; "chengdu local guide" click at position 8; topic pages already ranking (western Sichuan got a click). Own analytics: 16 guide-profile views since 28 Nov.
