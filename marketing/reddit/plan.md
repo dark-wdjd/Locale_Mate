@@ -2,6 +2,12 @@
 
 _Written 2026-10-21. A plan only; nothing has been created or posted yet. Do it whenever you have time; each step says what to fill in._
 
+> ⚠️ **2026-12-10: the owner's account was permanently banned from r/Chengdu** after a disclosed bar-crawl reply that linked /blog/after-sunset-fun-in-chengdu. The owner sent one polite appeal through modmail (draft below in chat). Rules from now on:
+> - **Never post or comment in r/Chengdu**, and never use another account there (ban evasion can get the account suspended site-wide).
+> - **No links to meetchengdu.com in other communities' comments** (r/chinatravel etc.) for at least 4–6 weeks. Answer questions without links to rebuild trust. A link only when someone asks for one, with disclosure, and at most occasionally.
+> - Links belong in our own r/MeetChengdu, the profile bio and Pinterest.
+> - The 12-05 draft rd-11 (r/chinatravel) had a link. Remove it before posting.
+
 ---
 
 ## 1. Why do this

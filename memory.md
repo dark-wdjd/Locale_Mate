@@ -9,6 +9,10 @@ _Last updated: 2026-12-07. This file records the project state, decisions, and n
 - **Re-checks due:** cost article ~12-19 (baseline position 30.5); panda-season revision ~12-26 (baseline position 6.1, CTR 0.3%); "2026"→"2027" titles in late December; Pinterest screenshot in early January.
 - **Waiting on the owner:** create r/MeetChengdu; post pins x1–x5 and Reddit replies rd-10..13; decide on the two Susans, the two Shirleys and nick; decide on the tour-company pilot; say whether they have their own Chengdu photos for guest posts; say whether to keep the 7 guide names in the how-to-hire article; find the Cloudflare login email; Render Starter upgrade (still free plan).
 
+## 🚫 2026-12-10: banned from r/Chengdu
+- A comment answering a bar-crawl question (disclosed, one link to /blog/after-sunset-fun-in-chengdu, drafted by Claude 12-09) got the owner's Reddit account **permanently banned from r/Chengdu**. The owner sent one appeal via modmail. Rules are now in `marketing/reddit/plan.md`: no r/Chengdu at all, no alt accounts, and **no site links in other subs' comments for 4–6 weeks** (links only in r/MeetChengdu, the bio and Pinterest). Reddit drafts in the weekly run must be link-free by default.
+- Other outreach 12-07: podcast pitches sent to TravelHubChina Audio and Did They Tell U That (log: `marketing/outreach/podcasts-and-media.md`).
+
 ## 🗓️ 2026-12-06: growth channels day (Bing, Featured, Qwoted, site email, Pinterest/Cloudflare review, Reddit)
 Detailed notes for each item are in the 12-05 section below (Bing/IndexNow, guest posts, site email, Qwoted, Cloudflare). Summary and decisions:
 - **Bing Webmaster Tools:** imported www.meetchengdu.com only (onrender URL 301s). IndexNow live: `node scripts/indexnow.mjs <urls>` / `--all` after every publish (63 URLs submitted 12-06, HTTP 202). Owner asked to be reminded in the 12-12 run to check Bing (Sitemaps, IndexNow, URL Inspection, Search Performance; `site:meetchengdu.com` on bing.com). Bing clicks show only in Bing Webmaster; Google only in Search Console; DuckDuckGo/ChatGPT referrals only in Cloudflare.
