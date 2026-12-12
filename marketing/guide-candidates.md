@@ -2,7 +2,7 @@
 
 _Maintained by the weekly routine (`/weekly`). Rules: publicly advertises English guiding in Chengdu/Sichuan; only self-published info; no private contact details; max 2 sources; no duplicates. Doubtful → "For your decision", never straight to the site._
 
-Current public guides: 43 (as of 2026-12-05).
+Current public guides: 44 (as of 2026-12-12; 47 rows in seed-data, 3 `removed`). Earlier counts here included the removed rows.
 
 ## Added
 | Week | Slug | Account name | Platform | Why they qualify |
@@ -16,6 +16,10 @@ Current public guides: 43 (as of 2026-12-05).
 | 2026-12-05 | amy-x | Amy X. | ToursByLocals | Nationally licensed English guide, TEM-8, in tourism since 2011 |
 | 2026-12-05 | jason-h | Jason H. | ToursByLocals | Chengdu guide, 10+ years in travel; 13 tours delivered, five 5-star reviews |
 | 2026-12-05 | cade-j | Cade J. | ToursByLocals | Professional guide customising Chengdu/Sichuan trips; on the platform since Oct 2026 |
+| 2026-12-12 | kate-h | Kate H. | GoWithGuide | Public profile: licensed professional guide, Chengdu native; English and Japanese; private chauffeured tours (cooking, pandas, custom) |
+| 2026-12-12 | ziva-j | Ziva J. | GoWithGuide | Public profile: licensed English-speaking guide based in Chengdu, 5 years; Chengdu, western Sichuan and Tibet |
+| 2026-12-12 | michelle-x | Michelle X. | GoWithGuide | Public profile: tour guide in Chengdu for 5+ years, fluent English; 3 five-star reviews |
+| 2026-12-12 | jason-l | Jason L. | GoWithGuide | Public profile: guide / driver-guide in Chengdu and Sichuan, English; 10 five-star reviews since 2023. Different listing from jason-h (ToursByLocals: different surname initial, background and platform) |
 
 ## For your decision
 | Found | Account name | Platform | Link | Question |
@@ -33,9 +37,12 @@ Current public guides: 43 (as of 2026-12-05).
 ## Rejected
 | Found | Account name | Reason |
 |---|---|---|
+| 2026-12-12 | Holly Z. (GoWithGuide supplier 117048) | Same person as our `holly` (same background: former cruise-ship worker, working holiday, Chengdu English guide). holly already has 2 sources, so not added as a source either |
+| 2026-12-12 | Amy X., Cade J. (GoWithGuide) | Already listed (amy-x, cade-j) from ToursByLocals |
 | 2026-11-28 | 成都英语导游 (680008dd…) | Retired; now trains guides rather than guiding (bio) |
 | 2026-11-28 | 成都英语导游Lucy (65042205…) | No bio and no posts yet; re-check later |
 | 2026-11-28 | 四川英语导游Elowen (681b5fc4…) | Just licensed; posts are exam prep and a Huashan trip, no Sichuan guiding yet; re-check later |
 | 2026-11-28 | 成都英语导游Barry (64fd5c1e…) | 2 posts, 6 followers; too little evidence; re-check later |
 
-**To check next week:** 九寨沟英文导游AllenTourJiuZhaiGo, BK在九寨沟, 锦城锦礼(Lee) (Panda Base docent), 四川英汉双语导游 七七 (1 post). Searches still to run: 乐山/峨眉/都江堰 英语导游, English tour guide Chengdu, Douyin. Note: Xiaohongshu logged the Chrome profile out after about 10 searches on 2026-11-28 and was still logged out on 2026-12-05, so that week used TripAdvisor and ToursByLocals instead. Owner needs to log back in to Xiaohongshu in Chrome. Also still to check: GoWithGuide Chengdu (gowithguide.com/china/chengdu).
+**To check next week:** 九寨沟英文导游AllenTourJiuZhaiGo, BK在九寨沟, 锦城锦礼(Lee) (Panda Base docent), 四川英汉双语导游 七七 (1 post), 维克托瓦 (Sichuan University grad student, part-time English guide, post 12-01: check whether she advertises guiding). Searches still to run: 乐山/峨眉/都江堰 英语导游, 熊猫基地英文讲解, English tour guide Chengdu, Douyin, TripAdvisor guide listings (Private Sightseeing Tours).
+2026-12-12: Xiaohongshu was logged in again. 成都英语导游 / 四川英语导游 / 成都英文导游 user searches turned up only people already listed or already rejected. On the 4th search (九寨沟英文导游) it showed a **Security Verification (scan the QR with the RED app)**. Stopped there per the rules; the owner needs to scan it in Chrome before the next run. GoWithGuide Chengdu is fully checked (7 guides: 4 added, 3 already listed). ToursByLocals Chengdu has only the 3 already listed.

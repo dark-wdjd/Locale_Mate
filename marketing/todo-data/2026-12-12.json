@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-12",
+ "title": "MeetChengdu this week · 12 Dec",
+ "lede": "Weekly run of 12 December 2026. Approve the items under \"For your approval\" with one message in chat, post the replies, pitch and pins, then tick them off. Ticks are saved in this browser.",
+ "scorecard": {
+  "heading": "Scorecard · Google, 4–10 Dec",
+  "stats": [
+   {
+    "label": "Impressions (7 days)",
+    "value": "598",
+    "sub": "Goal 1,000/week · 60% (last week 533)",
+    "pct": 60
+   },
+   {
+    "label": "Clicks (7 days)",
+    "value": "10",
+    "sub": "Goal 30/week · 33% (last week 4)",
+    "pct": 33
+   },
+   {
+    "label": "Average position",
+    "value": "14.2",
+    "sub": "Last week 20.9"
+   },
+   {
+    "label": "Indexed pages",
+    "value": "63",
+    "sub": "Last week 55"
+   },
+   {
+    "label": "Public guides",
+    "value": "44",
+    "sub": "+4 this week (earlier counts included 3 removed rows)"
+   },
+   {
+    "label": "Guide profile views",
+    "value": "50",
+    "sub": "Last week 16 · 10 clicks out to guides' profiles"
+   }
+  ],
+  "note": "<b>Best week so far:</b> clicks more than doubled and the average position improved by almost 7 places. The Sanxingdui revision worked (13.8 → 7.3 three weeks after the edit), and the cost article jumped from 26 to 6.5 after its 28 Nov revision. The Chongqing day-trip article is already the 2nd-biggest page by impressions a week after publishing. Last week's new guides got 31 of the 50 profile views. Full report: <span class=\"mono\">marketing/reports/2026-12-12.md</span>."
+ },
+ "approvals": [
+  {
+   "id": "ap-4",
+   "title": "New article: Dujiangyan and Mount Qingcheng – A Day Trip from Chengdu",
+   "prio": "Approve?",
+   "meta": "~960 words · 9 sources · 2 new photos",
+   "ctx": "Next in the content queue, and a TripAdvisor thread this week asks exactly this. The train from Xipu, tickets with a passport (~80 RMB each), the three parts of the irrigation system, the front mountain vs the rear, and a one-day plan. Cover: a suspension bridge over the Min River; inline photo of Jianfu Palace. Prices and hours vary between sources and are marked [VERIFY]. Draft: <span class=\"mono\">marketing/drafts/dujiangyan-qingcheng-day-trip.md</span>"
+  },
+  {
+   "id": "ap-5",
+   "title": "New article: Chengdu Teahouses and Mahjong – How to Join In",
+   "prio": "Approve?",
+   "meta": "~860 words · 4 sources · 1 new photo",
+   "ctx": "Queue item #5, and it gives the tea-culture topic page an article to link to. How a teahouse works (gaiwan, free refills, 15–40 RMB), ear cleaning (agree the price first), where to go (Heming Teahouse, Wenshu Monastery), and Sichuan mahjong in five rules. Cover: tea and mahjong tables under the trees (CC0). Draft: <span class=\"mono\">marketing/drafts/chengdu-teahouses-mahjong.md</span>"
+  },
+  {
+   "id": "ap-6",
+   "title": "SEO revision: Panda Base guide → tips, booking, gates and route",
+   "prio": "Approve?",
+   "meta": "baseline (7 days): 39 impressions · position 27.4 · 0 clicks",
+   "ctx": "It shows up for \"panda base travel tips\", \"where to sign up for the giant panda base\", \"panda base itinerary\" and \"south/west gate\", but on pages 5–9, because it doesn't answer them directly. Adds a short answer at the top, a step-by-step \"How to book as a foreigner\", a simple route inside the park, two more tips and related links. Nothing removed; URL unchanged. New title: \"Chengdu Panda Base Tips: Booking, Gates and a Simple Route\". Draft: <span class=\"mono\">marketing/drafts/chengdu-panda-base-guide.md</span>"
+  }
+ ],
+ "guides": [
+  {
+   "slug": "kate-h",
+   "name": "Kate H.",
+   "why": "GoWithGuide: licensed guide, Chengdu native; English and Japanese; private chauffeured days (cooking, pandas)"
+  },
+  {
+   "slug": "ziva-j",
+   "name": "Ziva J.",
+   "why": "GoWithGuide: licensed English-speaking guide based in Chengdu, 5 years; Chengdu, western Sichuan and Tibet"
+  },
+  {
+   "slug": "michelle-x",
+   "name": "Michelle X.",
+   "why": "GoWithGuide: tour guide in Chengdu for 5+ years, fluent English; 3 five-star reviews"
+  },
+  {
+   "slug": "jason-l",
+   "name": "Jason L.",
+   "why": "GoWithGuide: guide and driver-guide in Chengdu and Sichuan since 2023; 10 five-star reviews (a different person from Jason H.)"
+  }
+ ],
+ "guide_note": "4 this week, one short of the target. Xiaohongshu was logged in again, but the first three searches only found guides we already list, and the 4th search showed a <b>Security Verification (scan the QR code with the RED app)</b>, so I stopped. GoWithGuide's 7 Chengdu guides are now all checked (Holly Z. is our existing Holly). Indexing requested for all four profiles, and Bing notified.",
+ "tripadvisor": [
+  {
+   "id": "ta-8",
+   "title": "First China Trip (23 Days) – Dujiangyan + Qingcheng on the day they leave for Xi'an?",
+   "prio": "Do this",
+   "meta": "China forum · 9 posts, today",
+   "ctx": "A couple in October 2027 asks (Q8–9) whether to fit Dujiangyan and Mount Qingcheng into the day they travel on to Xi'an, and how to get between them. Their plan: Xipu 8:30 → Dujiangyan, both sites, luggage in storage, then the 16:53 train from Lidui Park to Xi'an. Roccia said keep it as a separate day trip; nobody has answered whether their plan works.",
+   "reply": "Your plan can work, with one change: do it the other way round.\n\nYour Xi'an train leaves from Lidui Park, which is right by the Dujiangyan scenic area. So take the morning train to Qingchengshan station instead, do the mountain first, and finish at Dujiangyan. That way the last stretch is a short walk to the station rather than a taxi from the mountain against the clock.\n\nRough timings:\n- Mount Qingcheng (front mountain): 3-4 hours. Most people take the cable car up and walk down past the temples; it's all stone steps.\n- Taxi or DiDi from the Qingcheng gate to Dujiangyan: about 20-30 minutes.\n- Dujiangyan: 2-3 hours to walk the riverside and see the Fish Mouth levee, the spillway and the bottle-neck channel.\n\nWith an 8:30 start you'd be done around 15:30-16:00, which still leaves a buffer for passport and security checks before a 16:53 train. In late October both sites close around 17:00-17:30, so you won't lose anything by finishing early.\n\nThe weak point is luggage. I wouldn't count on left-luggage at the small intercity stations, so confirm that before you commit. If it isn't available, the separate day trip Roccia suggested is the safer choice.",
+   "link": "https://www.tripadvisor.com/ShowTopic-g294211-i642-k15610313-First_China_Trip_23_Days_Looking_for_advice_on_itinerary-China.html",
+   "check": "Timings come from this week's Dujiangyan article research. I haven't checked whether their 8:30 Xipu train stops at Qingchengshan (many trains on that line do). No link."
+  }
+ ],
+ "tripadvisor_note": "Chengdu and Sichuan forums: nothing new since last week (the late-May thread is ta-7, carried below).",
+ "reddit": [
+  {
+   "id": "rd-11b",
+   "title": "Chengdu hotel: Upper House or Six Senses? (link removed)",
+   "prio": "If time",
+   "meta": "r/chinatravel · from last week · now link-free",
+   "ctx": "Leaning towards Six Senses (other hotels are in big cities) but wants to walk around Chengdu too. Is the city far from Six Senses, and which is more convenient for the pandas?",
+   "reply": "They're really two different trips:\n\n- **Six Senses Qing Cheng Mountain** is a mountain resort near Dujiangyan, about 60–70 km from central Chengdu, so an hour or more each way by car. You won't be strolling around the city from there; every visit to Chengdu becomes a planned outing.\n- **Upper House** is in Taikoo Li, right in the centre. You can walk to Chunxi Road, Daci Temple and the Taikoo Li lanes, and Kuanzhai Alley and People's Park are a short metro or taxi ride away.\n\n**Pandas depend on which base you mean.** The main Chengdu Panda Base is in the north of the city, roughly 30–40 minutes by car from Upper House and well over an hour from Six Senses. But Six Senses is only 10–15 minutes from the Dujiangyan panda centres (Panda Valley and the Dujiangyan base), which are smaller and much quieter, and the hotel runs trips there.\n\nIf you have 4+ nights, a common split is 2 in the city (food, walking, the main panda base early in the morning) and 2 at Six Senses (Qingcheng Mountain, the Dujiangyan irrigation system, the Dujiangyan pandas). If you can only pick one and walking the city matters, I'd go Upper House.",
+   "check": "Same draft as last week's rd-11 but with the link removed (r/Chengdu ban on 10 Dec; no site links in other subs until mid-January). Before posting: one source says the Dujiangyan panda base closed for renovation from 23 Apr 2026, and I couldn't confirm that the hotel runs trips there. If unsure, cut the sentence about the hotel's trips. If you already posted rd-11, ignore this card."
+  }
+ ],
+ "reddit_note": "No new screenshots this week. The account is banned from r/Chengdu since 10 Dec, so all drafts are for other subs and link-free until mid-January.",
+ "pitches": [
+  {
+   "id": "pt-1",
+   "title": "Podcast pitch: China Travel Podcast with Wei Chen",
+   "prio": "Do this",
+   "meta": "podcasts@paris2tokyo.com · English · 113 episodes, latest 21 Nov",
+   "ctx": "From Featured (10 Dec). The host travels through China slowly, city by city (Beijing, Qinghai, Guilin, Tianjin…), and there's no Chengdu episode yet. Send from your Gmail; the subject is the first line.",
+   "reply": "Subject: A Chengdu / Sichuan episode idea\n\nHi Wei,\n\nI've been listening to the China Travel Podcast and like how you take one region at a time and let it unfold, rather than rushing through a checklist.\n\nI run MeetChengdu (meetchengdu.com), an independent English-language guide to Chengdu for visitors: the Panda Base and when pandas are actually active, Sanxingdui, getting around as a foreigner, and day trips to Leshan, Dujiangyan and Chongqing, plus a directory of English-speaking local guides.\n\nIf Sichuan is on your route, I'd be happy to help: as a guest on an episode about Chengdu's slow side (teahouses, parks, the panda mornings), or just with a short fact sheet on what first-time visitors find hardest there.\n\nThanks for making the show.\n\n[Your name]\nMeetChengdu – https://www.meetchengdu.com",
+   "check": "Replace [Your name]. Logged in marketing/outreach/podcasts-and-media.md; tell me when it's sent."
+  }
+ ],
+ "pitches_note": "The two podcast pitches you sent on 7 Dec (TravelHubChina Audio, Did They Tell U That): did either reply? If not, I'll draft one short follow-up each around 17 Dec. Optional, weaker fit: Chasing China (expat life, chasingchina@web.de); say if you want a draft.",
+ "pins": [
+  {
+   "id": "pin-y1",
+   "day": "Day 1",
+   "title": "Leshan Giant Buddha Day Trip from Chengdu: Train, Tickets & Tips",
+   "desc": "The world's largest ancient stone Buddha is under an hour from Chengdu by fast train. How to book with a passport, stairway or boat, and how to beat the queues. #Leshan #GiantBuddha #Chengdu #ChinaTravel\nPhoto: Suicasmo, CC0, via Wikimedia Commons.",
+   "link": "https://www.meetchengdu.com/blog/leshan-giant-buddha-day-trip",
+   "image": "https://www.meetchengdu.com/images/leshan-giant-buddha-full.webp"
+  },
+  {
+   "id": "pin-y2",
+   "day": "Day 2",
+   "title": "Chengdu to Chongqing: Is a Day Trip Worth It?",
+   "desc": "Chongqing is 1–1.5 hours from Chengdu by high-speed train. A one-day route (Liziba, the cableway, Hongyadong at night) and when to stay a night instead. #Chongqing #Chengdu #ChinaTravel #DayTrip\nPhoto: GeoffLeng, CC BY-SA 4.0, via Wikimedia Commons.",
+   "link": "https://www.meetchengdu.com/blog/chengdu-to-chongqing-day-trip",
+   "image": "https://www.meetchengdu.com/images/chongqing-hongyadong-night.webp"
+  },
+  {
+   "id": "pin-y3",
+   "day": "Day 3",
+   "title": "Chengdu Panda Base: How Foreigners Book with a Passport",
+   "desc": "Book a morning session, bring your passport, arrive before opening and see the pandas while they eat. Tickets, gates and getting around the Chengdu Panda Base. #Panda #Chengdu #ChinaTravel #GiantPanda\nPhoto: MspreilsCN, CC BY 4.0, via Wikimedia Commons.",
+   "link": "https://www.meetchengdu.com/blog/chengdu-panda-base-guide",
+   "image": "https://www.meetchengdu.com/images/panda-base-grounds.webp"
+  },
+  {
+   "id": "pin-y4",
+   "day": "Day 4",
+   "title": "English-Speaking Guides for Western Sichuan & Day Trips",
+   "desc": "Leshan, Emei, Jiuzhaigou and the Tibetan plateau: English-speaking local guides who lead trips beyond Chengdu. #Sichuan #Jiuzhaigou #Leshan #ChinaTravel\nPhoto: Suicasmo, CC0, via Wikimedia Commons.",
+   "link": "https://www.meetchengdu.com/guides/topic/western-sichuan",
+   "image": "https://www.meetchengdu.com/images/leshan-giant-buddha-head.webp"
+  },
+  {
+   "id": "pin-y5",
+   "day": "Day 5",
+   "title": "Find an English-Speaking Local Guide in Chengdu",
+   "desc": "44 independent English-speaking guides in Chengdu, each listed with links to their own public profiles so you can check them yourself. Pandas, food, Sanxingdui and day trips. #Chengdu #TourGuide #ChinaTravel #Panda\nPhoto: Enricoroberto5, CC BY-SA 3.0, via Wikimedia Commons.",
+   "link": "https://www.meetchengdu.com/guides",
+   "image": "https://www.meetchengdu.com/images/panda-base-bamboo.webp"
+  }
+ ],
+ "carry": {
+  "from": "todo-archive/todo-2026-12-05.html",
+  "key": "meetchengdu-todo-2026-12-05",
+  "ids": [
+   "ta-7",
+   "rd-10",
+   "rd-12",
+   "rd-13",
+   "pin-x1",
+   "pin-x2",
+   "pin-x3",
+   "pin-x4",
+   "pin-x5",
+   "gr-6"
+  ],
+  "heading": "Still open from last week (5 Dec)",
+  "note": "Things you post or do yourself, carried with their ticks. rd-11 is replaced by the link-free rd-11b above. Older items from 28 Nov (TripAdvisor ta-5/6, Reddit rd-7–9) have been dropped as stale; the growth tasks you've already done (chengdu-expat follow-up, Bing, Featured, Qwoted) are dropped too."
+ },
+ "asks": [
+  {
+   "id": "ask-5",
+   "title": "Qwoted: account temporarily disabled",
+   "prio": "Needed",
+   "meta": "support@qwoted.com",
+   "ctx": "Qwoted showed: \"Your account has been temporarily disabled… Please contact support@qwoted.com to reconnect.\" It doesn't say why; one possibility is their system flagging the weekly automated scans from Chrome. I didn't try to log in. If you want to keep Qwoted, email support from hello@meetchengdu.com, and tell me whether to keep scanning it each week or stop.",
+   "label": "Done"
+  },
+  {
+   "id": "ask-6",
+   "title": "Xiaohongshu: security check in Chrome",
+   "prio": "Needed",
+   "meta": "",
+   "ctx": "After 4 searches Xiaohongshu asked for a QR scan with the RED app. Open xiaohongshu.com in Chrome and scan it with your phone before next Saturday, or guide sourcing stays on GoWithGuide/TripAdvisor (which are nearly exhausted).",
+   "label": "Done"
+  },
+  {
+   "id": "ask-7",
+   "title": "Podcast replies?",
+   "prio": "Ask",
+   "meta": "TravelHubChina, Did They Tell U That",
+   "ctx": "Any answer to the 7 Dec pitches? Forward it or tell me \"none\" and I'll draft follow-ups around 17 Dec.",
+   "label": "Answered"
+  },
+  {
+   "id": "ask-8",
+   "title": "Check Bing Webmaster Tools (screenshot)",
+   "prio": "Due",
+   "meta": "your request from 6 Dec",
+   "ctx": "Sitemaps status, the IndexNow page, URL Inspection on 2–3 pages, and Search Performance. I'll add Bing impressions and clicks to the scorecard once there's data.",
+   "label": "Sent"
+  },
+  {
+   "id": "ask-9",
+   "title": "3–5 Reddit posts (screenshots)",
+   "prio": "Ask",
+   "meta": "r/chinatravel, r/travelchina · New",
+   "ctx": "Not r/Chengdu (banned). Replies will be link-free.",
+   "label": "Sent"
+  },
+  {
+   "id": "ask-10",
+   "title": "Decisions still open",
+   "prio": "Open",
+   "meta": "",
+   "ctx": "(1) Is \"四川英语老导游 nick\" the same person as our Nick? (2) The two Susans and the two Shirleys. (3) Tour-companies pilot. (4) Keep the 7 guide names in the how-to-hire article? (5) Do you have your own Chengdu photos for guest posts?",
+   "label": "Answered"
+  }
+ ]
+}

@@ -22,8 +22,13 @@ _Board: Chengdu Travel Tips (pinterest.com/meetchengdu). 5 pins a week from 2026
 | x3 | 2026-12-05 | /guides/topic/tea-culture | chengdu-teahouse-peoples-park.webp | Drafted |
 | x4 | 2026-12-05 | /blog/tea-food-and-neighborhoods-chengdu | cover-tea-food-neighborhoods.webp | Drafted |
 | x5 | 2026-12-05 | /guides/topic/city-tours | cover-after-sunset-night.webp | Drafted |
+| y1 | 2026-12-12 | /blog/leshan-giant-buddha-day-trip | leshan-giant-buddha-full.webp | Drafted |
+| y2 | 2026-12-12 | /blog/chengdu-to-chongqing-day-trip | chongqing-hongyadong-night.webp | Drafted |
+| y3 | 2026-12-12 | /blog/chengdu-panda-base-guide | panda-base-grounds.webp | Drafted |
+| y4 | 2026-12-12 | /guides/topic/western-sichuan | leshan-giant-buddha-head.webp | Drafted |
+| y5 | 2026-12-12 | /guides | panda-base-bamboo.webp | Drafted |
 
-**Not pinned yet:** /guides/topic/western-sichuan (needs a Jiuzhaigou/western Sichuan photo), /blog/getting-around-chengdu (pinned once), /blog/leshan-giant-buddha-day-trip (leshan-giant-buddha-full.webp / -head.webp), /blog/chengdu-to-chongqing-day-trip (chongqing-hongyadong-night.webp) — live since 2026-12-05.
+**Not pinned yet:** the 2026-12-12 drafts (Dujiangyan, teahouses) once they're approved and live: dujiangyan-anlan-bridge.webp, qingcheng-jianfu-palace.webp, chengdu-teahouse-mahjong.webp. /blog/getting-around-chengdu has only been pinned once.
 
 ## Stats snapshot 2026-12-06 (owner screenshot; impressions / saves / outbound clicks)
 Hire guide 60/1/1 · First 48 hours 42/0/1 · Panda base guide 26/0/0 · Sanxingdui 26/0/0 · Travel guide 25/0/0 · Red pandas 19/0/0 · Cost (Kuanzhai) 11/0/0 · Wintersweet 4 · Winter hotpot 3 · Metro 1 · Best time (trio) 0 · Pandas topic (sleeping) 0 — new pins 2026-12-06. Total ≈217 impressions, 2 clicks. x1–x5 not posted yet.

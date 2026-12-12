@@ -1,15 +1,22 @@
 ---
 slug: chengdu-panda-base-guide
-title: Chengdu Panda Base: A Simple Visitor's Guide (2026)
-seoTitle: Chengdu Panda Base Guide 2026: Tickets, Best Time & Tips
-seoDescription: A simple guide to the Chengdu Panda Base: what you'll see, how foreigners book with a passport, the best time to go, getting there and getting around.
-excerpt: What the Chengdu Panda Base is, what you'll see there, and the few practical steps — passport booking, an early start, the sightseeing bus — that make the visit easy.
+title: "Chengdu Panda Base Tips: Booking, Gates and a Simple Route"
+seoTitle: "Chengdu Panda Base Tips 2026: How to Book, Gates & Route"
+seoDescription: How foreigners book the Chengdu Panda Base with a passport, which gate to use, session times, a simple route inside and tips for a calm morning visit.
+excerpt: How to book the Chengdu Panda Base with a passport, which gate to choose, the session times, a simple route inside and the tips that make the morning easy.
 category: Trip planning
-targetQuery: chengdu panda base guide / chengdu panda base tickets foreigners / best time to visit chengdu panda base
-relatedArticles: [first-48-hours-in-chengdu]
-status: published 2026-10-18
-lastChecked: 2026-10-18
+coverImageUrl: (unchanged)
+targetQuery: panda base travel tips / where to sign up for the giant panda base / chengdu panda base south gate or west gate / panda base itinerary / chengdu research base of giant panda breeding opening hours
+relatedArticles: [best-time-to-visit-chengdu-panda-base, first-48-hours-in-chengdu, getting-around-chengdu, chengdu-travel-guide]
+status: REVISION DRAFT 2026-12-12 (published 2026-10-18; URL unchanged). Waiting for owner approval.
+lastChecked: 2026-12-12
+baseline: 7 days to 2026-12-10 — 39 impressions, avg position 27.4, 0 clicks. 28 days — top queries "strategy suggestions for giant panda base" (77.6), "panda base travel tips" (73.5), "where to sign up for the giant panda base" (63.2), "giant panda base itinerary" (89), "chengdu panda base south gate" (48), "…opening hours" (22).
+changes: new short answer at the top; new "How to book as a foreigner, step by step" section (answers "where to sign up"); "A simple route inside" section (itinerary queries); tips section renamed "Panda Base travel tips" with 2 new tips; "More for your trip" links; new title/SEO title/description/excerpt focused on tips, booking, gates and route. Nothing removed. The "best time" section stays short and points to the best-time article to avoid overlap.
 ---
+
+## The short answer
+
+To visit the Chengdu Panda Base as a foreigner: **book a morning session in advance** (Trip.com or the base's official WeChat mini program), choosing **passport** as your ID; **bring the original passport**; take a taxi or DiDi to the **South Gate** (or the quieter West Gate) to arrive before your session opens; and see the pandas **before about 10:00**, while they're eating and active. Allow three to four hours. Admission is about **CNY 55**.
 
 ## What the Panda Base is
 
@@ -51,7 +58,20 @@ Weekdays are noticeably calmer than weekends. Chinese public holidays — especi
 
 Plan on **three to four hours** for an unhurried visit.
 
-## Tickets and booking with a passport
+## How to book as a foreigner, step by step
+
+"Where do I sign up?" is the most common question about the base. You have two options:
+
+1. **Trip.com (easiest without a Chinese phone number).** Search "Chengdu Research Base of Giant Panda Breeding", pick your date and the **morning** session, and enter your name and passport number exactly as printed.
+2. **The official WeChat mini program** (search 成都大熊猫繁育研究基地 in WeChat). Choose **passport** (护照) as the ID type. This works if your WeChat account can pay.
+
+Either way:
+
+- Bookings open **up to 14 days ahead**. On weekdays a few days is usually enough; for weekends and Chinese holidays, book one to two weeks ahead.
+- Your **passport is your ticket.** There's usually nothing to print: you scan or show the same passport at the gate.
+- Each person in your group needs their own booking under their own passport.
+
+## Tickets, price and session times
 
 The base now works on advance, real-name booking. In 2026:
 
@@ -96,11 +116,24 @@ The base is big and hilly, so wear comfortable shoes. An official **sightseeing 
 
 A good pattern is to walk to the nearest enclosures first while the pandas are active, then take the bus to cross the park.
 
-## A few practical tips
+## A simple route inside
+
+The base is big and hilly, and there's no single "right" route, but this pattern works well for a first visit:
+
+1. **Arrive at opening** and go straight to the **giant panda enclosures nearest your gate**, while the pandas are eating.
+2. **Subadult pandas and the nursery houses** next; the young pandas are the most playful, and cubs are shown in season.
+3. **Red pandas**, which stay active later in the morning.
+4. **Sightseeing bus** across the park to anything you missed, then out by late morning.
+
+Follow the signs (in Chinese and English) or ask at the gate for a map. Most visitors are done by noon.
+
+## Panda Base travel tips
 
 - **Bring water and a light snack**, especially in summer. There are shops inside, but they can be far apart.
 - **Be quiet and don't use flash.** The pandas are easily disturbed, and staff will remind you.
 - **Rain isn't a problem.** Pandas don't mind it, and a light drizzle often thins the crowds. Bring an umbrella or raincoat.
+- **Expect crowds at the most famous enclosures.** If one viewing area is packed, move on and come back; there are plenty of pandas elsewhere.
+- **Bring a power bank.** You'll use your phone for the ticket, maps, photos and DiDi home.
 - **Finish by lunchtime.** After a morning with the pandas, the rest of the day suits something slower — a teahouse in People's Park, for example. [Your First 48 Hours in Chengdu](/blog/first-48-hours-in-chengdu) shows how to fit the base into a relaxed first day.
 
 ## Before you go
@@ -110,6 +143,12 @@ A good pattern is to walk to the nearest enclosures first while the pandas are a
 - [ ] Gate chosen (south or west), and the Chinese address saved for the driver.
 - [ ] Taxi or DiDi planned to arrive before your session opens.
 - [ ] Rules re-checked on the official WeChat account or your booking platform the day before.
+
+## More for your trip
+
+- [Best Time to Visit the Chengdu Panda Base](/blog/best-time-to-visit-chengdu-panda-base): the best season and month, and when the cubs go on show.
+- [Getting Around Chengdu as a Foreigner](/blog/getting-around-chengdu): DiDi, the metro and paying by phone.
+- [Chengdu Travel Guide](/blog/chengdu-travel-guide): how many days and what else to see.
 
 ## Sources
 

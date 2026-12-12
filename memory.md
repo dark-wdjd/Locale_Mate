@@ -2,15 +2,23 @@
 
 _Last updated: 2026-12-07. This file records the project state, decisions, and next steps so work can resume at any time._
 
-## 📍 Current status (2026-12-07, checked against the live sitemap)
-- **Phase 1 (traffic).** Live: **40 public guides** (43 rows in seed-data, 3 `removed`), **13 published articles** (+1 archived), 5 topic pages, /for-guides. ⚠️ The 11-28 and 12-05 reports said 38 and 43 guides because they counted the 3 removed rows. The real numbers were 35 and 40. From now on, count only non-`removed` guides.
-- **Scorecard (27 Nov–3 Dec):** 533 impressions (53% of the 1,000 target), 4 clicks (target 30), average position 20.9, 55 pages indexed. Phase-2 trigger not met yet. That needs 4 weeks in a row at ≥1,000 impressions and ≥30 clicks.
-- **Next weekly run: Sat 12-12.** Owner-requested items: Bing Webmaster check plus a screenshot; the chengdu-expat listing/reply; pitches to GoKunming and ArdorAsia; Qwoted and Featured scan; ≥5 guides; 2 articles plus 1 SEO revision.
-- **Re-checks due:** cost article ~12-19 (baseline position 30.5); panda-season revision ~12-26 (baseline position 6.1, CTR 0.3%); "2026"→"2027" titles in late December; Pinterest screenshot in early January.
-- **Waiting on the owner:** create r/MeetChengdu; post pins x1–x5 and Reddit replies rd-10..13; decide on the two Susans, the two Shirleys and nick; decide on the tour-company pilot; say whether they have their own Chengdu photos for guest posts; say whether to keep the 7 guide names in the how-to-hire article; find the Cloudflare login email; Render Starter upgrade (still free plan).
+## 📍 Current status (2026-12-12, after the 3rd weekly run)
+- **Phase 1 (traffic).** Live: **44 public guides** (47 rows in seed-data, 3 `removed`), **13 published articles**, 5 topic pages, /for-guides. Count only non-`removed` guides (the 11-28 and 12-05 reports overcounted by 3).
+- **Scorecard (4–10 Dec):** 598 impressions (60% of the 1,000 target), 10 clicks (target 30), average position 14.2, 63 pages indexed, 5 main pages at ≤10. Own analytics: 50 guide views and 10 source clicks (5–12 Dec). The phase-2 trigger is not met yet.
+- **Waiting for approval (12-12 to-do):** drafts `dujiangyan-qingcheng-day-trip.md`, `chengdu-teahouses-mahjong.md` and the Panda Base guide revision (`chengdu-panda-base-guide.md`; baseline 7 days 39 impressions / 27.4 / 0 clicks). Images already pushed: dujiangyan-anlan-bridge, qingcheng-jianfu-palace, chengdu-teahouse-mahjong (.webp).
+- **Blocked accounts:** Qwoted shows "account temporarily disabled" (owner to contact support@qwoted.com; don't log in). Xiaohongshu asked for a QR security verification after 4 searches on 12-12 (owner to scan). Reddit: banned from r/Chengdu (12-10).
+- **Re-checks due:** cost article ~12-19 (30.5 → 6.5 already); panda-season ~12-26; Panda Base revision 3 weeks after it goes live; "2026"→"2027" titles in late December; Pinterest screenshot in early January; podcast follow-ups ~12-17 if no reply.
+- **Waiting on the owner:** approvals above; post ta-7/ta-8, rd-10/12/13 + rd-11b (link-free), pins x1–x5 + y1–y5, the Wei Chen podcast pitch; create r/MeetChengdu; decisions (the two nicks, Susans, Shirleys, tour-company pilot, guide names in how-to-hire, own photos); Bing screenshot; Cloudflare login email; Render Starter.
 
 ## ⏰ 2026-12-12: weekly reminder hook
 - The CronCreate schedule only lives inside one open session, so it's unreliable. There's now a SessionStart hook in `.claude/settings.json`. That file is gitignored (`.claude/*`), so the hook lives on this Mac only. It runs `scripts/weekly-reminder.py`, which reminds the owner to type `/weekly` when no report in `marketing/reports/` is dated on or after the most recent Saturday. The week starts on Saturday, so a missed run keeps reminding through Friday. A run counts as done once that week's report file exists.
+
+## 🗓️ 2026-12-12: third weekly run
+- Report `marketing/reports/2026-12-12.md`: 598 impressions / 10 clicks / position 14.2 (4–10 Dec), the best week so far. **Sanxingdui revision confirmed** (13.8 → 7.3, 3 weeks after the edit); cost article 26.3 → 6.5 a fortnight after its revision.
+- Guides +4 from **GoWithGuide** (kate-h, ziva-j, michelle-x, jason-l; avatars from their GoWithGuide profile photos). GoWithGuide Chengdu is now exhausted (7 guides: 4 added, plus amy-x, cade-j and holly already listed; Holly Z. = `holly`). Xiaohongshu was logged in but showed a QR security check on the 4th search, so I stopped. Indexing requested for the 4 profiles (one accidental duplicate request for ziva-j: when a fresh inspection follows a "Request again" state, reload the overview page before typing a new URL). IndexNow notified.
+- Builder `marketing/tools/build_weekly_todo.py` now supports a `pitches` section (media pitches with copy buttons). To-do artifact version 13.
+- Featured: ~60 matches in 6 days, mostly irrelevant; new fit = China Travel Podcast with Wei Chen (draft in the to-do). Outreach log: `marketing/outreach/podcasts-and-media.md`.
+- Qwoted account disabled by Qwoted (cause unknown; possibly the automated weekly scans). Weekly runs should not scan Qwoted again until the owner says it's restored.
 
 ## 🚫 2026-12-10: banned from r/Chengdu
 - A comment answering a bar-crawl question (disclosed, one link to /blog/after-sunset-fun-in-chengdu, drafted by Claude 12-09) got the owner's Reddit account **permanently banned from r/Chengdu**. The owner sent one appeal via modmail. Rules are now in `marketing/reddit/plan.md`: no r/Chengdu at all, no alt accounts, and **no site links in other subs' comments for 4–6 weeks** (links only in r/MeetChengdu, the bio and Pinterest). Reddit drafts in the weekly run must be link-free by default.
@@ -75,6 +83,7 @@ Detailed notes for each item are in the 12-05 section below (Bing/IndexNow, gues
 | 2026-12-05 | /blog/leshan-giant-buddha-day-trip | Published (train, tickets, stairway vs boat, queues); linked from hub "Day trips" and western-sichuan topic |
 | 2026-12-05 | /blog/chengdu-to-chongqing-day-trip | Published (train, one-day route, when to stay over); linked from hub "Day trips" |
 | 2026-12-05 | /blog/best-time-to-visit-chengdu-panda-base | Revised, URL unchanged: title "Best Time to See Pandas in Chengdu: Oct–Nov (Month by Month)", new description, "Visiting in winter" section, dead source (gochinatravel.org) removed. Baseline (28 days to 12-03): 366 impressions, position 6.1, 1 click (0.3% CTR). Re-check ~12-26 |
+| 2026-12-12 | /guides/kate-h, /guides/ziva-j, /guides/michelle-x, /guides/jason-l | Added (GoWithGuide); indexing requested; IndexNow |
 
 - **Site:** favicon added (red "MC" badge, option C from `marketing/favicon-options.html`); Google's favicon service showed it by 11-17, search results still lagging. Images converted/recompressed to WebP (hero 271 KB → 89 KB), hero and article covers get `fetchPriority="high"`; JPGs kept for og:image and existing pins.
 - **Search Console (7 days to 11-18):** 332 impressions, 5 clicks, avg position 19.3. Best-time article ranks ~5 within days (99 impressions, 0 clicks so far; re-check CTR at ~300 impressions). Clicks came from guide-profile name searches (penny, libby) and the cost article; "meet chengdu" impressions are mostly the owner's own searches. 11-16 spike = one-day burst of odd machine-like queries at positions 44–131, ignore.

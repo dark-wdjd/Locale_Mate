@@ -99,6 +99,10 @@ def build(data):
         inner = "".join(card(x["id"], x["title"], x["prio"], x.get("meta", ""), x["ctx"], reply=x["reply"], label="Posted", check=x.get("check")) for x in data["reddit"])
         parts.append(section("rd", "Reddit", "reddit", "Replies", inner, data.get("reddit_note", "")))
 
+    if data.get("pitches"):
+        inner = "".join(card(x["id"], x["title"], x["prio"], x.get("meta", ""), x["ctx"], reply=x["reply"], link=x.get("link"), label="Sent", check=x.get("check")) for x in data["pitches"])
+        parts.append(section("pt", "Media", "site", "Pitches (you send them)", inner, data.get("pitches_note", "")))
+
     if data.get("pins"):
         inner = '\n    <div style="display:grid;gap:14px">' + "".join(pin(p) for p in data["pins"]) + "\n    </div>"
         parts.append(section("pin", "Pinterest", "pin", f'{len(data["pins"])} pins this week (one a day)', inner))

@@ -8,6 +8,11 @@ Rules: the owner sends every email (hello@ is receive-only, so they send from Gm
 | 2026-12-07 | Did They Tell U That (English podcast on Chengdu/Sichuan life; host "A.I.", Chengdu returnee; 28 episodes) | jonathan.zhu@foxmail.com | Featured 12-07 | **Sent 12-07** (pitch: guest episode on what first-time visitors get stuck on, or mutual links) | Check for a reply in the 12-12 run; follow up once ~12-17 if nothing |
 | 2026-12-07 | Verge Magazine (travel/life abroad, paid freelance pitches by email) | via the contribute page | Featured 12-07 | Not pitched | Needs original writing (and possibly the owner's own photos); check their AI policy first |
 
+| 2026-12-12 | China Travel Podcast with Wei Chen (English; slow travel through China city by city; 113 episodes, latest 21 Nov) | podcasts@paris2tokyo.com | Featured 12-10 | Draft in the 12-12 to-do (pitch: a Chengdu/Sichuan episode) | Owner sends |
+| 2026-12-12 | Chasing China (English; expat life in China; host Zarah; 41 episodes, latest 20 Nov) | chasingchina@web.de | Featured 12-09 | Optional, weaker fit (expat life, not travel) | Only if the owner wants |
+
+Skipped 8–12 Dec: Pandas in Transit (student chat podcast), LaGua AI · China Inside, 背包客旅行家, Japan/Bhutan/Mongolia travel shows, generic travel bylines and awards.
+
 Skipped from Featured 12-07: Naturally North Shore Awards (local residents only), Award Briefing (points/miles site), Me Show Awards (St. Louis B2B marketing, $45).
 
 ## Sent: TravelHubChina Audio (12-07)
