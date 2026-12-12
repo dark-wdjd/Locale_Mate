@@ -8,7 +8,7 @@ category: Trip planning
 coverImageUrl: /images/dujiangyan-anlan-bridge.webp
 targetQuery: dujiangyan day trip from chengdu / dujiangyan and qingcheng mountain one day / chengdu to dujiangyan train / mount qingcheng front or back mountain
 relatedArticles: [chengdu-travel-guide, leshan-giant-buddha-day-trip, getting-around-chengdu, english-speaking-guide-chengdu-cost]
-status: DRAFT
+status: published 2026-12-12
 lastChecked: 2026-12-12
 ---
 
@@ -113,5 +113,3 @@ If you'd like someone to explain the irrigation system and handle the logistics 
 - China Highlights, Chengdu–Qingchengshan trains (about 40 minutes; fares): https://www.chinahighlights.com/china-trains/chengdu-qingchengshan-train.htm
 - Wikipedia, "Dujiangyan" (built c. 256 BC under Li Bing; Yuzui, Feishayan, Baopingkou): https://en.wikipedia.org/wiki/Dujiangyan
 - Cover photo: a suspension bridge over the Min River in the Dujiangyan Scenic Area, by [xiquinhosilva](https://commons.wikimedia.org/wiki/File:Dujiangyan_Scenic_Area_36666-Dujiangyan_(49067677318).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), via Wikimedia Commons.
-
-[VERIFY before publishing: current ticket prices and winter hours for both sites; cable car price; train times from Xipu on 12306/Trip.com.]

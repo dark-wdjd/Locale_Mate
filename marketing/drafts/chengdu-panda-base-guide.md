@@ -5,10 +5,10 @@ seoTitle: "Chengdu Panda Base Tips 2026: How to Book, Gates & Route"
 seoDescription: How foreigners book the Chengdu Panda Base with a passport, which gate to use, session times, a simple route inside and tips for a calm morning visit.
 excerpt: How to book the Chengdu Panda Base with a passport, which gate to choose, the session times, a simple route inside and the tips that make the morning easy.
 category: Trip planning
-coverImageUrl: (unchanged)
+coverImageUrl: /images/panda-base-cover.webp
 targetQuery: panda base travel tips / where to sign up for the giant panda base / chengdu panda base south gate or west gate / panda base itinerary / chengdu research base of giant panda breeding opening hours
 relatedArticles: [best-time-to-visit-chengdu-panda-base, first-48-hours-in-chengdu, getting-around-chengdu, chengdu-travel-guide]
-status: REVISION DRAFT 2026-12-12 (published 2026-10-18; URL unchanged). Waiting for owner approval.
+status: published 2026-10-18; revised 2026-12-12 (URL unchanged)
 lastChecked: 2026-12-12
 baseline: 7 days to 2026-12-10 — 39 impressions, avg position 27.4, 0 clicks. 28 days — top queries "strategy suggestions for giant panda base" (77.6), "panda base travel tips" (73.5), "where to sign up for the giant panda base" (63.2), "giant panda base itinerary" (89), "chengdu panda base south gate" (48), "…opening hours" (22).
 changes: new short answer at the top; new "How to book as a foreigner, step by step" section (answers "where to sign up"); "A simple route inside" section (itinerary queries); tips section renamed "Panda Base travel tips" with 2 new tips; "More for your trip" links; new title/SEO title/description/excerpt focused on tips, booking, gates and route. Nothing removed. The "best time" section stays short and points to the best-time article to avoid overlap.

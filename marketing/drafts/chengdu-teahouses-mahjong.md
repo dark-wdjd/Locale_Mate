@@ -8,7 +8,7 @@ category: Culture
 coverImageUrl: /images/chengdu-teahouse-mahjong.webp
 targetQuery: chengdu teahouse / heming teahouse people's park / chengdu mahjong foreigners / sichuan mahjong rules / chengdu ear cleaning
 relatedArticles: [tea-food-and-neighborhoods-chengdu, chengdu-travel-guide, first-48-hours-in-chengdu]
-status: DRAFT
+status: published 2026-12-12
 lastChecked: 2026-12-12
 ---
 
@@ -91,5 +91,3 @@ If you'd like someone local to take you to a teahouse and explain a mahjong game
 - Lonely Planet, "A time for cha: traditional Chinese tea in Chengdu" (People's Park teahouses; Wenshu Monastery): https://www.lonelyplanet.com/articles/a-time-for-cha-traditional-chinese-tea-in-chengdu
 - Mahjongo, Sichuan mahjong rules (108 tiles in three suits; missing suit; pong and kong only; play continues after a win): https://mahjongo.com/sichuan
 - Cover photo: tea and mahjong tables in the Chengdu Botanical Garden, by [Daderot](https://commons.wikimedia.org/wiki/File:Tea_and_mahjong_-_Chengdu_Botanical_Garden_-_Chengdu,_China_-_DSC03595.JPG), [CC0](https://creativecommons.org/publicdomain/zero/1.0/), via Wikimedia Commons.
-
-[VERIFY before publishing: current tea and ear-cleaning prices at Heming Teahouse.]

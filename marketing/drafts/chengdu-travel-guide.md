@@ -50,13 +50,13 @@ Check which airport your flight uses before you book a hotel or a transfer. Chen
 
 Sichuan food is more than chilli. Expect numbing Sichuan pepper, sour and sweet flavours, and plenty of dishes that aren't spicy at all. Try hot pot at least once, and ask for a milder broth if you're unsure.
 
-Tea culture is a big part of daily life here. Our guide to [tea, food and neighbourhoods](/blog/tea-food-and-neighborhoods-chengdu) explains how to choose experiences by interest. For evenings, see [After sunset fun in Chengdu](/blog/after-sunset-fun-in-chengdu).
+Tea culture is a big part of daily life here. Our guide to [tea, food and neighbourhoods](/blog/tea-food-and-neighborhoods-chengdu) explains how to choose experiences by interest. To sit down with a gaiwan of tea or follow a game of Sichuan mahjong, read [Chengdu Teahouses and Mahjong: How to Join In](/blog/chengdu-teahouses-mahjong). For evenings, see [After sunset fun in Chengdu](/blog/after-sunset-fun-in-chengdu).
 
 ## Day trips from Chengdu
 
 - **Sanxingdui.** Extraordinary Bronze Age masks and figures, 20 minutes away by high-speed train. Full guide: [Visiting Sanxingdui from Chengdu](/blog/sanxingdui-from-chengdu).
 - **Leshan Giant Buddha.** The world's largest ancient stone Buddha, carved into a cliff above the river. It's a classic day trip; many visitors combine it with Mount Emei over two days. Full guide: [Leshan Giant Buddha Day Trip from Chengdu](/blog/leshan-giant-buddha-day-trip).
-- **Dujiangyan and Qingcheng Mountain.** A 2,000-year-old irrigation system that still works, paired with one of the birthplaces of Taoism.
+- **Dujiangyan and Qingcheng Mountain.** A 2,000-year-old irrigation system that still works, paired with one of the birthplaces of Taoism. Full guide: [Dujiangyan and Mount Qingcheng: A Day Trip from Chengdu](/blog/dujiangyan-qingcheng-day-trip).
 - **Chongqing.** The mountain city of stacked streets, river views and fiery hot pot, about an hour away by high-speed train. See [Chengdu to Chongqing: Is a Day Trip Worth It?](/blog/chengdu-to-chongqing-day-trip).
 - **Jiuzhaigou and Huanglong.** Turquoise lakes and travertine terraces in the mountains north of Chengdu. Too far for a day trip; plan at least two nights.
 
