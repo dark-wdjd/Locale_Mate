@@ -9,6 +9,9 @@ _Last updated: 2026-12-07. This file records the project state, decisions, and n
 - **Re-checks due:** cost article ~12-19 (baseline position 30.5); panda-season revision ~12-26 (baseline position 6.1, CTR 0.3%); "2026"→"2027" titles in late December; Pinterest screenshot in early January.
 - **Waiting on the owner:** create r/MeetChengdu; post pins x1–x5 and Reddit replies rd-10..13; decide on the two Susans, the two Shirleys and nick; decide on the tour-company pilot; say whether they have their own Chengdu photos for guest posts; say whether to keep the 7 guide names in the how-to-hire article; find the Cloudflare login email; Render Starter upgrade (still free plan).
 
+## ⏰ 2026-12-12: weekly reminder hook
+- The CronCreate schedule only lives inside one open session, so it's unreliable. There's now a SessionStart hook in `.claude/settings.json`. That file is gitignored (`.claude/*`), so the hook lives on this Mac only. It runs `scripts/weekly-reminder.py`, which reminds the owner to type `/weekly` when no report in `marketing/reports/` is dated on or after the most recent Saturday. The week starts on Saturday, so a missed run keeps reminding through Friday. A run counts as done once that week's report file exists.
+
 ## 🚫 2026-12-10: banned from r/Chengdu
 - A comment answering a bar-crawl question (disclosed, one link to /blog/after-sunset-fun-in-chengdu, drafted by Claude 12-09) got the owner's Reddit account **permanently banned from r/Chengdu**. The owner sent one appeal via modmail. Rules are now in `marketing/reddit/plan.md`: no r/Chengdu at all, no alt accounts, and **no site links in other subs' comments for 4–6 weeks** (links only in r/MeetChengdu, the bio and Pinterest). Reddit drafts in the weekly run must be link-free by default.
 - Other outreach 12-07: podcast pitches sent to TravelHubChina Audio and Did They Tell U That (log: `marketing/outreach/podcasts-and-media.md`).
