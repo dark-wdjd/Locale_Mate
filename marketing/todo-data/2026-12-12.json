@@ -101,6 +101,39 @@
   "tripadvisor_note": "Chengdu and Sichuan forums: nothing new since last week (the late-May thread is ta-7, carried below).",
   "reddit": [
     {
+      "id": "mc-1t",
+      "title": "r/MeetChengdu post 1: welcome (title)",
+      "prio": "Today",
+      "meta": "r/MeetChengdu (our own sub) · link allowed",
+      "ctx": "Copy the title into the Title box. No flair, no tags. Pin it after posting (⋯ → Pin post).",
+      "reply": "Welcome! Ask anything about visiting Chengdu and Sichuan"
+    },
+    {
+      "id": "mc-1",
+      "title": "r/MeetChengdu post 1: welcome (body)",
+      "prio": "Today",
+      "meta": "r/MeetChengdu (our own sub) · link allowed",
+      "ctx": "Copy into the body box.",
+      "reply": "Hi, I started this sub for people planning a trip to Chengdu and the places around it: the pandas, Sanxingdui, Leshan, Dujiangyan, Jiuzhaigou, and all the small stuff like payments, DiDi and train tickets.\n\nPost questions, trip reports, photos, things you wish you'd known. One favour: say roughly when you went. Prices and booking rules here change a lot, so a tip from 2023 can be wrong now.\n\nAbout me: I run meetchengdu.com, a free English site with Chengdu travel guides and a list of English-speaking local guides taken from their public profiles. We don't sell tours or take bookings.\n\nIf you're planning something, drop your dates and what you're into and I'll help where I can."
+    },
+    {
+      "id": "mc-2t",
+      "title": "r/MeetChengdu post 2: Panda Base (title)",
+      "prio": "In 2–3 days",
+      "meta": "r/MeetChengdu (our own sub) · link allowed",
+      "ctx": "Flair: Panda Base. No other tags.",
+      "reply": "Chengdu Panda Base: how to book with a passport, which gate, and when to go (2026)"
+    },
+    {
+      "id": "mc-2",
+      "title": "r/MeetChengdu post 2: Panda Base (body)",
+      "prio": "In 2–3 days",
+      "meta": "r/MeetChengdu (our own sub) · link allowed",
+      "ctx": "Copy into the body box. Each paragraph is one line, with a blank line between paragraphs, so Reddit keeps the layout.",
+      "reply": "This is the question I get asked most, so here's everything in one place.\n\nBooking: you need to book ahead with your passport. Trip.com is the easiest if you don't have a Chinese phone number. Search \"Chengdu Research Base of Giant Panda Breeding\", pick the morning session and enter your passport number exactly as printed. The official WeChat mini program works too if your WeChat can pay. Choose passport as the ID type. Bookings open 14 days ahead. On weekdays a couple of days ahead is usually fine, but for weekends and Chinese holidays book a week or two out. Everyone in your group needs their own booking. Adult tickets are about 55 RMB.\n\nBring the actual passport. It's your ticket, and a photo of it may not be accepted.\n\nTiming: go in the morning. The morning session starts at 8:00 in winter (Nov to Feb) and 7:30 the rest of the year, and you can't get in before your session starts. The pandas eat and move around early. By 10 or 11 a lot of them are asleep and the crowds are big. Afternoon tickets exist but honestly I'd skip them.\n\nGetting there: DiDi or a taxi is easiest for an early start, about 30 to 45 min from the centre. Show the driver this: 成都大熊猫繁育研究基地 南门 (South Gate)\n\nThe South Gate is the usual one. The West Gate (西门) is a bit quieter. Metro Line 3 plus a shuttle also works, but check the route in your map app on the day.\n\nInside: it's big and hilly. Go straight to the giant panda enclosures nearest your gate first, then the young pandas and nursery, then red pandas, which stay active later. There's a sightseeing bus, 30 RMB, if your legs give up. Most people are done by noon.\n\nSmall stuff: bring water, a power bank and an umbrella if it looks like rain (pandas don't care about rain and it thins the crowds). No flash.\n\nI wrote a longer version with photos and sources here, if useful: https://www.meetchengdu.com/blog/chengdu-panda-base-guide\n\nIf you've been recently and something's changed, tell me and I'll update it.",
+      "check": "If you've been yourself, add one sentence about your own visit (when you got there, what you saw)."
+    },
+    {
       "id": "rd-11b",
       "title": "Chengdu hotel: Upper House or Six Senses? (link removed)",
       "prio": "If time",

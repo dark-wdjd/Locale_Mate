@@ -93,8 +93,8 @@ Bring the actual passport. It's your ticket, and a photo of it may not be accept
 
 Timing: go in the morning. The morning session starts at 8:00 in winter (Nov to Feb) and 7:30 the rest of the year, and you can't get in before your session starts. The pandas eat and move around early. By 10 or 11 a lot of them are asleep and the crowds are big. Afternoon tickets exist but honestly I'd skip them.
 
-Getting there: DiDi or a taxi is easiest for an early start, about 30 to 45 min from the centre. Show the driver this:
-成都大熊猫繁育研究基地 南门 (South Gate)
+Getting there: DiDi or a taxi is easiest for an early start, about 30 to 45 min from the centre. Show the driver this: 成都大熊猫繁育研究基地 南门 (South Gate)
+
 The South Gate is the usual one. The West Gate (西门) is a bit quieter. Metro Line 3 plus a shuttle also works, but check the route in your map app on the day.
 
 Inside: it's big and hilly. Go straight to the giant panda enclosures nearest your gate first, then the young pandas and nursery, then red pandas, which stay active later. There's a sightseeing bus, 30 RMB, if your legs give up. Most people are done by noon.
