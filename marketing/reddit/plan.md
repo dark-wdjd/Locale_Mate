@@ -132,6 +132,15 @@ If you've been recently and something's changed, tell me and I'll update it.
 
 ---
 
+## Post log
+
+| Date | Post | Status |
+|---|---|---|
+| 2026-12-13 | Post 1 welcome | Posted, added as community highlight (Announcement) |
+| 2026-12-13 | Post 2 Panda Base | Posted 12-13; not visible at first (probably spam filter on a new sub with a link; check Mod Queue / Removed and approve) |
+| next | Post 3 AMA | Week of 12-19 |
+| next | Post 4 guide licence | Week of 12-26 (confirm the QR-code question first) |
+
 ## 5. Weeks 3–8: one post a week
 
 | Week | Title (written as a search phrase) | Flair | Where the content comes from |
@@ -152,7 +161,7 @@ If you've been recently and something's changed, tell me and I'll update it.
 - ✅ Write the full content into each post; link at the end, **at most one link per post**
 - ✅ Always disclose that you run the site ("I run MeetChengdu…")
 - ✅ Keep answering questions in other communities (r/chengdu, r/chinatravel) **without links**, to build karma
-- ❌ Don't cross-post the same post to lots of communities
+- ❌ Don't cross-post or "repost" our posts to other communities at all (Reddit suggests it after posting; ignore it)
 - ❌ Don't upvote your own posts with multiple accounts, or ask friends to upvote (Reddit detects this and bans)
 - ❌ Don't criticise competitors (including r/meetlocalchengdu)
 - ❌ Don't post guides' phone numbers or WeChat IDs
