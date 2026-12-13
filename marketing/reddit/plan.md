@@ -1,6 +1,6 @@
 # Reddit community plan: r/MeetChengdu
 
-_Written 2026-10-21. A plan only; nothing has been created or posted yet. Do it whenever you have time; each step says what to fill in._
+_Written 2026-10-21. **2026-12-13: the owner created r/MeetChengdu** (topic Places & Travel; 4 rules: Respect others, No spam or paid promotion (edited to allow disclosed guides), Questions welcome, Don't post private info; MC icon + Anshun Bridge banner from `marketing/reddit/assets/`, banner credit "Anshun Bridge by Daniel Lu, CC BY-SA 4.0" goes in the description). Posts 1 and 2 were rewritten in a plain human voice on 12-13 (below); the old versions are replaced._
 
 > ⚠️ **2026-12-10: the owner's account was permanently banned from r/Chengdu** after a disclosed bar-crawl reply that linked /blog/after-sunset-fun-in-chengdu. The owner sent one polite appeal through modmail (draft below in chat). Rules from now on:
 > - **Never post or comment in r/Chengdu**, and never use another account there (ban evasion can get the account suspended site-wide).
@@ -66,33 +66,45 @@ Reddit (website) → left sidebar **"Create a community"**:
 
 > Writing principles: **the content must be complete and useful on Reddit itself**, with the link only at the end. Don't post just a link (Reddit's spam filters penalise accounts that only post links to their own site).
 
-### Post 1: welcome post (pin it)
-**Title:** `👋 Welcome to r/MeetChengdu: ask anything about visiting Chengdu`
-**Flair:** none. **Pin it** after posting (⋯ → Pin post).
+### Post 1: welcome post (pin it), rewritten 12-13
+**Title:** `Welcome! Ask anything about visiting Chengdu and Sichuan`
+**Flair:** none. Pin it after posting (⋯ → Pin post).
 
-> Hi everyone! This is a small community for people planning a trip to Chengdu and Sichuan.
->
-> **What you can post here:**
-> - Questions about the Panda Base, Sanxingdui, Leshan, Jiuzhaigou, Dujiangyan, getting around, payments, apps…
-> - Trip reports and photos (please say when you went: rules change fast in China)
-> - Tips you learned the hard way
->
-> **About me:** I run [MeetChengdu](https://www.meetchengdu.com), a free English-language site with practical Chengdu guides and a directory of English-speaking local guides compiled from their public profiles. We don't take bookings or payment; it's just information.
->
-> If you're planning a trip, drop a comment with your dates and what you're interested in, and I'll try to help. 🐼
+```
+Hi, I started this sub for people planning a trip to Chengdu and the places around it: the pandas, Sanxingdui, Leshan, Dujiangyan, Jiuzhaigou, and all the small stuff like payments, DiDi and train tickets.
 
-### Post 2: Panda Base guide (the main content post)
-**Title:** `Chengdu Panda Base in 2026: how to book with a passport, best time to go, and what to expect`
+Post questions, trip reports, photos, things you wish you'd known. One favour: say roughly when you went. Prices and booking rules here change a lot, so a tip from 2023 can be wrong now.
+
+About me: I run meetchengdu.com, a free English site with Chengdu travel guides and a list of English-speaking local guides taken from their public profiles. We don't sell tours or take bookings.
+
+If you're planning something, drop your dates and what you're into and I'll help where I can.
+```
+
+### Post 2: Panda Base (main content post), rewritten 12-13
+**Title:** `Chengdu Panda Base: how to book with a passport, which gate, and when to go (2026)`
 **Flair:** `Panda Base`
 
-> Rewrite **meetchengdu.com/blog/chengdu-panda-base-guide** as a full Reddit post (I can produce this version). Structure:
-> - Short version in 3 lines: book in advance with your passport / go to the morning session / bring the original passport
-> - What you'll see (giant pandas, cubs, red pandas)
-> - Best time (opening until about 10:00; weekdays; avoid Golden Week)
-> - Booking steps (Trip.com or the official WeChat mini program; choose passport as the ID type)
-> - Getting there (taxi/DiDi, Chinese address), South vs West Gate, sightseeing bus CNY 30
-> - At the end: `Full guide with photos & sources: https://www.meetchengdu.com/blog/chengdu-panda-base-guide`
-> - Last line: `Been recently? Let me know if anything has changed.` (invites comments)
+```
+This is the question I get asked most, so here's everything in one place.
+
+Booking: you need to book ahead with your passport. Trip.com is the easiest if you don't have a Chinese phone number. Search "Chengdu Research Base of Giant Panda Breeding", pick the morning session and enter your passport number exactly as printed. The official WeChat mini program works too if your WeChat can pay. Choose passport as the ID type. Bookings open 14 days ahead. On weekdays a couple of days ahead is usually fine, but for weekends and Chinese holidays book a week or two out. Everyone in your group needs their own booking. Adult tickets are about 55 RMB.
+
+Bring the actual passport. It's your ticket, and a photo of it may not be accepted.
+
+Timing: go in the morning. The morning session starts at 8:00 in winter (Nov to Feb) and 7:30 the rest of the year, and you can't get in before your session starts. The pandas eat and move around early. By 10 or 11 a lot of them are asleep and the crowds are big. Afternoon tickets exist but honestly I'd skip them.
+
+Getting there: DiDi or a taxi is easiest for an early start, about 30 to 45 min from the centre. Show the driver this:
+成都大熊猫繁育研究基地 南门 (South Gate)
+The South Gate is the usual one. The West Gate (西门) is a bit quieter. Metro Line 3 plus a shuttle also works, but check the route in your map app on the day.
+
+Inside: it's big and hilly. Go straight to the giant panda enclosures nearest your gate first, then the young pandas and nursery, then red pandas, which stay active later. There's a sightseeing bus, 30 RMB, if your legs give up. Most people are done by noon.
+
+Small stuff: bring water, a power bank and an umbrella if it looks like rain (pandas don't care about rain and it thins the crowds). No flash.
+
+I wrote a longer version with photos and sources here, if useful: https://www.meetchengdu.com/blog/chengdu-panda-base-guide
+
+If you've been recently and something's changed, tell me and I'll update it.
+```
 
 ### Post 3: AMA
 **Title:** `Ask me anything about Chengdu day trips: Pandas, Sanxingdui, Leshan, Dujiangyan, Jiuzhaigou`
