@@ -137,7 +137,7 @@ If you've been recently and something's changed, tell me and I'll update it.
 | Date | Post | Status |
 |---|---|---|
 | 2026-12-13 | Post 1 welcome | Posted, added as community highlight (Announcement) |
-| 2026-12-13 | Post 2 Panda Base | Posted 12-13; not visible at first (probably spam filter on a new sub with a link; check Mod Queue / Removed and approve) |
+| 2026-12-13 | Post 2 Panda Base | Posted 12-13; visible after a short delay (new sub + link). If a future post doesn't show, check Mod Queue first |
 | next | Post 3 AMA | Week of 12-19 |
 | next | Post 4 guide licence | Week of 12-26 (confirm the QR-code question first) |
 
