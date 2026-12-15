@@ -32,3 +32,15 @@ _Board: Chengdu Travel Tips (pinterest.com/meetchengdu). 5 pins a week from 2026
 
 ## Stats snapshot 2026-12-06 (owner screenshot; impressions / saves / outbound clicks)
 Hire guide 60/1/1 · First 48 hours 42/0/1 · Panda base guide 26/0/0 · Sanxingdui 26/0/0 · Travel guide 25/0/0 · Red pandas 19/0/0 · Cost (Kuanzhai) 11/0/0 · Wintersweet 4 · Winter hotpot 3 · Metro 1 · Best time (trio) 0 · Pandas topic (sleeping) 0 — new pins 2026-12-06. Total ≈217 impressions, 2 clicks. x1–x5 not posted yet.
+
+## Stats snapshot 2026-12-15 (owner screenshot of the profile grid; lifetime per pin: impressions / saves / outbound clicks)
+- How to Hire an English-Speaking Guide (Jinli street photo): 76 / 1 / 1
+- Your First 48 Hours in Chengdu (panda close-up): 63 / 0 / 1
+- Chengdu Travel Guide 2026 (Anshun Bridge at night): 20 / 0 / 0
+- Sanxingdui Museum from Chengdu (bronze mask): 20 / 0 / 0
+- Red Pandas at the Panda Base: 18 / 0 / 0
+- Chengdu Panda Base Guide (cub): 15 / 0 / 0
+- How Much Does a Private Guide Cost (old street): 12 / 0 / 0
+- Golden Ginkgo and Plum (winter): 9; Chengdu in Winter (hot pot): 6; Getting Around (train): 3
+- All other pins (about 14, mostly the newest): 0–1 impressions
+- Total about 250 impressions, 1 save, 2 outbound clicks. Older pins carry almost everything; new pins usually take weeks to be distributed. Judge again mid-January with Pinterest Analytics (30-day overview) before changing the 5-a-week cadence.
