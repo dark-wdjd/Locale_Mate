@@ -171,6 +171,24 @@
       "ctx": "From Featured (10 Dec). The host travels through China slowly, city by city (Beijing, Qinghai, Guilin, Tianjin…), and there's no Chengdu episode yet. Send from your Gmail; the subject is the first line.",
       "reply": "Subject: A Chengdu / Sichuan episode idea\n\nHi Wei,\n\nI've been listening to the China Travel Podcast and like how you take one region at a time and let it unfold, rather than rushing through a checklist.\n\nI run MeetChengdu (meetchengdu.com), an independent English-language guide to Chengdu for visitors: the Panda Base and when pandas are actually active, Sanxingdui, getting around as a foreigner, and day trips to Leshan, Dujiangyan and Chongqing, plus a directory of English-speaking local guides.\n\nIf Sichuan is on your route, I'd be happy to help: as a guest on an episode about Chengdu's slow side (teahouses, parks, the panda mornings), or just with a short fact sheet on what first-time visitors find hardest there.\n\nThanks for making the show.\n\n[Your name]\nMeetChengdu – https://www.meetchengdu.com",
       "check": "Replace [Your name]. Logged in marketing/outreach/podcasts-and-media.md; tell me when it's sent."
+    },
+    {
+      "id": "fu-1",
+      "title": "Follow-up: TravelHubChina Audio (Harris)",
+      "prio": "Send 12-17",
+      "meta": "reply in the 12-07 thread · last follow-up",
+      "ctx": "No reply to the 12-07 pitch. Reply in the same Gmail thread (subject stays \"Re: Chengdu episode idea for first-time China visitors\"). This is the only follow-up; if nothing comes back, we drop it.",
+      "reply": "Hi Harris,\n\nJust following up on my note from last week about a Chengdu episode for first-time visitors. Happy to keep it simple: I can send a one-page Chengdu fact sheet (prices, how to book the Panda Base with a passport, getting around, common mistakes) that you're free to use however you like, or join for a short chat if that suits the show better.\n\nIf it's not a fit right now, no worries at all.\n\nBest,\n[your name]\nMeetChengdu (meetchengdu.com)",
+      "link": "mailto:hello@travelhubchina.com"
+    },
+    {
+      "id": "fu-2",
+      "title": "Follow-up: Did They Tell U That",
+      "prio": "Send 12-17",
+      "meta": "reply in the 12-07 thread · last follow-up",
+      "ctx": "No reply to the 12-07 pitch. Reply in the same Gmail thread so the original email is quoted below. This is the only follow-up; if nothing comes back, we drop it.",
+      "reply": "Hi,\n\nFollowing up on my email from last week. I'd still love to talk about what first-time foreign visitors get stuck on in Chengdu (payments, Panda Base booking, finding a guide they can trust), or simply swap recommendations so our readers can find the show.\n\nIf the timing's not right, no problem, and thanks for making the podcast.\n\nBest,\n[your name]\nMeetChengdu (meetchengdu.com)",
+      "link": "mailto:jonathan.zhu@foxmail.com"
     }
   ],
   "pitches_note": "The two podcast pitches you sent on 7 Dec (TravelHubChina Audio, Did They Tell U That): did either reply? If not, I'll draft one short follow-up each around 17 Dec. Optional, weaker fit: Chasing China (expat life, chasingchina@web.de); say if you want a draft.",

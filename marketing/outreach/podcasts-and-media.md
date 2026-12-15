@@ -4,8 +4,8 @@ Rules: the owner sends every email (hello@ is receive-only, so they send from Gm
 
 | Date | Target | Contact | Source | Status | Next |
 |---|---|---|---|---|---|
-| 2026-12-07 | TravelHubChina Audio (podcast for first-time China visitors; host Harris Wang, Xi'an; 4 episodes) | hello@travelhubchina.com | Featured 12-07 | **Sent 12-07** (pitch: Chengdu episode or fact sheet + offer to link the show) | Check for a reply in the 12-12 run; follow up once ~12-17 if nothing |
-| 2026-12-07 | Did They Tell U That (English podcast on Chengdu/Sichuan life; host "A.I.", Chengdu returnee; 28 episodes) | jonathan.zhu@foxmail.com | Featured 12-07 | **Sent 12-07** (pitch: guest episode on what first-time visitors get stuck on, or mutual links) | Check for a reply in the 12-12 run; follow up once ~12-17 if nothing |
+| 2026-12-07 | TravelHubChina Audio (podcast for first-time China visitors; host Harris Wang, Xi'an; 4 episodes) | hello@travelhubchina.com | Featured 12-07 | **Sent 12-07** (pitch: Chengdu episode or fact sheet + offer to link the show) | No reply by 12-15. Follow-up drafted in the to-do (send 12-17, owner confirmed 12-15); drop if no answer by ~12-31 |
+| 2026-12-07 | Did They Tell U That (English podcast on Chengdu/Sichuan life; host "A.I.", Chengdu returnee; 28 episodes) | jonathan.zhu@foxmail.com | Featured 12-07 | **Sent 12-07** (pitch: guest episode on what first-time visitors get stuck on, or mutual links) | No reply by 12-15. Follow-up drafted in the to-do (send 12-17, owner confirmed 12-15); drop if no answer by ~12-31 |
 | 2026-12-07 | Verge Magazine (travel/life abroad, paid freelance pitches by email) | via the contribute page | Featured 12-07 | Not pitched | Needs original writing (and possibly the owner's own photos); check their AI policy first |
 
 | 2026-12-12 | China Travel Podcast with Wei Chen (English; slow travel through China city by city; 113 episodes, latest 21 Nov) | podcasts@paris2tokyo.com | Featured 12-10 | Draft in the 12-12 to-do (pitch: a Chengdu/Sichuan episode) | Owner sends |
