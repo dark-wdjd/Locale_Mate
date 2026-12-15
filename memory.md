@@ -10,6 +10,9 @@ _Last updated: 2026-12-07. This file records the project state, decisions, and n
 - **Re-checks due:** cost article ~12-19 (30.5 → 6.5 already); panda-season ~12-26; Panda Base revision 3 weeks after it goes live; "2026"→"2027" titles in late December; Pinterest screenshot in early January; podcast follow-ups ~12-17 if no reply.
 - **Waiting on the owner:** approvals above; post ta-7/ta-8, rd-10/12/13 + rd-11b (link-free), pins x1–x5 + y1–y5, the Wei Chen podcast pitch; post the r/MeetChengdu welcome + Panda Base posts (community created 12-13); decisions (the two nicks, Susans, Shirleys, tour-company pilot, guide names in how-to-hire, own photos); Bing screenshot; Cloudflare login email; Render Starter.
 
+## 🛑 2026-12-15: Qwoted and link building stopped
+- Owner decision: many backlink attempts (directories, guest-post pitches, Qwoted) produced no links, so Qwoted is dropped (the account was disabled anyway; no need to contact support) and the weekly run makes no new link-building drafts until the owner asks. The two podcast pitches sent 12-07 get one follow-up (~12-17) only if the owner wants. Focus stays on content, SEO revisions, guides, Reddit/TripAdvisor answers and Pinterest.
+
 ## ⏰ 2026-12-12: weekly reminder hook
 - The CronCreate schedule only lives inside one open session, so it's unreliable. There's now a SessionStart hook in `.claude/settings.json`. That file is gitignored (`.claude/*`), so the hook lives on this Mac only. It runs `scripts/weekly-reminder.py`, which reminds the owner to type `/weekly` when no report in `marketing/reports/` is dated on or after the most recent Saturday. The week starts on Saturday, so a missed run keeps reminding through Friday. A run counts as done once that week's report file exists.
 

@@ -236,14 +236,6 @@
   },
   "asks": [
     {
-      "id": "ask-5",
-      "title": "Qwoted: account temporarily disabled",
-      "prio": "Needed",
-      "meta": "support@qwoted.com",
-      "ctx": "Qwoted showed: \"Your account has been temporarily disabled… Please contact support@qwoted.com to reconnect.\" It doesn't say why; one possibility is their system flagging the weekly automated scans from Chrome. I didn't try to log in. If you want to keep Qwoted, email support from hello@meetchengdu.com, and tell me whether to keep scanning it each week or stop.",
-      "label": "Done"
-    },
-    {
       "id": "ask-6",
       "title": "Xiaohongshu: security check in Chrome",
       "prio": "Needed",
