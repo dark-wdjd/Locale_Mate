@@ -1,0 +1,106 @@
+# Guide outreach pilot (DRAFT for the owner's review, 2026-12-18)
+
+Status: **plan only, nothing sent.** The owner decides whether and when to start (suggested: early January 2027, after the 2027 title update). This is a small pilot, not phase 2.
+
+## 1. Goal
+
+Learn about the supply side before spending time or money on monetisation. Concretely:
+
+1. **Do guides want this?** Do they reply, and do they claim or correct their profile?
+2. **How do they get foreign clients today, and what would they pay for?** (platforms, commission, subscription vs per-inquiry vs per-booking)
+3. **First-hand content:** one practical tip per guide, quoted with their name in our articles. This is the "real experience" our pages lack.
+4. **Natural links:** guides with a website or active social accounts may link to their MeetChengdu profile.
+5. **Early warning:** find out early if anyone objects to being listed, and adjust.
+
+We do **not** promise clients, traffic numbers or rankings.
+
+## 2. Who (8 guides, all on Xiaohongshu)
+
+Picked for strong public evidence, different specialties, and a natural hook. Before messaging, the owner checks that each one posted in the last ~2 months; skip anyone inactive.
+
+| Guide | Profile | Why them / hook |
+|---|---|---|
+| Fiona | /guides/fiona | Licensed, Panda Base focus; named in our how-to-hire article |
+| Jenny | /guides/jenny | Sanxingdui + pandas; named in how-to-hire |
+| Tommy | /guides/tommy | Wide range of day trips; named in how-to-hire |
+| Celine | /guides/celine | Licensed Panda Base docent; tip for the Panda Base guide |
+| Nick | /guides/nick | Dujiangyan specialist; tip for the new Dujiangyan article |
+| Yanny | /guides/yanny | Intermediate-grade guide, posts a work diary |
+| April | /guides/april | Dujiangyan, Leshan; detailed tour diaries |
+| Holly | /guides/holly | "Explore China with Holly" series; active creator |
+
+Not in the pilot: ToursByLocals / GoWithGuide guides (those platforms don't allow contact outside the platform), TripAdvisor-only listings, anyone already marked as uncertain in guide-candidates.md.
+
+## 3. How
+
+- **Channel:** a Xiaohongshu direct message from the owner's account. **No links in the message** (Xiaohongshu blocks or flags them); tell them to search for "MeetChengdu + name" or send a screenshot of their profile instead.
+- **Pace:** at most 2–3 messages a day, so the account isn't flagged (it already hit a security check on 12-12).
+- **Follow-up:** one gentle follow-up after 5–7 days, then stop.
+- **Record** every contact, reply and outcome in the table in section 6.
+
+## 4. Messages (Chinese, plain; the owner fills in the [brackets])
+
+### 4.1 First message
+
+```
+你好[名字]，我是 MeetChengdu 的[你的名字]。我们做了一个给外国游客看的英文成都旅行网站，里面有一个英语导游名录，信息都来自导游自己公开发的内容。网站免费，不收佣金，游客直接联系导游本人。
+
+我们根据你小红书上公开的介绍，给你做了一个英文主页（在 meetchengdu.com 搜你的英文名就能看到，需要的话我发截图给你）。想请你帮忙看一眼：有没有写错的地方，或者想补充、修改的，比如照片、擅长的线路。如果你不希望被收录，跟我说一声，我马上删掉。
+
+另外有个小请求：你带外国客人这么久，有没有一条最想告诉第一次来成都的外国人的小建议？我们想放进网站的攻略里，会写上你的名字，并链接到你的主页。
+
+谢谢你！
+```
+
+For Fiona, Jenny and Tommy, add one line after the first paragraph:
+
+```
+我们写的一篇"怎么找靠谱英语导游"的文章里，也把你作为例子提到了。
+```
+
+### 4.2 Follow-up (5–7 days later, once)
+
+```
+你好[名字]，上次的消息可能被淹没了，再打扰一下。主要是想请你看看我们给你做的英文主页有没有写错，另外如果你有一条给外国游客的小建议，我们很想放进攻略里。没空的话也完全没关系，谢谢！
+```
+
+### 4.3 When they reply
+
+- **Corrections or photos:** update the profile within a few days and tell them it's done. They can also use "认领或纠错" (Claim or correct) at the bottom of every page; those requests go into the admin review queue.
+- **Tip:** thank them; tell them which article it will appear in and send a screenshot once it's live.
+- **Wants removal:** remove it the same week and confirm. No discussion.
+
+### 4.4 Questions to ask once they're engaged
+
+Ask a few at a time, in conversation, not as a survey. The money question comes last, and only if the conversation is friendly.
+
+1. 现在外国客人主要是从哪里找到你的？（平台、回头客、朋友介绍、小红书……）
+2. 用平台的话，平台大概抽多少？
+3. 一个月大概带几批外国客人？还想多接吗？淡季旺季差别大吗？
+4. 外国客人一般用什么联系你？（WhatsApp、微信、邮件……）
+5. 方便的话，以后有新客人时问一句"是怎么找到我的"，告诉我们有没有从网站来的？
+6. （最后再问）如果网站以后能稳定带来咨询，你觉得哪种方式比较合理：每月固定一点费用、按咨询付费，还是成交后抽成？大概多少你能接受？
+
+If they have their own website or an active Instagram/Facebook/TripAdvisor page, ask once:
+
+```
+如果你觉得合适，也欢迎在你的网站或社交主页放上这个英文主页的链接，外国客人看到会更放心。
+```
+
+## 5. What success looks like (judge after about 4 weeks)
+
+| Signal | Good | Weak |
+|---|---|---|
+| Replies | ≥4 of 8 | ≤1 |
+| Profiles corrected or claimed | ≥3 | 0 |
+| Tips received | ≥3 | 0–1 |
+| Links added | ≥1 | 0 |
+| Payment model answers | ≥2 give a view | nobody answers |
+
+- **Good:** extend to 10–15 more guides and start planning phase 2 (claimed profiles, an inquiry button, a pricing test).
+- **Weak:** go back to traffic work and try again when Search Console reaches the phase-2 threshold.
+
+## 6. Log
+
+| Date | Guide | Sent | Reply | Outcome (correction / tip / link / payment view / removal) |
+|---|---|---|---|---|

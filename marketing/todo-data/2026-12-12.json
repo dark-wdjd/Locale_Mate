@@ -254,6 +254,20 @@
   },
   "asks": [
     {
+      "id": "ask-11",
+      "title": "Site speed: keep the free Render server awake (UptimeRobot, about 5 minutes)",
+      "prio": "This week",
+      "meta": "free · instead of Render Starter",
+      "ctx": "Render's free server sleeps after a period with no visitors, and the next visitor (or Googlebot) then waits for it to wake up. A free pinger keeps it awake. On 12-18 pages answered in 0.5–1.8 s, so it wasn't asleep then; I'll also check Search Console's crawl stats on Saturday.<br><br>1. Sign up at uptimerobot.com (free plan; use your own email, I can't create accounts for you).<br>2. Add New Monitor → type <b>HTTP(s)</b> → name <b>MeetChengdu</b> → URL <b>https://www.meetchengdu.com/</b> → interval <b>5 minutes</b> → Create.<br>3. Nothing else is needed. It also emails you if the site goes down.<br><br>Caveats: the free Render plan has 750 server hours a month, and running all month uses about 744, so this only works while it's your only free Render service. Render could also change its rules. If the site still feels slow after that, the reliable fix is Render Starter (about $7 a month). Cloudflare page caching is a possible free extra, but it needs care after each deploy, so I'm not recommending it for now."
+    },
+    {
+      "id": "ask-12",
+      "title": "Review the guide outreach pilot plan and messages",
+      "prio": "Read",
+      "meta": "marketing/outreach/guide-pilot.md · nothing sent",
+      "ctx": "8 Xiaohongshu guides (Fiona, Jenny, Tommy, Celine, Nick, Yanny, April, Holly), a first message and one follow-up in Chinese, discovery questions (where clients come from, platform commission, what they'd pay for), and success criteria after about 4 weeks. Suggested start: early January. Tell me what to change, or say \"start\"."
+    },
+    {
       "id": "ask-6",
       "title": "Xiaohongshu: security check in Chrome",
       "prio": "Needed",
