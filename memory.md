@@ -16,6 +16,7 @@ _Last updated: 2026-12-07. This file records the project state, decisions, and n
 - Guides: 0 added (Xiaohongshu security QR again on the 4th search; GoWithGuide/ToursByLocals exhausted). TripAdvisor: nothing open. Featured: no pitches (12-15 decision). r/MeetChengdu post 3 (AMA) drafted. Pins z1–z5. To-do v19 (key meetchengdu-todo-2026-12-19).
 - Approved and published the same day: Jiuzhaigou article + Sanxingdui and hub revisions (seeded 17 article rows, indexing requested for all 3, IndexNow sent incl. /guides/topic/western-sichuan). Xiaohongshu QR re-scanned by the owner, but the 用户 tab triggered the check again immediately.
 - Duplicates resolved (owner): chengdu-susan merged into susan and jason-h into jason-l (sources moved, old slugs 301 via MERGED_GUIDES in server/_core/seo.ts); the Shirleys are different people; the Xiaohongshu nick is our nick. Public guides 44 → 42.
+- Pinterest paused (owner, 12-19): ~270 impressions and 4 clicks from ~20 pins, nofollow links. No new pins; one stats check mid-January. weekly.md updated; z1–z5 and y1–y5 removed from the to-do.
 - Pending owner: guide pilot plan review (`marketing/outreach/guide-pilot.md`), UptimeRobot.
 
 ## 🛑 2026-12-15: Qwoted and link building stopped

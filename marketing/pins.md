@@ -1,6 +1,6 @@
 # Pinterest log
 
-_Board: Chengdu Travel Tips (pinterest.com/meetchengdu). 5 pins a week from 2026-11-28. Check here before drafting so pages and photos aren't repeated too often._
+_Board: Chengdu Travel Tips (pinterest.com/meetchengdu). 5 pins a week from 2026-11-28; **paused 2026-12-19** (owner decision: ~270 impressions and 4 clicks from ~20 pins; nofollow, so no SEO value). z1–z5 and y1–y5 were never posted. Re-check stats mid-January 2027. Check here before drafting so pages and photos aren't repeated too often._
 
 | # | Drafted | Page | Image | Status |
 |---|---|---|---|---|

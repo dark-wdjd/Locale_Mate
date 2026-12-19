@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "title": "MeetChengdu · This week (19 Dec)",
-  "lede": "3 things to approve, 5 pins, 1 Reddit post in our own sub, and last week's open items. Tick things off as you go; ticks are saved in this browser.",
+  "lede": "3 things to approve, 5 pins, 1 Reddit post in our own sub, and last week's open items. Tick things off as you go; ticks are saved in this browser. Update 12-19 evening: the 3 approvals are live (indexing requested), duplicates merged, Pinterest paused.",
   "scorecard": {
     "heading": "Scorecard · Google, 11–17 Dec",
     "stats": [
@@ -29,8 +29,8 @@
       },
       {
         "label": "Public guides",
-        "value": "44",
-        "sub": "+0 this week (no new qualifying guides)"
+        "value": "42",
+        "sub": "+0 this week; 2 duplicates merged (Susan, Jason) on 12-19"
       },
       {
         "label": "Guide profile views",
@@ -84,48 +84,7 @@
     }
   ],
   "reddit_note": "Other subs: still link-free until mid-January, plain voice, one real detail from you. Never crosspost our own posts.",
-  "pins": [
-    {
-      "id": "pin-z1",
-      "day": "Day 1",
-      "title": "Dujiangyan & Mount Qingcheng: An Easy Day Trip from Chengdu",
-      "desc": "A 2,000-year-old irrigation system that still works and a Taoist mountain in the forest, both under an hour from Chengdu by train. Tickets, the train from Xipu and a simple day plan. #Dujiangyan #Qingcheng #Chengdu #Sichuan #ChinaTravel\nPhoto: xiquinhosilva, CC BY 2.0, via Wikimedia Commons.",
-      "link": "https://www.meetchengdu.com/blog/dujiangyan-qingcheng-day-trip",
-      "image": "https://www.meetchengdu.com/images/dujiangyan-anlan-bridge.webp"
-    },
-    {
-      "id": "pin-z2",
-      "day": "Day 2",
-      "title": "Mount Qingcheng: Walk Up a Taoist Mountain Near Chengdu",
-      "desc": "Stone steps through cedar forest, temples and pavilions, about an hour from Chengdu. Front mountain, cable car prices and how to pair it with Dujiangyan. #MountQingcheng #Taoism #Chengdu #Sichuan #Hiking\nPhoto: xiquinhosilva, CC BY 2.0, via Wikimedia Commons.",
-      "link": "https://www.meetchengdu.com/blog/dujiangyan-qingcheng-day-trip",
-      "image": "https://www.meetchengdu.com/images/qingcheng-jianfu-palace.webp"
-    },
-    {
-      "id": "pin-z3",
-      "day": "Day 3",
-      "title": "Chengdu Teahouses & Mahjong: How to Join In",
-      "desc": "How to order tea in a Chengdu teahouse, what it costs, ear cleaning, where to go, and Sichuan mahjong in five rules. #Chengdu #Teahouse #Mahjong #ChineseTea #ChinaTravel\nPhoto: Daderot, CC0, via Wikimedia Commons.",
-      "link": "https://www.meetchengdu.com/blog/chengdu-teahouses-mahjong",
-      "image": "https://www.meetchengdu.com/images/chengdu-teahouse-mahjong.webp"
-    },
-    {
-      "id": "pin-z4",
-      "day": "Day 4",
-      "title": "Sanxingdui Museum Tickets: How Foreigners Book (72 RMB)",
-      "desc": "The bronze masks of Sanxingdui are 20 minutes from Chengdu by train. How to book with a passport, when tickets are released, and what to see. #Sanxingdui #Chengdu #Museum #Archaeology #ChinaTravel\nPhoto: Gary Todd, CC0, via Wikimedia Commons.",
-      "link": "https://www.meetchengdu.com/blog/sanxingdui-from-chengdu",
-      "image": "https://www.meetchengdu.com/images/sanxingdui-standing-figure.webp"
-    },
-    {
-      "id": "pin-z5",
-      "day": "Day 5",
-      "title": "Chengdu Panda Base: Which Gate, How to Book & When to Go",
-      "desc": "Book the morning session with your passport, pick the South or quieter West Gate, and see the pandas before 10am. A simple route inside. #GiantPanda #Chengdu #PandaBase #ChinaTravel #Pandas\nPhoto: Kreisverkehrsampel, CC BY-SA 3.0, via Wikimedia Commons.",
-      "link": "https://www.meetchengdu.com/blog/chengdu-panda-base-guide",
-      "image": "https://www.meetchengdu.com/images/panda-base-entrance.webp"
-    }
-  ],
+  "pins": [],
   "carry": {
     "from": "todo-archive/todo-2026-12-12.html",
     "key": "meetchengdu-todo-2026-12-12",
@@ -134,16 +93,11 @@
       "rd-14",
       "rd-15",
       "pt-1",
-      "pin-y1",
-      "pin-y2",
-      "pin-y3",
-      "pin-y4",
-      "pin-y5",
       "ask-11",
       "ask-12"
     ],
     "heading": "Still open from last week (12 Dec)",
-    "note": "Carried with their ticks. Dropped as stale: forum replies from 5 Dec (ta-7, rd-10, rd-12, rd-13) and rd-11b; pins x1–x5 (they can come back later). Done: the 3 approvals, r/MeetChengdu posts 1–2, both podcast follow-ups."
+    "note": "Carried with their ticks. Dropped as stale: forum replies from 5 Dec (ta-7, rd-10, rd-12, rd-13) and rd-11b; pins x1–x5 (they can come back later). Done: the 3 approvals, r/MeetChengdu posts 1–2, both podcast follow-ups. Pins y1–y5 and z1–z5 removed: Pinterest is paused (12-19)."
   },
   "asks": [
     {
