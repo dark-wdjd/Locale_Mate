@@ -3,7 +3,7 @@
 _Last updated: 2026-12-07. This file records the project state, decisions, and next steps so work can resume at any time._
 
 ## 📍 Current status (2026-12-12, after the 3rd weekly run; see the 2026-12-19 note below for the latest)
-- **Phase 1 (traffic).** Live: **44 public guides** (47 rows in seed-data, 3 `removed`), **15 published articles**, 5 topic pages, /for-guides. Count only non-`removed` guides (the 11-28 and 12-05 reports overcounted by 3).
+- **Phase 1 (traffic).** Live: **44 public guides** (47 rows in seed-data, 3 `removed`), **16 published articles**, 5 topic pages, /for-guides. Count only non-`removed` guides (the 11-28 and 12-05 reports overcounted by 3).
 - **Scorecard (4–10 Dec):** 598 impressions (60% of the 1,000 target), 10 clicks (target 30), average position 14.2, 63 pages indexed, 5 main pages at ≤10. Own analytics: 50 guide views and 10 source clicks (5–12 Dec). The phase-2 trigger is not met yet.
 - **Published 12-12 (owner approved):** `/blog/dujiangyan-qingcheng-day-trip`, `/blog/chengdu-teahouses-mahjong` and the Panda Base guide revision (`/blog/chengdu-panda-base-guide`, new title "Chengdu Panda Base Tips…"; baseline 7 days 39 impressions / 27.4 / 0 clicks; judge around 01-02, do not edit again before mid-January). Linked from the hub (Day trips; Food, tea and evenings) and topics western-sichuan / tea-culture. Google indexing requested for all 3 (8 requests used 12-12); IndexNow for 6 URLs. The [VERIFY] notes (ticket/cable-car/tea prices) were removed; the text already says "about" and points to official channels. Re-check those prices in the quarterly fact check.
 - **Blocked accounts:** Qwoted shows "account temporarily disabled" (owner to contact support@qwoted.com; don't log in). Xiaohongshu asked for a QR security verification after 4 searches on 12-12 (owner to scan). Reddit: banned from r/Chengdu (12-10).
@@ -14,6 +14,7 @@ _Last updated: 2026-12-07. This file records the project state, decisions, and n
 - Scorecard (11–17 Dec): 717 impressions (72% of 1,000), 16 clicks (53% of 30), avg position 10.3, 69 indexed, 44 guides (+0). Own analytics: 32 guide views, 6 source clicks. Crawl stats: 902 ms average response.
 - Content now runs at 1 new + 2 revisions a week (owner, 12-18). Waiting for approval: `drafts/chengdu-to-jiuzhaigou-by-train.md` (cover jiuzhaigou-five-flower-lake.webp, pushed), Sanxingdui revision (baseline 28d 243 / 10.6 / 1 click), hub revision with 2027 title (baseline 28d 234 / 50.9 / 0). The hub's "2027" title covers the planned January year update; other pages' "2026" titles still need it in January.
 - Guides: 0 added (Xiaohongshu security QR again on the 4th search; GoWithGuide/ToursByLocals exhausted). TripAdvisor: nothing open. Featured: no pitches (12-15 decision). r/MeetChengdu post 3 (AMA) drafted. Pins z1–z5. To-do v19 (key meetchengdu-todo-2026-12-19).
+- Approved and published the same day: Jiuzhaigou article + Sanxingdui and hub revisions (seeded 17 article rows, indexing requested for all 3, IndexNow sent incl. /guides/topic/western-sichuan). Xiaohongshu QR re-scanned by the owner, but the 用户 tab triggered the check again immediately.
 - Pending owner: guide pilot plan review (`marketing/outreach/guide-pilot.md`), UptimeRobot, Xiaohongshu QR, the nick duplicate decision.
 
 ## 🛑 2026-12-15: Qwoted and link building stopped
@@ -96,6 +97,9 @@ Detailed notes for each item are in the 12-05 section below (Bing/IndexNow, gues
 | 2026-12-12 | /blog/dujiangyan-qingcheng-day-trip | Published (Xipu trains, tickets, day plan); linked from hub "Day trips" and western-sichuan topic |
 | 2026-12-12 | /blog/chengdu-teahouses-mahjong | Published (ordering tea, prices, ear cleaning, Sichuan mahjong basics); linked from hub "Food, tea and evenings" and tea-culture topic |
 | 2026-12-12 | /blog/chengdu-panda-base-guide | Revised: title/SEO for tips, booking, gates, route; new short answer, booking steps, route, 2 tips; nothing removed. Baseline 39 impr / pos 27.4 / 0 clicks (7 days) |
+| 2026-12-19 | /blog/chengdu-to-jiuzhaigou-by-train | Published (train to Huanglongjiuzhai, 90 km transfer, winter tickets; in western-sichuan topic; linked from hub) |
+| 2026-12-19 | /blog/sanxingdui-from-chengdu | Revised, URL unchanged: SEO title "How Foreigners Book (72 RMB)", short answer, step-by-step booking, quick answers. Baseline 28d 243 impr / 10.6 / 1 click. Re-check around 01-09 |
+| 2026-12-19 | /blog/chengdu-travel-guide | Revised, URL unchanged: 2027 title, at-a-glance, 3-day itinerary, where to stay, daily cost. Baseline 28d 234 impr / 50.9 / 0 clicks. Re-check around 01-09 |
 
 - **Site:** favicon added (red "MC" badge, option C from `marketing/favicon-options.html`); Google's favicon service showed it by 11-17, search results still lagging. Images converted/recompressed to WebP (hero 271 KB → 89 KB), hero and article covers get `fetchPriority="high"`; JPGs kept for og:image and existing pins.
 - **Search Console (7 days to 11-18):** 332 impressions, 5 clicks, avg position 19.3. Best-time article ranks ~5 within days (99 impressions, 0 clicks so far; re-check CTR at ~300 impressions). Clicks came from guide-profile name searches (penny, libby) and the cost article; "meet chengdu" impressions are mostly the owner's own searches. 11-16 spike = one-day burst of odd machine-like queries at positions 44–131, ignore.
