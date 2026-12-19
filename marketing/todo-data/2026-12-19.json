@@ -81,9 +81,45 @@
       "meta": "r/MeetChengdu (our own sub)",
       "ctx": "Copy into the body box.",
       "reply": "I've spent the last few months writing practical guides for Chengdu and the trips around it, so there's a lot of it in my head. If you're planning a visit, ask away: how many days you need, which day trips are worth it, booking the Panda Base with a passport, getting in from Tianfu airport, Jiuzhaigou in winter, whatever.\n\nI'll answer everything in the comments. If I don't know something, I'll say so.\n\n(I run meetchengdu.com, a free Chengdu travel site. No tours to sell.)"
+    },
+    {
+      "id": "rd-18",
+      "title": "Winter trip: Shanghai, Harbin, Xi'an, Chongqing, Chengdu",
+      "prio": "This week",
+      "meta": "r/chinatravel · 11h old · 11 comments · link-free",
+      "ctx": "Second China trip, starting the new year. Wants winter advice for these 5 cities, and asks if booking domestic flights on Trip.com with Alipay is the best way.",
+      "reply": "Harbin and the rest are basically two different trips clothing-wise. Harbin can sit around -20 to -25 at night in January, so proper thermals, a real down coat, hat that covers your ears, and gloves you can use your phone with. Phone batteries die fast in that cold, bring a power bank and keep it in an inside pocket.\n\nChengdu and Chongqing won't look cold on paper (around 5 to 10 degrees) but it's damp and a lot of places don't heat much indoors, so you end up wearing your jacket inside restaurants. Layers work better than one big coat there. Xi'an is drier and colder than both.\n\nFor getting around, I'd only fly Harbin to the south. Xi'an to Chengdu is about 3 to 4 hours on the fast train and Chengdu to Chongqing is 1 to 1.5 hours, both easier than flying once you count the airport time. Trip.com is fine for flights and trains, paying with Alipay or a foreign card both work.\n\nAlso check your dates against Chinese New Year (6 Feb 2027). The week around it is packed and trains sell out.",
+      "check": "Your angle? One real winter detail from you (what you wore in Chengdu in winter, or a train you took) would make this sound like you. Skip Harbin details if you'd rather not talk about a city you haven't been to."
+    },
+    {
+      "id": "rd-19",
+      "title": "Jan–Mar: Chengdu, Chongqing, Jiuzhaigou, Wulingyuan, how many nights?",
+      "prio": "This week",
+      "meta": "r/goChinaTrip · 18 days old · 19 comments · link-free",
+      "ctx": "Visiting Chengdu, Chongqing, Jiuzhaigou and Wulingyuan (Zhangjiajie) between January and March. How many nights each, and a good itinerary that avoids Chinese New Year.",
+      "reply": "Chinese New Year is 6 Feb 2027, so I'd avoid roughly 1 to 15 Feb. Either go in January or wait until late February / March.\n\nRough nights: Chengdu 3 or 4 (pandas, a teahouse afternoon, plus one day trip like Leshan or Dujiangyan), Jiuzhaigou 2, Chongqing 2, Wulingyuan 2 or 3.\n\nDo Jiuzhaigou from Chengdu. The fast train goes to Huanglongjiuzhai station, but that's still about 90 km from the park, so it's another couple of hours by bus or car. Not a day trip. Winter is actually a good time, the ticket is a lot cheaper (80 + 80 for the bus inside) and there are way fewer people, just some trails close and it's cold.\n\nThen Chengdu to Chongqing is an easy 1 to 1.5 hours by train, and Chongqing to Zhangjiajie works as the last leg. Check trains vs a flight for that one, it depends on your dates.\n\nFor Wulingyuan in winter, fog can hide the pillars, so give yourself an extra day there if you can.",
+      "check": "Your angle? Anything you know first-hand about Chengdu or Jiuzhaigou (a favourite day trip, how cold it really gets). Recheck the Chongqing–Zhangjiajie connection on Trip.com before posting."
+    },
+    {
+      "id": "rd-17",
+      "title": "Lantern Festival 2027 tips (asks: Zigong worth it?)",
+      "prio": "Optional",
+      "meta": "r/goChinaTrip · 10h old · link-free",
+      "ctx": "Post by another travel account. It ends with 'Has anyone seen Zigong or the Qinhuai lanterns in person? Worth the detour?' Only worth answering if you've been to Zigong or know it well.",
+      "reply": "Zigong is worth it if you're already in Chengdu. The fast train is only about an hour and a bit, and the main show is at Chinese Lantern World. It's really a night thing, so go late afternoon and stay after dark. Weekdays are much calmer, around the festival itself it gets very crowded.\n\nEat while you're there too. Zigong food is its own thing, very spicy, and the cold-eat rabbit (lengchi tu) is famous.",
+      "check": "Your angle? Only post this if you've been or can add one real detail. If not, skip it (no personal angle)."
+    },
+    {
+      "id": "rd-16",
+      "title": "19 days, first time: is Chengdu worth adding?",
+      "prio": "Optional",
+      "meta": "r/chinatravel · 3 months old · link-free",
+      "ctx": "Two ChatGPT itineraries for 18 nights in summer, flying in and out of Shanghai. Option 2 adds Chengdu (3 nights). Asks which is better and whether Chengdu is good. 3 months old: they've probably left already, so this is low value.",
+      "reply": "I'd go with the second one but squeeze it a bit. Chengdu and Chongqing are only 1 to 1.5 hours apart by fast train, so they pair really well, and Chengdu is the only place on that list where you can see pandas properly (go to the Panda Base right at opening, they sleep once it gets hot).\n\nSummer heads-up though: Chongqing and Guilin get very hot and humid in July and August. Plan the outdoor stuff for mornings and evenings.\n\nIf it feels too rushed, I'd cut a night from Beijing rather than drop Chengdu.",
+      "check": "3 months old, probably skip. Post only if you want to; it's mainly useful for people finding the thread later."
     }
   ],
-  "reddit_note": "Other subs: still link-free until mid-January, plain voice, one real detail from you. Never crosspost our own posts.",
+  "reddit_note": "4 new (12-19 screenshots): rd-18 and rd-19 first; rd-17 and rd-16 are optional. Other subs: still link-free until mid-January, plain voice, one real detail from you. Never crosspost our own posts.",
   "pins": [],
   "carry": {
     "from": "todo-archive/todo-2026-12-12.html",
