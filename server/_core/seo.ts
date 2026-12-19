@@ -21,6 +21,13 @@ type PageMeta = { title: string; description: string; image?: string | null; typ
 // status 200 renders the page; 404/410 render a "not found" shell; redirect sends a 301.
 type ResolvedPage = { status: 200; meta: PageMeta } | { status: 404 | 410 } | { status: 301; location: string };
 
+// Duplicate profiles of the same person (owner decision 2026-12-19): the removed slug
+// redirects to the profile we kept, so links and rankings carry over instead of a 410.
+const MERGED_GUIDES: Record<string, string> = {
+  "chengdu-susan": "susan",
+  "jason-h": "jason-l",
+};
+
 const link = (href: string, text: string) => `<a href="${escapeHtml(href)}">${escapeHtml(text)}</a>`;
 
 // Keep descriptions within what Google shows (~155 chars), cutting at a word boundary.
@@ -175,6 +182,7 @@ async function resolvePage(pathname: string): Promise<ResolvedPage> {
   if (guideMatch) {
     const slug = guideMatch[1];
     if (slug !== slug.toLowerCase()) return { status: 301, location: `/guides/${slug.toLowerCase()}` };
+    if (MERGED_GUIDES[slug]) return { status: 301, location: `/guides/${MERGED_GUIDES[slug]}` };
     const guide = await getGuideBySlug(slug);
     if (!guide) return { status: (await getGuideBySlug(slug, true)) ? 410 : 404 };
     // Everything here is specific to this guide (facts, evidence summaries, related

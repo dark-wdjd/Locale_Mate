@@ -2,7 +2,7 @@
 
 _Maintained by the weekly routine (`/weekly`). Rules: publicly advertises English guiding in Chengdu/Sichuan; only self-published info; no private contact details; max 2 sources; no duplicates. Doubtful → "For your decision", never straight to the site._
 
-Current public guides: 44 (as of 2026-12-12; 47 rows in seed-data, 3 `removed`). Earlier counts here included the removed rows.
+Current public guides: 42 (as of 2026-12-19; 47 rows in seed-data, 5 `removed`). Earlier counts here included the removed rows.
 
 ## Added
 | Week | Slug | Account name | Platform | Why they qualify |
@@ -24,9 +24,6 @@ Current public guides: 44 (as of 2026-12-12; 47 rows in seed-data, 3 `removed`).
 ## For your decision
 | Found | Account name | Platform | Link | Question |
 |---|---|---|---|---|
-| 2026-08-23 | Two "Susan" profiles (`susan`, `chengdu-susan`) | Xiaohongshu | — | Same person or two? Keep both, merge, or relabel? (still open) |
-| 2026-11-28 | 四川英语老导游 nick (68967e52000000002803488d) | Xiaohongshu | https://www.xiaohongshu.com/user/profile/68967e52000000002803488d | English guide since 2007, posts Dujiangyan, Panda Valley, Wolong, Jiuzhaigou. Possibly the same person as our existing `nick` (都江堰导游尼克Nick). Same person (skip) or different (add)? |
-| 2026-10 | Two "Shirley" profiles (`shirley`, `chengdu-shirley`) | Xiaohongshu | — | Same question as the Susans (still open) |
 
 ## Small operators (not individual guides; keep for a possible "tour companies" section, owner hasn't decided)
 | Found | Name | Where | Note |
@@ -37,6 +34,7 @@ Current public guides: 44 (as of 2026-12-12; 47 rows in seed-data, 3 `removed`).
 ## Rejected
 | Found | Account name | Reason |
 |---|---|---|
+| 2026-11-28 | 四川英语老导游 nick (68967e52…) | Owner checked 2026-12-19: the same person as our `nick`; not added |
 | 2026-12-12 | Holly Z. (GoWithGuide supplier 117048) | Same person as our `holly` (same background: former cruise-ship worker, working holiday, Chengdu English guide). holly already has 2 sources, so not added as a source either |
 | 2026-12-12 | Amy X., Cade J. (GoWithGuide) | Already listed (amy-x, cade-j) from ToursByLocals |
 | 2026-11-28 | 成都英语导游 (680008dd…) | Retired; now trains guides rather than guiding (bio) |
@@ -50,3 +48,9 @@ Current public guides: 44 (as of 2026-12-12; 47 rows in seed-data, 3 `removed`).
 2026-12-19: 0 added. Xiaohongshu logged in; 成都英语导游 and 四川英语导游 user searches gave only listed/rejected people (Lucy, Barry still too little; 四川英汉双语导游 七七 6481f5c9…: 1 post, too little evidence). 四川英语老导游 nick (68967e52…) still waiting for the owner's duplicate decision. Security QR check again on the 4th search (乐山英语导游); stopped. GoWithGuide (Chengdu + China lists) unchanged; ToursByLocals Wenhao W. page no longer exists.
 
 2026-12-19 (later, after the owner re-scanned the QR): the first search (九寨沟英文导游) loaded the notes feed: BK在九寨沟 and 九寨沟英文导游AllenTourJiuZhaiGo, both already on the to-check list. Opening the 用户 tab brought up the Security Verification QR straight away, so I stopped again. Scanning the QR doesn't seem to lift the throttle on the user search for this account. Next time, try reading profiles from the notes feed (全部 tab) without opening 用户, at most 2–3 profile views per run.
+
+**Owner decisions 2026-12-19:**
+- The two Susans (`susan`, `chengdu-susan`) are one person. Kept `susan` (more followers and posts) and moved chengdu-susan's Xiaohongshu profile onto it as a second source. `chengdu-susan` is now `removed`, and /guides/chengdu-susan 301-redirects to /guides/susan.
+- Jason H. (ToursByLocals) and Jason L. (GoWithGuide) are one person. Kept `jason-l` (more reviews) and added the ToursByLocals profile as a second source. `jason-h` is now `removed` and redirects to /guides/jason-l.
+- The two Shirleys are different people; nothing to change.
+- 四川英语老导游 nick is our existing `nick`; not added.

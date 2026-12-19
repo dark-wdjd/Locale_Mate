@@ -286,7 +286,7 @@
       "englishName": "Susan",
       "seoTitle": "Susan – 10-Year English Guide in Chengdu (Pandas)",
       "shortBio": "A Chengdu English guide citing 10 years of guiding foreign groups, with posts on the Panda Base, teahouses, hot pot, mahjong classes, Dujiangyan and Qingcheng Mountain.",
-      "longBio": "Susan's public Xiaohongshu profile reads '10 years experience of guiding foreign groups / Local guide in Chengdu' and says her tours have reached visitors from more than 50 countries. Her pinned posts are a reflection on ten years as an English guide and a Panda Base visit she hosted for Alan Walker's team. Her 'Chengdu English guide' series covers teahouse visits, hot pot, a mahjong class, the People's Park marriage market, rabbit-head snacks, Dujiangyan's irrigation system, a Taoist class at Qingcheng Mountain and a Jin River night cruise, with guests from Italy, Portugal, the UK, Australia, New Zealand and the US. Note: this is a different account from '成都英文导游Susan', also listed here.",
+      "longBio": "Susan's public Xiaohongshu profile reads '10 years experience of guiding foreign groups / Local guide in Chengdu' and says her tours have reached visitors from more than 50 countries. Her pinned posts are a reflection on ten years as an English guide and a Panda Base visit she hosted for Alan Walker's team. Her 'Chengdu English guide' series covers teahouse visits, hot pot, a mahjong class, the People's Park marriage market, rabbit-head snacks, Dujiangyan's irrigation system, a Taoist class at Qingcheng Mountain and a Jin River night cruise, with guests from Italy, Portugal, the UK, Australia, New Zealand and the US. She also posts as '成都英文导游Susan', with posts on a teahouse concert, Du Fu Thatched Cottage, the Leshan Giant Buddha and business-travel guiding.",
       "city": "Chengdu",
       "languages": "English, Chinese",
       "status": "unclaimed",
@@ -311,6 +311,15 @@
           "evidenceSummary": "Public bio: '10年资深英语导游 / 带团足迹遍布全球50多个国家 / 10 years experience of guiding foreign groups / Local guide in Chengdu'. 3,211 followers, 216 notes; pinned '一个英语导游的10年' and an Alan Walker team Panda Base visit; posts on teahouses, hot pot, mahjong, Dujiangyan, Qingcheng and Jin River cruises. Reviewed 23 Oct 2026.",
           "isPrimary": 1,
           "verifiedAt": "2026-10-23T20:00:00.000Z"
+        },
+        {
+          "platform": "xiaohongshu",
+          "sourceType": "profile",
+          "url": "https://www.xiaohongshu.com/user/profile/63bec20b00000000260079a7?xsec_token=ABzJirTFpczAptnJlvzsrtXFqt3JavmNuUNFtme2cpmn4=&xsec_source=pc_search",
+          "publicTitle": "成都英文导游Susan — her second Xiaohongshu account",
+          "evidenceSummary": "Public bio: '10 year experience guiding the foreign groups in Chengdu' / '10年资深英文导游'. 148 followers; posts cover a teahouse concert, Du Fu Thatched Cottage, the Leshan Giant Buddha, and a Portuguese couple's high-speed rail experience.",
+          "isPrimary": 0,
+          "verifiedAt": "2026-08-23T20:00:00.000Z"
         }
       ]
     },
@@ -834,7 +843,7 @@
       "longBio": "This Susan's public Xiaohongshu profile states '10 year experience guiding the foreign groups in Chengdu' and '致力于向国际游客介绍中国文化' (dedicated to introducing Chinese culture to international visitors). Posts document a teahouse concert, Du Fu Thatched Cottage, the Leshan Giant Buddha, a Portuguese couple's high-speed rail experience, and zongzi-making for Dragon Boat Festival, alongside a note about approval from clients and partner agencies after a busy business-travel season. Note: this is a distinct Xiaohongshu account from the 'Susan' profile already listed on this site — the account IDs and photos differ despite similar bios.",
       "city": "Chengdu",
       "languages": "English, Mandarin",
-      "status": "unclaimed",
+      "status": "removed",
       "isClaimed": 0,
       "isFeatured": 0,
       "isEditorsPick": 0,
@@ -1578,7 +1587,7 @@
       "longBio": "Jason's public ToursByLocals profile says he is a Chengdu-based guide with more than a decade of experience in the travel industry, including work with travel agencies in Australia and the UK. His listed tours include a private half-day Panda Base visit and a 10-day nature itinerary, and the profile shows 13 tours delivered with five 5-star reviews.",
       "city": "Chengdu",
       "languages": "English, Mandarin",
-      "status": "unclaimed",
+      "status": "removed",
       "isClaimed": 0,
       "isFeatured": 0,
       "isEditorsPick": 0,
@@ -1741,7 +1750,7 @@
       "englishName": "Jason L.",
       "seoTitle": "Jason L. – English Driver-Guide in Chengdu",
       "shortBio": "An English-speaking guide in Chengdu who can drive as well as guide, building custom Sichuan itineraries on foot, by bike or by car.",
-      "longBio": "Jason L.'s public GoWithGuide profile offers trips in Chengdu and around Sichuan as a walking guide, cycling companion, driver-guide or driver only, with itineraries written to each traveller's request and budget. The profile lists English and Chinese, has been on the platform since 2023 and shows ten five-star reviews. (Not the same listing as Jason H. on ToursByLocals.)",
+      "longBio": "Jason L.'s public GoWithGuide profile offers trips in Chengdu and around Sichuan as a walking guide, cycling companion, driver-guide or driver only, with itineraries written to each traveller's request and budget. The profile lists English and Chinese, has been on the platform since 2023 and shows ten five-star reviews. He is also listed on ToursByLocals (as Jason H.), where his profile mentions more than a decade in the travel industry, work with travel agencies in Australia and the UK, a private half-day Panda Base tour and a 10-day nature itinerary, with 13 tours delivered.",
       "city": "Chengdu",
       "languages": "English, Mandarin",
       "status": "unclaimed",
@@ -1753,7 +1762,8 @@
       "tags": [
         "english",
         "city-classics",
-        "private-tour"
+        "private-tour",
+        "pandas"
       ],
       "sources": [
         {
@@ -1764,6 +1774,15 @@
           "evidenceSummary": "Public profile: guide and driver-guide in Chengdu/Sichuan, custom itineraries; English; on the platform since 2023; 10 five-star reviews (Dec 2026).",
           "isPrimary": 1,
           "verifiedAt": "2026-12-12T08:00:00.000Z"
+        },
+        {
+          "platform": "website",
+          "sourceType": "profile",
+          "url": "https://www.toursbylocals.com/tour-guides/china/chengdu/guide-profile/jason-h-678c6eb32460319aec435c49",
+          "publicTitle": "Jason H. — ToursByLocals guide profile",
+          "evidenceSummary": "Public profile: Chengdu-based guide, more than a decade in travel, worked with Australian and UK agencies; 13 tours delivered, five 5-star reviews (as of Dec 2026).",
+          "isPrimary": 0,
+          "verifiedAt": "2026-12-05T08:00:00.000Z"
         }
       ]
     }
