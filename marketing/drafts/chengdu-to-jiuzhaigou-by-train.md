@@ -8,7 +8,7 @@ category: Trip planning
 coverImageUrl: /images/jiuzhaigou-five-flower-lake.webp
 targetQuery: chengdu to jiuzhaigou train / huanglongjiuzhai station to jiuzhaigou / chengdu to jiuzhaigou high speed train / jiuzhaigou in winter
 relatedArticles: [chengdu-travel-guide, leshan-giant-buddha-day-trip, getting-around-chengdu, english-speaking-guide-chengdu-cost]
-status: DRAFT
+status: published 2026-12-19
 lastChecked: 2026-12-19
 ---
 

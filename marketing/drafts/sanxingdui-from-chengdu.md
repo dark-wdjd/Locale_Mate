@@ -7,7 +7,7 @@ excerpt: The bronze masks of Sanxingdui are one of China's great archaeological 
 category: Trip planning
 targetQuery: sanxingdui museum / sanxingdui ticket price / sanxingdui travel price / sanxingdui museum from chengdu / sanxingdui tickets foreigners passport / sanxingdui by train guanghan north
 relatedArticles: [chengdu-panda-base-guide, first-48-hours-in-chengdu, dujiangyan-qingcheng-day-trip, leshan-giant-buddha-day-trip]
-status: REVISION DRAFT 2026-12-19 (published 2026-11-01; revised 2026-11-20; URL unchanged). Waiting for owner approval.
+status: published 2026-11-01; revised 2026-11-20; revised 2026-12-19 (URL unchanged)
 lastChecked: 2026-12-19
 baseline: 28 days to 2026-12-17 — 243 impressions, avg position 10.6, 1 click (0.4% CTR); 7 days — 57 impressions, position 12.0, 0 clicks. Ticket queries rank 2–4 ("sanxingdui tickets" 2.0, "sanxingdui museum tickets" 4.4, "chengdu to sanxingdui" 4.0) with 0 clicks.
 changes: SEO title with the price and "how foreigners book"; description that answers the ticket question; new "How to book, step by step" and "Sanxingdui tickets: quick answers" sections (sold out, how far ahead, gate sales, children, English audio guide); Chinese names for booking; "More day trips" links. Nothing removed.

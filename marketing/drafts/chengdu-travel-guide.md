@@ -6,7 +6,7 @@ seoDescription: Plan a trip to Chengdu: when to go, how many days, a 3-day itine
 excerpt: Our starting point for planning a trip to Chengdu: when to go, how long to stay, what to see, the best day trips, the practical basics, and how to find an English-speaking local guide.
 category: Trip planning
 targetQuery: chengdu travel guide / chengdu travel guide 2027 / chengdu itinerary 3 days / where to stay in chengdu / chengdu neighborhoods / chengdu trip cost / chengdu tour guide
-status: REVISION DRAFT 2026-12-19 (published 2026-11-01; until now only links were added; URL unchanged). Waiting for owner approval.
+status: published 2026-11-01; revised 2026-12-19 (2027 title + new sections; URL unchanged)
 lastChecked: 2026-12-19
 baseline: 28 days to 2026-12-17 — 234 impressions, avg position 50.9, 0 clicks; 7 days — 55 impressions, position 30.9. Queries: "chengdu travel guide" (12 impr/7d, pos 28.4), "chengdu tour guide" (21.7), "chengdu visitor guide" (68), "chengdu trip" (18.5), "chengdu neighborhoods", "chengdu itinerary 5 days".
 changes: 2027 title/SEO title/description (also the planned January year update for this page); new "Chengdu at a glance" table, "A simple 3-day itinerary", "Where to stay" (areas, no hotel names) and "What a day costs" sections; Jiuzhaigou day-trip line links the new train article if it is approved in the same batch; Panda Base link text matches its new title. Nothing removed.
