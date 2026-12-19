@@ -28,7 +28,13 @@ _Board: Chengdu Travel Tips (pinterest.com/meetchengdu). 5 pins a week from 2026
 | y4 | 2026-12-12 | /guides/topic/western-sichuan | leshan-giant-buddha-head.webp | Drafted |
 | y5 | 2026-12-12 | /guides | panda-base-bamboo.webp | Drafted |
 
-**Not pinned yet:** the 2026-12-12 drafts (Dujiangyan, teahouses) once they're approved and live: dujiangyan-anlan-bridge.webp, qingcheng-jianfu-palace.webp, chengdu-teahouse-mahjong.webp. /blog/getting-around-chengdu has only been pinned once.
+| z1 | 2026-12-19 | /blog/dujiangyan-qingcheng-day-trip | dujiangyan-anlan-bridge.webp | Drafted |
+| z2 | 2026-12-19 | /blog/dujiangyan-qingcheng-day-trip | qingcheng-jianfu-palace.webp | Drafted |
+| z3 | 2026-12-19 | /blog/chengdu-teahouses-mahjong | chengdu-teahouse-mahjong.webp | Drafted |
+| z4 | 2026-12-19 | /blog/sanxingdui-from-chengdu | sanxingdui-standing-figure.webp | Drafted |
+| z5 | 2026-12-19 | /blog/chengdu-panda-base-guide | panda-base-entrance.webp | Drafted |
+
+**Not pinned yet:** /blog/chengdu-to-jiuzhaigou-by-train (jiuzhaigou-five-flower-lake.webp) once it's live; /blog/after-sunset-fun-in-chengdu (cover credit unknown, so skip). /blog/getting-around-chengdu has only been pinned once. x1–x5 were dropped from the to-do on 12-19 to shorten the backlog (they can be reused later).
 
 ## Stats snapshot 2026-12-06 (owner screenshot; impressions / saves / outbound clicks)
 Hire guide 60/1/1 · First 48 hours 42/0/1 · Panda base guide 26/0/0 · Sanxingdui 26/0/0 · Travel guide 25/0/0 · Red pandas 19/0/0 · Cost (Kuanzhai) 11/0/0 · Wintersweet 4 · Winter hotpot 3 · Metro 1 · Best time (trio) 0 · Pandas topic (sleeping) 0 — new pins 2026-12-06. Total ≈217 impressions, 2 clicks. x1–x5 not posted yet.

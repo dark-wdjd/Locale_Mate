@@ -138,7 +138,7 @@ If you've been recently and something's changed, tell me and I'll update it.
 |---|---|---|
 | 2026-12-13 | Post 1 welcome | Posted, added as community highlight (Announcement) |
 | 2026-12-13 | Post 2 Panda Base | Posted 12-13; visible after a short delay (new sub + link). If a future post doesn't show, check Mod Queue first |
-| next | Post 3 AMA | Week of 12-19 |
+| 2026-12-19 | Post 3 AMA | Drafted in the 12-19 to-do (plain voice) |
 | next | Post 4 guide licence | Week of 12-26 (confirm the QR-code question first) |
 
 ## 5. Weeks 3–8: one post a week

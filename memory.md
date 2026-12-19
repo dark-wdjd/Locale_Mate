@@ -2,13 +2,19 @@
 
 _Last updated: 2026-12-07. This file records the project state, decisions, and next steps so work can resume at any time._
 
-## 📍 Current status (2026-12-12, after the 3rd weekly run)
+## 📍 Current status (2026-12-12, after the 3rd weekly run; see the 2026-12-19 note below for the latest)
 - **Phase 1 (traffic).** Live: **44 public guides** (47 rows in seed-data, 3 `removed`), **15 published articles**, 5 topic pages, /for-guides. Count only non-`removed` guides (the 11-28 and 12-05 reports overcounted by 3).
 - **Scorecard (4–10 Dec):** 598 impressions (60% of the 1,000 target), 10 clicks (target 30), average position 14.2, 63 pages indexed, 5 main pages at ≤10. Own analytics: 50 guide views and 10 source clicks (5–12 Dec). The phase-2 trigger is not met yet.
 - **Published 12-12 (owner approved):** `/blog/dujiangyan-qingcheng-day-trip`, `/blog/chengdu-teahouses-mahjong` and the Panda Base guide revision (`/blog/chengdu-panda-base-guide`, new title "Chengdu Panda Base Tips…"; baseline 7 days 39 impressions / 27.4 / 0 clicks; judge around 01-02, do not edit again before mid-January). Linked from the hub (Day trips; Food, tea and evenings) and topics western-sichuan / tea-culture. Google indexing requested for all 3 (8 requests used 12-12); IndexNow for 6 URLs. The [VERIFY] notes (ticket/cable-car/tea prices) were removed; the text already says "about" and points to official channels. Re-check those prices in the quarterly fact check.
 - **Blocked accounts:** Qwoted shows "account temporarily disabled" (owner to contact support@qwoted.com; don't log in). Xiaohongshu asked for a QR security verification after 4 searches on 12-12 (owner to scan). Reddit: banned from r/Chengdu (12-10).
 - **Re-checks due:** cost article ~12-19 (30.5 → 6.5 already); panda-season ~12-26; Panda Base revision 3 weeks after it goes live; "2026"→"2027" titles in late December; Pinterest screenshot in early January; podcast follow-ups ~12-17 if no reply.
 - **Waiting on the owner:** approvals above; post ta-7/ta-8, rd-10/12/13 + rd-11b (link-free), pins x1–x5 + y1–y5, the Wei Chen podcast pitch; post the r/MeetChengdu welcome + Panda Base posts (community created 12-13); decisions (the two nicks, Susans, Shirleys, tour-company pilot, guide names in how-to-hire, own photos); Bing screenshot; Cloudflare login email; Render Starter.
+
+## 🗓️ 2026-12-19: fourth weekly run
+- Scorecard (11–17 Dec): 717 impressions (72% of 1,000), 16 clicks (53% of 30), avg position 10.3, 69 indexed, 44 guides (+0). Own analytics: 32 guide views, 6 source clicks. Crawl stats: 902 ms average response.
+- Content now runs at 1 new + 2 revisions a week (owner, 12-18). Waiting for approval: `drafts/chengdu-to-jiuzhaigou-by-train.md` (cover jiuzhaigou-five-flower-lake.webp, pushed), Sanxingdui revision (baseline 28d 243 / 10.6 / 1 click), hub revision with 2027 title (baseline 28d 234 / 50.9 / 0). The hub's "2027" title covers the planned January year update; other pages' "2026" titles still need it in January.
+- Guides: 0 added (Xiaohongshu security QR again on the 4th search; GoWithGuide/ToursByLocals exhausted). TripAdvisor: nothing open. Featured: no pitches (12-15 decision). r/MeetChengdu post 3 (AMA) drafted. Pins z1–z5. To-do v19 (key meetchengdu-todo-2026-12-19).
+- Pending owner: guide pilot plan review (`marketing/outreach/guide-pilot.md`), UptimeRobot, Xiaohongshu QR, the nick duplicate decision.
 
 ## 🛑 2026-12-15: Qwoted and link building stopped
 - Owner decision: many backlink attempts (directories, guest-post pitches, Qwoted) produced no links, so Qwoted is dropped (the account was disabled anyway; no need to contact support) and the weekly run makes no new link-building drafts until the owner asks. The two podcast pitches sent 12-07 get one follow-up (~12-17) only if the owner wants. Focus stays on content, SEO revisions, guides, Reddit/TripAdvisor answers and Pinterest.

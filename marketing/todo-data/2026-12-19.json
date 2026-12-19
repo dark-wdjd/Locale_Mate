@@ -1,0 +1,182 @@
+{
+  "date": "2026-12-19",
+  "title": "MeetChengdu · This week (19 Dec)",
+  "lede": "3 things to approve, 5 pins, 1 Reddit post in our own sub, and last week's open items. Tick things off as you go; ticks are saved in this browser.",
+  "scorecard": {
+    "heading": "Scorecard · Google, 11–17 Dec",
+    "stats": [
+      {
+        "label": "Impressions (7 days)",
+        "value": "717",
+        "sub": "Goal 1,000/week · 72% (last week 598)",
+        "pct": 72
+      },
+      {
+        "label": "Clicks (7 days)",
+        "value": "16",
+        "sub": "Goal 30/week · 53% (last week 10)",
+        "pct": 53
+      },
+      {
+        "label": "Average position",
+        "value": "10.3",
+        "sub": "Last week 14.2"
+      },
+      {
+        "label": "Indexed pages",
+        "value": "69",
+        "sub": "Last week 63"
+      },
+      {
+        "label": "Public guides",
+        "value": "44",
+        "sub": "+0 this week (no new qualifying guides)"
+      },
+      {
+        "label": "Guide profile views",
+        "value": "32",
+        "sub": "Last week 50 · 6 clicks out to guides' profiles"
+      }
+    ],
+    "note": "<b>Best week so far again:</b> impressions +20%, clicks +60%. The teahouse article got 2 clicks in its first week, and the revised Panda Base guide moved from 27.4 to 15.6. The cost article sits at position 4.4. Google's crawl stats show 902 ms average response time, so the site isn't slow right now. Full report: <span class=\"mono\">marketing/reports/2026-12-19.md</span>."
+  },
+  "approvals": [
+    {
+      "id": "ap-7",
+      "title": "New article: Chengdu to Jiuzhaigou by Train (the last 90 km explained)",
+      "prio": "Approve?",
+      "meta": "drafts/chengdu-to-jiuzhaigou-by-train.md · about 1,000 words",
+      "ctx": "Bullet train Chengdu East → Huanglongjiuzhai (1h40–2h10), the 90 km bus or car to the park (about 2 h), official winter prices (entry 80 + bus 80 RMB, 16 Nov–31 Mar), whether winter is worth it, adding Huanglong, a 3-day plan and a checklist. From our content plan (queue #6). Cover photo: Five Flower Lake (CC BY-SA 4.0)."
+    },
+    {
+      "id": "ap-8",
+      "title": "SEO revision: Sanxingdui → \"How foreigners book (72 RMB)\"",
+      "prio": "Approve?",
+      "meta": "URL unchanged · nothing removed",
+      "ctx": "The page ranks 2nd–4th for \"sanxingdui tickets\" and \"sanxingdui museum tickets\" but gets no clicks (28 days: 243 impressions, position 10.6, 1 click). New SEO title and description that answer the ticket question, plus a short answer at the top, step-by-step booking and quick answers (sold out, how far ahead, children, English audio guide)."
+    },
+    {
+      "id": "ap-9",
+      "title": "SEO revision: Chengdu Travel Guide → 2027, itinerary, where to stay, daily cost",
+      "prio": "Approve?",
+      "meta": "URL unchanged · nothing removed",
+      "ctx": "\"chengdu travel guide\" is our most valuable search and we're at position 28–51 (28 days: 234 impressions, 0 clicks). New 2027 title/description (this also covers January's year update), an at-a-glance table, a 3-day itinerary, where to stay by area (no hotel names) and what a day costs. Links the Jiuzhaigou article if you approve that too."
+    }
+  ],
+  "tripadvisor": [],
+  "tripadvisor_note": "",
+  "reddit": [
+    {
+      "id": "mc-3t",
+      "title": "r/MeetChengdu post 3: AMA (title)",
+      "prio": "This week",
+      "meta": "r/MeetChengdu (our own sub)",
+      "ctx": "Flair: Question. Then answer every comment within a day or so; send me screenshots if you want help with answers.",
+      "reply": "Planning a Chengdu trip? Ask me anything about the pandas, day trips or getting around"
+    },
+    {
+      "id": "mc-3",
+      "title": "r/MeetChengdu post 3: AMA (body)",
+      "prio": "This week",
+      "meta": "r/MeetChengdu (our own sub)",
+      "ctx": "Copy into the body box.",
+      "reply": "I've spent the last few months writing practical guides for Chengdu and the trips around it, so there's a lot of it in my head. If you're planning a visit, ask away: how many days you need, which day trips are worth it, booking the Panda Base with a passport, getting in from Tianfu airport, Jiuzhaigou in winter, whatever.\n\nI'll answer everything in the comments. If I don't know something, I'll say so.\n\n(I run meetchengdu.com, a free Chengdu travel site. No tours to sell.)"
+    }
+  ],
+  "reddit_note": "Other subs: still link-free until mid-January, plain voice, one real detail from you. Never crosspost our own posts.",
+  "pins": [
+    {
+      "id": "pin-z1",
+      "day": "Day 1",
+      "title": "Dujiangyan & Mount Qingcheng: An Easy Day Trip from Chengdu",
+      "desc": "A 2,000-year-old irrigation system that still works and a Taoist mountain in the forest, both under an hour from Chengdu by train. Tickets, the train from Xipu and a simple day plan. #Dujiangyan #Qingcheng #Chengdu #Sichuan #ChinaTravel\nPhoto: xiquinhosilva, CC BY 2.0, via Wikimedia Commons.",
+      "link": "https://www.meetchengdu.com/blog/dujiangyan-qingcheng-day-trip",
+      "image": "https://www.meetchengdu.com/images/dujiangyan-anlan-bridge.webp"
+    },
+    {
+      "id": "pin-z2",
+      "day": "Day 2",
+      "title": "Mount Qingcheng: Walk Up a Taoist Mountain Near Chengdu",
+      "desc": "Stone steps through cedar forest, temples and pavilions, about an hour from Chengdu. Front mountain, cable car prices and how to pair it with Dujiangyan. #MountQingcheng #Taoism #Chengdu #Sichuan #Hiking\nPhoto: xiquinhosilva, CC BY 2.0, via Wikimedia Commons.",
+      "link": "https://www.meetchengdu.com/blog/dujiangyan-qingcheng-day-trip",
+      "image": "https://www.meetchengdu.com/images/qingcheng-jianfu-palace.webp"
+    },
+    {
+      "id": "pin-z3",
+      "day": "Day 3",
+      "title": "Chengdu Teahouses & Mahjong: How to Join In",
+      "desc": "How to order tea in a Chengdu teahouse, what it costs, ear cleaning, where to go, and Sichuan mahjong in five rules. #Chengdu #Teahouse #Mahjong #ChineseTea #ChinaTravel\nPhoto: Daderot, CC0, via Wikimedia Commons.",
+      "link": "https://www.meetchengdu.com/blog/chengdu-teahouses-mahjong",
+      "image": "https://www.meetchengdu.com/images/chengdu-teahouse-mahjong.webp"
+    },
+    {
+      "id": "pin-z4",
+      "day": "Day 4",
+      "title": "Sanxingdui Museum Tickets: How Foreigners Book (72 RMB)",
+      "desc": "The bronze masks of Sanxingdui are 20 minutes from Chengdu by train. How to book with a passport, when tickets are released, and what to see. #Sanxingdui #Chengdu #Museum #Archaeology #ChinaTravel\nPhoto: Gary Todd, CC0, via Wikimedia Commons.",
+      "link": "https://www.meetchengdu.com/blog/sanxingdui-from-chengdu",
+      "image": "https://www.meetchengdu.com/images/sanxingdui-standing-figure.webp"
+    },
+    {
+      "id": "pin-z5",
+      "day": "Day 5",
+      "title": "Chengdu Panda Base: Which Gate, How to Book & When to Go",
+      "desc": "Book the morning session with your passport, pick the South or quieter West Gate, and see the pandas before 10am. A simple route inside. #GiantPanda #Chengdu #PandaBase #ChinaTravel #Pandas\nPhoto: Kreisverkehrsampel, CC BY-SA 3.0, via Wikimedia Commons.",
+      "link": "https://www.meetchengdu.com/blog/chengdu-panda-base-guide",
+      "image": "https://www.meetchengdu.com/images/panda-base-entrance.webp"
+    }
+  ],
+  "carry": {
+    "from": "todo-archive/todo-2026-12-12.html",
+    "key": "meetchengdu-todo-2026-12-12",
+    "ids": [
+      "ta-8",
+      "rd-14",
+      "rd-15",
+      "pt-1",
+      "pin-y1",
+      "pin-y2",
+      "pin-y3",
+      "pin-y4",
+      "pin-y5",
+      "ask-11",
+      "ask-12"
+    ],
+    "heading": "Still open from last week (12 Dec)",
+    "note": "Carried with their ticks. Dropped as stale: forum replies from 5 Dec (ta-7, rd-10, rd-12, rd-13) and rd-11b; pins x1–x5 (they can come back later). Done: the 3 approvals, r/MeetChengdu posts 1–2, both podcast follow-ups."
+  },
+  "asks": [
+    {
+      "id": "ask-13",
+      "title": "Xiaohongshu: security check again",
+      "prio": "Needed",
+      "meta": "",
+      "ctx": "After 4 searches today Xiaohongshu asked for a QR scan with the RED app again. Please open xiaohongshu.com in Chrome and scan it with your phone. No new guides qualified this week, and GoWithGuide/ToursByLocals have nothing new.",
+      "label": "Done"
+    },
+    {
+      "id": "ask-14",
+      "title": "Decisions still open",
+      "prio": "Open",
+      "meta": "",
+      "ctx": "(1) Is \"四川英语老导游 nick\" the same person as our Nick? (2) The two Susans and the two Shirleys. (3) Keep the 7 guide names in the how-to-hire article? (4) The guide pilot plan (ask-12 above).",
+      "label": "Answered"
+    },
+    {
+      "id": "ask-15",
+      "title": "Reddit: screenshots of comments or new questions",
+      "prio": "Ask",
+      "meta": "r/MeetChengdu + other subs (not r/Chengdu)",
+      "ctx": "Comments on our posts, or 3–5 questions in r/chinatravel / r/goChinaTrip worth answering. I'll draft plain, link-free replies.",
+      "label": "Sent"
+    },
+    {
+      "id": "ask-16",
+      "title": "Podcasts: any answer?",
+      "prio": "Ask",
+      "meta": "follow-ups sent 17 Dec",
+      "ctx": "If TravelHubChina or Did They Tell U That replies, forward it. If nothing by about 31 Dec, we drop both.",
+      "label": "Answered"
+    }
+  ]
+}

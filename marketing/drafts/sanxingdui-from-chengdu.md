@@ -1,15 +1,21 @@
 ---
 slug: sanxingdui-from-chengdu
 title: "Sanxingdui from Chengdu: Tickets, Price & Train (2026)"
-seoTitle: "Sanxingdui Museum Tickets 2026: Price, Booking & Train"
-seoDescription: Sanxingdui Museum tickets cost 72 RMB. How to book with a passport, discounts, the 18-minute train from Chengdu, day-trip costs and what to see.
+seoTitle: "Sanxingdui Museum Tickets: How Foreigners Book (72 RMB)"
+seoDescription: Adult tickets are 72 RMB, booked online with your passport (no gate sales). Step-by-step booking, release times, what to do if sold out, and the train.
 excerpt: The bronze masks of Sanxingdui are one of China's great archaeological mysteries, and they're only 20 minutes from Chengdu by train. Here's how to book, get there and make sense of what you see.
 category: Trip planning
 targetQuery: sanxingdui museum / sanxingdui ticket price / sanxingdui travel price / sanxingdui museum from chengdu / sanxingdui tickets foreigners passport / sanxingdui by train guanghan north
-relatedArticles: [chengdu-panda-base-guide, first-48-hours-in-chengdu]
-status: published 2026-11-01; revised 2026-11-20 (at-a-glance table, discounts, day-trip costs, ticket-focused title)
-lastChecked: 2026-11-20
+relatedArticles: [chengdu-panda-base-guide, first-48-hours-in-chengdu, dujiangyan-qingcheng-day-trip, leshan-giant-buddha-day-trip]
+status: REVISION DRAFT 2026-12-19 (published 2026-11-01; revised 2026-11-20; URL unchanged). Waiting for owner approval.
+lastChecked: 2026-12-19
+baseline: 28 days to 2026-12-17 — 243 impressions, avg position 10.6, 1 click (0.4% CTR); 7 days — 57 impressions, position 12.0, 0 clicks. Ticket queries rank 2–4 ("sanxingdui tickets" 2.0, "sanxingdui museum tickets" 4.4, "chengdu to sanxingdui" 4.0) with 0 clicks.
+changes: SEO title with the price and "how foreigners book"; description that answers the ticket question; new "How to book, step by step" and "Sanxingdui tickets: quick answers" sections (sold out, how far ahead, gate sales, children, English audio guide); Chinese names for booking; "More day trips" links. Nothing removed.
 ---
+
+## The short answer
+
+Adult tickets to the Sanxingdui Museum cost **72 RMB**. You **book online in advance with your passport** (official website or WeChat mini program, or Trip.com/Klook), choose a date and time slot, and **show the same original passport at the gate**. Nothing is sold at the gate. The museum is about **20 minutes from Chengdu East by high-speed train** to Guanghan North.
 
 ## Sanxingdui at a glance
 
@@ -74,6 +80,22 @@ Signs are in Chinese and English, but the labels are short. Because there are no
 
 Don't plan on buying a ticket at the gate.
 
+## How to book, step by step
+
+1. **Pick your channel.** The official options are the museum's website (sxd.cn) and its WeChat mini program (search **三星堆博物馆** in WeChat). Without a Chinese phone number or WeChat Pay, **Trip.com or Klook** are usually easier.
+2. **Choose the date and a time slot.** Morning slots are best: the halls are quieter before about 10:30.
+3. **Select "passport" (护照) as the ID type** and type your name and passport number exactly as printed. Each visitor needs their own booking.
+4. **Pay and keep the confirmation.** There's usually nothing to print; your passport is scanned at the entrance.
+5. **Book the train separately** (Chengdu East → Guanghan North) so you arrive before your slot.
+
+## Sanxingdui tickets: quick answers
+
+- **How far ahead can I book?** One 2026 guide reports tickets are released at **20:00 each day** for dates up to about five days ahead. Weekdays rarely sell out quickly; weekends and holidays can.
+- **What if it's sold out?** Check again at 20:00 when new dates open, try a different time slot or a weekday, or look on Trip.com and Klook, which sometimes hold allocations.
+- **Can I buy at the gate?** No. Book online before you go.
+- **Do children need tickets?** Children under 1.3 m are listed as free, but they may still need to be registered; follow the booking channel's instructions.
+- **Is there an English audio guide?** Yes, for rent at the museum (about 30–50 RMB in 2026 guides).
+
 ## Opening hours
 
 - **08:30–18:00**, with the last entry at **17:00**.
@@ -128,6 +150,12 @@ If you'd like English commentary inside the museum, our [directory of English-sp
 - [ ] Train to Guanghan North booked (or a car arranged), arriving before your slot.
 - [ ] Museum name saved in Chinese for the taxi or bus.
 - [ ] Booking time re-checked the day before.
+
+## More day trips from Chengdu
+
+- [Leshan Giant Buddha Day Trip](/blog/leshan-giant-buddha-day-trip): the world's largest ancient stone Buddha, under an hour by train.
+- [Dujiangyan and Mount Qingcheng](/blog/dujiangyan-qingcheng-day-trip): a 2,000-year-old irrigation system and a Taoist mountain in one day.
+- [Chengdu Travel Guide](/blog/chengdu-travel-guide): how many days you need and what else to see.
 
 ## Sources
 

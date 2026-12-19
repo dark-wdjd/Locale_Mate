@@ -1,0 +1,644 @@
+<title>MeetChengdu To-Do List</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a single working column of post cards, grouped by platform, each with one-click copy and a "posted" tick. */
+:root {
+  --bg: #f3f5f2;
+  --surface: #ffffff;
+  --fg: #1c2420;
+  --muted: #5d6a63;
+  --line: #d9e0db;
+  --accent: #2f6b4f;          /* bamboo green */
+  --accent-soft: #e2efe8;
+  --ta: #0f7a58;              /* TripAdvisor chip */
+  --ta-soft: #dff1ea;
+  --pin: #b3263a;             /* Pinterest chip */
+  --pin-soft: #f8e3e6;
+  --warn: #8a5a00;
+  --warn-soft: #fbf0d6;
+  --done: #6b7a72;
+  --quote: #f7f9f7;
+  --font-display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", sans-serif;
+  --font-body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121714; --surface: #1a211d; --fg: #e4ebe6; --muted: #9aa8a0; --line: #2c3631;
+    --accent: #7cc4a0; --accent-soft: #1f3329;
+    --ta: #6fd1ab; --ta-soft: #183a2e; --pin: #f08a99; --pin-soft: #3d1f25;
+    --warn: #f0c46a; --warn-soft: #3a2e14; --done: #7d8a83; --quote: #151b18;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #121714; --surface: #1a211d; --fg: #e4ebe6; --muted: #9aa8a0; --line: #2c3631;
+  --accent: #7cc4a0; --accent-soft: #1f3329;
+  --ta: #6fd1ab; --ta-soft: #183a2e; --pin: #f08a99; --pin-soft: #3d1f25;
+  --warn: #f0c46a; --warn-soft: #3a2e14; --done: #7d8a83; --quote: #151b18;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--fg);
+  font-family: var(--font-body); font-size: 15px; line-height: 1.55;
+  padding-inline: 16px; padding-block: 28px 64px;
+}
+.wrap { max-width: 860px; margin: 0 auto; display: grid; gap: 28px; }
+header { display: grid; gap: 8px; }
+h1 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.7rem, 4vw, 2.3rem); line-height: 1.1; margin: 0; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0; max-width: 65ch; }
+.progress { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; font-size: 13px; color: var(--muted); }
+.bar { flex: 1 1 200px; height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.bar > span { display: block; height: 100%; width: 0; background: var(--accent); transition: width .25s ease; }
+.rules { background: var(--warn-soft); color: var(--fg); border-radius: 10px; padding: 12px 14px; font-size: 14px; display: grid; gap: 4px; }
+.rules strong { color: var(--warn); }
+section { display: grid; gap: 14px; }
+h2 { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; margin: 0; display: flex; gap: 10px; align-items: center; }
+.chip { font-family: var(--font-body); font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; padding: 3px 8px; border-radius: 99px; }
+.chip.ta { background: var(--ta-soft); color: var(--ta); }
+.chip.pin { background: var(--pin-soft); color: var(--pin); }
+.chip.reddit { background: var(--line); color: var(--muted); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; display: grid; gap: 12px; min-width: 0; }
+.card.done { opacity: .62; }
+.card.done .title a { text-decoration: line-through; }
+.head { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: baseline; justify-content: space-between; }
+.title { font-weight: 600; font-size: 16px; min-width: 0; }
+.title a { color: var(--fg); text-decoration-color: var(--accent); text-underline-offset: 3px; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 12px; color: var(--muted); }
+.prio { font-weight: 600; color: var(--accent); }
+.ctx { font-size: 14px; color: var(--muted); margin: 0; }
+.ctx b { color: var(--fg); font-weight: 600; }
+.reply { background: var(--quote); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; white-space: pre-wrap; font-size: 14.5px; margin: 0; overflow-wrap: anywhere; }
+.check { background: var(--warn-soft); border-radius: 8px; padding: 8px 12px; font-size: 13.5px; }
+.check strong { color: var(--warn); }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+button.copy, a.open {
+  font: 600 13px var(--font-body); border-radius: 8px; padding: 7px 12px; cursor: pointer;
+  border: 1px solid var(--accent); background: var(--accent); color: var(--surface); text-decoration: none;
+}
+a.open { background: transparent; color: var(--accent); }
+button.copy.small { border-color: var(--line); background: transparent; color: var(--fg); padding: 4px 9px; font-weight: 500; }
+button.copy:focus-visible, a.open:focus-visible, input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+label.posted { display: inline-flex; gap: 6px; align-items: center; font-size: 13px; margin-left: auto; cursor: pointer; }
+.pinrow { display: grid; grid-template-columns: 7.5em 1fr auto; gap: 6px 10px; align-items: start; font-size: 14px; }
+.pinrow dt { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: .05em; padding-top: 3px; }
+.pinrow dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+.mono { font-family: var(--font-mono); font-size: 12.5px; }
+.toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%); background: var(--fg); color: var(--bg); padding: 8px 14px; border-radius: 8px; font-size: 13px; }
+ol.steps { margin: 0; padding-left: 1.3em; display: grid; gap: 4px; }
+@media (max-width: 520px) {
+  .pinrow { grid-template-columns: 1fr auto; }
+  .pinrow dt { grid-column: 1 / -1; padding-top: 6px; }
+}
+@media (prefers-reduced-motion: reduce) { .bar > span { transition: none; } }
+.chip.reddit { background: #ffe4d6; color: #b33a00; }
+.chip.site { background: var(--accent-soft); color: var(--accent); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .chip.reddit { background: #3d2318; color: #ff9b6a; } }
+:root[data-theme="dark"] .chip.reddit { background: #3d2318; color: #ff9b6a; }
+.optional { border-left: 3px solid var(--warn); padding-left: 10px; }
+ul.todo { margin: 0; padding-left: 1.2em; display: grid; gap: 4px; font-size: 14px; }
+.score { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; display: grid; gap: 2px; }
+.stat b { font-family: var(--font-display); font-size: 1.6rem; font-variant-numeric: tabular-nums; }
+.stat span { font-size: 12.5px; color: var(--muted); }
+.meter { height: 6px; border-radius: 99px; background: var(--line); overflow: hidden; margin-top: 6px; }
+.meter > i { display: block; height: 100%; background: var(--accent); }
+table.mini { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.mini td, table.mini th { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.mini th { font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+.tablewrap { overflow-x: auto; }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>MeetChengdu this week · 12 Dec</h1>
+    <p class="lede">Weekly run of 12 December 2026. Approve the items under "For your approval" with one message in chat, post the replies, pitch and pins, then tick them off. Ticks are saved in this browser.</p>
+    <div class="progress"><div class="bar" aria-hidden="true"><span id="bar"></span></div><span id="count">0 done</span></div>
+  </header>
+
+  <section aria-labelledby="sc-h">
+    <h2 id="sc-h"><span class="chip site">Phase 1</span> Scorecard · Google, 4–10 Dec</h2>
+    <div class="score"><div class="stat"><span>Impressions (7 days)</span><b>598</b><span>Goal 1,000/week · 60% (last week 533)</span><div class="meter"><i style="width:60%"></i></div></div><div class="stat"><span>Clicks (7 days)</span><b>10</b><span>Goal 30/week · 33% (last week 4)</span><div class="meter"><i style="width:33%"></i></div></div><div class="stat"><span>Average position</span><b>14.2</b><span>Last week 20.9</span></div><div class="stat"><span>Indexed pages</span><b>63</b><span>Last week 55</span></div><div class="stat"><span>Public guides</span><b>44</b><span>+4 this week (earlier counts included 3 removed rows)</span></div><div class="stat"><span>Guide profile views</span><b>50</b><span>Last week 16 · 10 clicks out to guides' profiles</span></div></div>
+    <p class="ctx"><b>Best week so far:</b> clicks more than doubled and the average position improved by almost 7 places. The Sanxingdui revision worked (13.8 → 7.3 three weeks after the edit), and the cost article jumped from 26 to 6.5 after its 28 Nov revision. The Chongqing day-trip article is already the 2nd-biggest page by impressions a week after publishing. Last week's new guides got 31 of the 50 profile views. Full report: <span class="mono">marketing/reports/2026-12-12.md</span>.</p>
+  </section>
+
+  <section aria-labelledby="ap-h">
+    <h2 id="ap-h"><span class="chip site">For your approval</span> Reply "approve" in chat (or say what to skip)</h2>
+    <article class="card" data-id="ap-4">
+      <div class="head"><div class="title">New article: Dujiangyan and Mount Qingcheng – A Day Trip from Chengdu</div><div class="meta"><span class="prio">Approve?</span> · ~960 words · 9 sources · 2 new photos</div></div>
+      <p class="ctx">Next in the content queue, and a TripAdvisor thread this week asks exactly this. The train from Xipu, tickets with a passport (~80 RMB each), the three parts of the irrigation system, the front mountain vs the rear, and a one-day plan. Cover: a suspension bridge over the Min River; inline photo of Jianfu Palace. Prices and hours vary between sources and are marked [VERIFY]. Draft: <span class="mono">marketing/drafts/dujiangyan-qingcheng-day-trip.md</span></p>
+      <div class="actions">
+        <label class="posted"><input type="checkbox" id="done-ap-4"> Approved</label>
+      </div>
+    </article>
+    <article class="card" data-id="ap-5">
+      <div class="head"><div class="title">New article: Chengdu Teahouses and Mahjong – How to Join In</div><div class="meta"><span class="prio">Approve?</span> · ~860 words · 4 sources · 1 new photo</div></div>
+      <p class="ctx">Queue item #5, and it gives the tea-culture topic page an article to link to. How a teahouse works (gaiwan, free refills, 15–40 RMB), ear cleaning (agree the price first), where to go (Heming Teahouse, Wenshu Monastery), and Sichuan mahjong in five rules. Cover: tea and mahjong tables under the trees (CC0). Draft: <span class="mono">marketing/drafts/chengdu-teahouses-mahjong.md</span></p>
+      <div class="actions">
+        <label class="posted"><input type="checkbox" id="done-ap-5"> Approved</label>
+      </div>
+    </article>
+    <article class="card" data-id="ap-6">
+      <div class="head"><div class="title">SEO revision: Panda Base guide → tips, booking, gates and route</div><div class="meta"><span class="prio">Approve?</span> · baseline (7 days): 39 impressions · position 27.4 · 0 clicks</div></div>
+      <p class="ctx">It shows up for "panda base travel tips", "where to sign up for the giant panda base", "panda base itinerary" and "south/west gate", but on pages 5–9, because it doesn't answer them directly. Adds a short answer at the top, a step-by-step "How to book as a foreigner", a simple route inside the park, two more tips and related links. Nothing removed; URL unchanged. New title: "Chengdu Panda Base Tips: Booking, Gates and a Simple Route". Draft: <span class="mono">marketing/drafts/chengdu-panda-base-guide.md</span></p>
+      <div class="actions">
+        <label class="posted"><input type="checkbox" id="done-ap-6"> Approved</label>
+      </div>
+    </article>
+  </section>
+
+  <section aria-labelledby="gd-h">
+    <h2 id="gd-h"><span class="chip site">Guides</span> Added this week (for information)</h2>
+    <div class="card"><div class="tablewrap"><table class="mini"><tr><th>Profile</th><th>Why they qualify</th></tr><tr><td><a href="https://www.meetchengdu.com/guides/kate-h" target="_blank" rel="noopener">Kate H.</a></td><td>GoWithGuide: licensed guide, Chengdu native; English and Japanese; private chauffeured days (cooking, pandas)</td></tr><tr><td><a href="https://www.meetchengdu.com/guides/ziva-j" target="_blank" rel="noopener">Ziva J.</a></td><td>GoWithGuide: licensed English-speaking guide based in Chengdu, 5 years; Chengdu, western Sichuan and Tibet</td></tr><tr><td><a href="https://www.meetchengdu.com/guides/michelle-x" target="_blank" rel="noopener">Michelle X.</a></td><td>GoWithGuide: tour guide in Chengdu for 5+ years, fluent English; 3 five-star reviews</td></tr><tr><td><a href="https://www.meetchengdu.com/guides/jason-l" target="_blank" rel="noopener">Jason L.</a></td><td>GoWithGuide: guide and driver-guide in Chengdu and Sichuan since 2023; 10 five-star reviews (a different person from Jason H.)</td></tr></table></div>
+    <p class="ctx" style="margin:0">4 this week, one short of the target. Xiaohongshu was logged in again, but the first three searches only found guides we already list, and the 4th search showed a <b>Security Verification (scan the QR code with the RED app)</b>, so I stopped. GoWithGuide's 7 Chengdu guides are now all checked (Holly Z. is our existing Holly). Indexing requested for all four profiles, and Bing notified.</p>
+    <div class="actions"><label class="posted"><input type="checkbox" id="done-gd-1"> Read</label></div></div>
+  </section>
+
+  <section aria-labelledby="ta-h">
+    <h2 id="ta-h"><span class="chip ta">TripAdvisor</span> Replies (no links)</h2>
+    <p class="ctx">Chengdu and Sichuan forums: nothing new since last week (the late-May thread is ta-7, carried below).</p>
+    <article class="card" data-id="ta-8">
+      <div class="head"><div class="title"><a href="https://www.tripadvisor.com/ShowTopic-g294211-i642-k15610313-First_China_Trip_23_Days_Looking_for_advice_on_itinerary-China.html" target="_blank" rel="noopener">First China Trip (23 Days) – Dujiangyan + Qingcheng on the day they leave for Xi'an?</a></div><div class="meta"><span class="prio">Do this</span> · China forum · 9 posts, today</div></div>
+      <p class="ctx">A couple in October 2027 asks (Q8–9) whether to fit Dujiangyan and Mount Qingcheng into the day they travel on to Xi'an, and how to get between them. Their plan: Xipu 8:30 → Dujiangyan, both sites, luggage in storage, then the 16:53 train from Lidui Park to Xi'an. Roccia said keep it as a separate day trip; nobody has answered whether their plan works.</p>
+<pre class="reply" id="r-ta-8">Your plan can work, with one change: do it the other way round.
+
+Your Xi'an train leaves from Lidui Park, which is right by the Dujiangyan scenic area. So take the morning train to Qingchengshan station instead, do the mountain first, and finish at Dujiangyan. That way the last stretch is a short walk to the station rather than a taxi from the mountain against the clock.
+
+Rough timings:
+- Mount Qingcheng (front mountain): 3-4 hours. Most people take the cable car up and walk down past the temples; it's all stone steps.
+- Taxi or DiDi from the Qingcheng gate to Dujiangyan: about 20-30 minutes.
+- Dujiangyan: 2-3 hours to walk the riverside and see the Fish Mouth levee, the spillway and the bottle-neck channel.
+
+With an 8:30 start you'd be done around 15:30-16:00, which still leaves a buffer for passport and security checks before a 16:53 train. In late October both sites close around 17:00-17:30, so you won't lose anything by finishing early.
+
+The weak point is luggage. I wouldn't count on left-luggage at the small intercity stations, so confirm that before you commit. If it isn't available, the separate day trip Roccia suggested is the safer choice.</pre>
+      <div class="check"><strong>Check before posting:</strong> Timings come from this week's Dujiangyan article research. I haven't checked whether their 8:30 Xipu train stops at Qingchengshan (many trains on that line do). No link.</div>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-ta-8">Copy</button>
+        <a class="open" href="https://www.tripadvisor.com/ShowTopic-g294211-i642-k15610313-First_China_Trip_23_Days_Looking_for_advice_on_itinerary-China.html" target="_blank" rel="noopener">Open</a>
+        <label class="posted"><input type="checkbox" id="done-ta-8"> Posted</label>
+      </div>
+    </article>
+  </section>
+
+  <section aria-labelledby="rd-h">
+    <h2 id="rd-h"><span class="chip reddit">Reddit</span> Replies</h2>
+    <p class="ctx">All drafts are for subs other than r/Chengdu and link-free until mid-January. From 12-12 they're written plainly (no bold or lists) and should carry one real detail from you, because r/goChinaTrip removes AI-written travel guides and veiled self-promotion.</p>
+    <article class="card" data-id="mc-1t">
+      <div class="head"><div class="title">r/MeetChengdu post 1: welcome (title)</div><div class="meta"><span class="prio">Today</span> · r/MeetChengdu (our own sub) · link allowed</div></div>
+      <p class="ctx">Copy the title into the Title box. No flair, no tags. Pin it after posting (⋯ → Pin post).</p>
+<pre class="reply" id="r-mc-1t">Welcome! Ask anything about visiting Chengdu and Sichuan</pre>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-mc-1t">Copy</button>
+        <label class="posted"><input type="checkbox" id="done-mc-1t"> Posted</label>
+      </div>
+    </article>
+    <article class="card" data-id="mc-1">
+      <div class="head"><div class="title">r/MeetChengdu post 1: welcome (body)</div><div class="meta"><span class="prio">Today</span> · r/MeetChengdu (our own sub) · link allowed</div></div>
+      <p class="ctx">Copy into the body box.</p>
+<pre class="reply" id="r-mc-1">Hi, I started this sub for people planning a trip to Chengdu and the places around it: the pandas, Sanxingdui, Leshan, Dujiangyan, Jiuzhaigou, and all the small stuff like payments, DiDi and train tickets.
+
+Post questions, trip reports, photos, things you wish you'd known. One favour: say roughly when you went. Prices and booking rules here change a lot, so a tip from 2023 can be wrong now.
+
+About me: I run meetchengdu.com, a free English site with Chengdu travel guides and a list of English-speaking local guides taken from their public profiles. We don't sell tours or take bookings.
+
+If you're planning something, drop your dates and what you're into and I'll help where I can.</pre>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-mc-1">Copy</button>
+        <label class="posted"><input type="checkbox" id="done-mc-1"> Posted</label>
+      </div>
+    </article>
+    <article class="card" data-id="mc-2t">
+      <div class="head"><div class="title">r/MeetChengdu post 2: Panda Base (title)</div><div class="meta"><span class="prio">In 2–3 days</span> · r/MeetChengdu (our own sub) · link allowed</div></div>
+      <p class="ctx">Flair: Panda Base. No other tags.</p>
+<pre class="reply" id="r-mc-2t">Chengdu Panda Base: how to book with a passport, which gate, and when to go (2026)</pre>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-mc-2t">Copy</button>
+        <label class="posted"><input type="checkbox" id="done-mc-2t"> Posted</label>
+      </div>
+    </article>
+    <article class="card" data-id="mc-2">
+      <div class="head"><div class="title">r/MeetChengdu post 2: Panda Base (body)</div><div class="meta"><span class="prio">In 2–3 days</span> · r/MeetChengdu (our own sub) · link allowed</div></div>
+      <p class="ctx">Copy into the body box. Each paragraph is one line, with a blank line between paragraphs, so Reddit keeps the layout.</p>
+<pre class="reply" id="r-mc-2">This is the question I get asked most, so here's everything in one place.
+
+Booking: you need to book ahead with your passport. Trip.com is the easiest if you don't have a Chinese phone number. Search "Chengdu Research Base of Giant Panda Breeding", pick the morning session and enter your passport number exactly as printed. The official WeChat mini program works too if your WeChat can pay. Choose passport as the ID type. Bookings open 14 days ahead. On weekdays a couple of days ahead is usually fine, but for weekends and Chinese holidays book a week or two out. Everyone in your group needs their own booking. Adult tickets are about 55 RMB.
+
+Bring the actual passport. It's your ticket, and a photo of it may not be accepted.
+
+Timing: go in the morning. The morning session starts at 8:00 in winter (Nov to Feb) and 7:30 the rest of the year, and you can't get in before your session starts. The pandas eat and move around early. By 10 or 11 a lot of them are asleep and the crowds are big. Afternoon tickets exist but honestly I'd skip them.
+
+Getting there: DiDi or a taxi is easiest for an early start, about 30 to 45 min from the centre. Show the driver this: 成都大熊猫繁育研究基地 南门 (South Gate)
+
+The South Gate is the usual one. The West Gate (西门) is a bit quieter. Metro Line 3 plus a shuttle also works, but check the route in your map app on the day.
+
+Inside: it's big and hilly. Go straight to the giant panda enclosures nearest your gate first, then the young pandas and nursery, then red pandas, which stay active later. There's a sightseeing bus, 30 RMB, if your legs give up. Most people are done by noon.
+
+Small stuff: bring water, a power bank and an umbrella if it looks like rain (pandas don't care about rain and it thins the crowds). No flash.
+
+I wrote a longer version with photos and sources here, if useful: https://www.meetchengdu.com/blog/chengdu-panda-base-guide
+
+If you've been recently and something's changed, tell me and I'll update it.</pre>
+      <div class="check"><strong>Check before posting:</strong> If you've been yourself, add one sentence about your own visit (when you got there, what you saw).</div>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-mc-2">Copy</button>
+        <label class="posted"><input type="checkbox" id="done-mc-2"> Posted</label>
+      </div>
+    </article>
+    <article class="card" data-id="rd-11b">
+      <div class="head"><div class="title">Chengdu hotel: Upper House or Six Senses? (link removed)</div><div class="meta"><span class="prio">If time</span> · r/chinatravel · from last week · now link-free</div></div>
+      <p class="ctx">Leaning towards Six Senses (other hotels are in big cities) but wants to walk around Chengdu too. Is the city far from Six Senses, and which is more convenient for the pandas?</p>
+<pre class="reply" id="r-rd-11b">They're pretty different trips. Six Senses is out by Qingcheng Mountain, about an hour or more from central Chengdu by car, so you won't be wandering the city from there. Every trip into town turns into an outing. Upper House is right in Taikoo Li, so you can walk out the door to Chunxi Road and Daci Temple, and People's Park and Kuanzhai Alley are a quick taxi away.
+
+For pandas, the main base is in the north of the city, maybe 30 to 40 min from Upper House if you go early. Six Senses is a long way from that one, but it's close to the smaller Dujiangyan panda centres, which are way quieter.
+
+If you've got 4 nights or so I'd split it, 2 in the city and 2 at Six Senses. If it's one or the other and walking around Chengdu matters to you, Upper House.</pre>
+      <div class="check"><strong>Check before posting:</strong> Rewritten 12-12 in a plainer voice (no bold or bullets). If you've stayed at or visited either hotel, add one line about it.</div>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-rd-11b">Copy</button>
+        <label class="posted"><input type="checkbox" id="done-rd-11b"> Posted</label>
+      </div>
+    </article>
+    <article class="card" data-id="rd-14">
+      <div class="head"><div class="title">Two weeks spending money (Shanghai, Chengdu, Beijing, HK)</div><div class="meta"><span class="prio">This week</span> · r/goChinaTrip · 6 days old · link-free</div></div>
+      <p class="ctx">Two people, 14 days: Shanghai 4, Chengdu 3, Beijing 4, Hong Kong 2. Flights, visas and hotels are paid. Eat decently, don't want to hold back on attractions, metro + DiDi. How much spending money each?</p>
+<pre class="reply" id="r-rd-14">Mainland China is going to feel cheap compared to Hong Kong, so I'd think about them separately.
+
+For the 11 mainland days, eating well (proper restaurants, hot pot, a few nicer dinners), metro and DiDi, and the usual sights, I'd budget around 400 to 500 RMB a day each, so roughly 5,000 to 5,500 RMB. Tickets are mostly cheap: Panda Base is 55, the Forbidden City 60. The Great Wall day is the pricey one once you add the cable car and getting out there. DiDi across a city is usually 20 to 50 RMB.
+
+Hong Kong is a different story. Food and drinks cost about double, so maybe 1,000 HKD a day each without trying hard.
+
+So something like 1,000 to 1,200 USD each plus whatever you shop. Set up Alipay before you go, it makes everything easier.</pre>
+      <div class="check"><strong>Check before posting:</strong> Your angle? If you know a real daily spend from your own trips or from visitors you've helped, swap in that number. Check the RMB/USD rate on the day you post.</div>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-rd-14">Copy</button>
+        <label class="posted"><input type="checkbox" id="done-rd-14"> Posted</label>
+      </div>
+    </article>
+    <article class="card" data-id="rd-15">
+      <div class="head"><div class="title">Most touristy thing in China that was 100% worth it?</div><div class="meta"><span class="prio">Only if true for you</span> · r/goChinaTrip · 1 day old · link-free</div></div>
+      <p class="ctx">Asks for the one 'overrated' tourist spot people actually loved. This one is pure personal experience, so only post it if it's really yours.</p>
+<pre class="reply" id="r-rd-15">Panda Base in Chengdu. I expected crowds and pandas asleep in a corner, and if you show up at 11 that's what you get. But we got there right when it opened and the pandas were all out eating bamboo, rolling around, a couple of the young ones climbing and falling off stuff. By 10 it was packed and they were napping. Totally worth the early alarm.</pre>
+      <div class="check"><strong>Check before posting:</strong> Post only if this matches your own visit; otherwise rewrite with a place you actually loved (e.g. Leshan Buddha, hot pot, a teahouse) in one or two lines. Change the details to what you actually saw.</div>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-rd-15">Copy</button>
+        <label class="posted"><input type="checkbox" id="done-rd-15"> Posted</label>
+      </div>
+    </article>
+  </section>
+
+  <section aria-labelledby="pt-h">
+    <h2 id="pt-h"><span class="chip site">Media</span> Pitches (you send them)</h2>
+    <p class="ctx">The two podcast pitches you sent on 7 Dec (TravelHubChina Audio, Did They Tell U That): did either reply? If not, I'll draft one short follow-up each around 17 Dec. Optional, weaker fit: Chasing China (expat life, chasingchina@web.de); say if you want a draft.</p>
+    <article class="card" data-id="pt-1">
+      <div class="head"><div class="title">Podcast pitch: China Travel Podcast with Wei Chen</div><div class="meta"><span class="prio">Do this</span> · podcasts@paris2tokyo.com · English · 113 episodes, latest 21 Nov</div></div>
+      <p class="ctx">From Featured (10 Dec). The host travels through China slowly, city by city (Beijing, Qinghai, Guilin, Tianjin…), and there's no Chengdu episode yet. Send from your Gmail; the subject is the first line.</p>
+<pre class="reply" id="r-pt-1">Subject: A Chengdu / Sichuan episode idea
+
+Hi Wei,
+
+I've been listening to the China Travel Podcast and like how you take one region at a time and let it unfold, rather than rushing through a checklist.
+
+I run MeetChengdu (meetchengdu.com), an independent English-language guide to Chengdu for visitors: the Panda Base and when pandas are actually active, Sanxingdui, getting around as a foreigner, and day trips to Leshan, Dujiangyan and Chongqing, plus a directory of English-speaking local guides.
+
+If Sichuan is on your route, I'd be happy to help: as a guest on an episode about Chengdu's slow side (teahouses, parks, the panda mornings), or just with a short fact sheet on what first-time visitors find hardest there.
+
+Thanks for making the show.
+
+[Your name]
+MeetChengdu – https://www.meetchengdu.com</pre>
+      <div class="check"><strong>Check before posting:</strong> Replace [Your name]. Logged in marketing/outreach/podcasts-and-media.md; tell me when it's sent.</div>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-pt-1">Copy</button>
+        <label class="posted"><input type="checkbox" id="done-pt-1"> Sent</label>
+      </div>
+    </article>
+    <article class="card" data-id="fu-1">
+      <div class="head"><div class="title"><a href="mailto:hello@travelhubchina.com" target="_blank" rel="noopener">Follow-up: TravelHubChina Audio (Harris)</a></div><div class="meta"><span class="prio">Send 12-17</span> · reply in the 12-07 thread · last follow-up</div></div>
+      <p class="ctx">No reply to the 12-07 pitch. Reply in the same Gmail thread (subject stays "Re: Chengdu episode idea for first-time China visitors"). This is the only follow-up; if nothing comes back, we drop it.</p>
+<pre class="reply" id="r-fu-1">Hi Harris,
+
+Just following up on my note from last week about a Chengdu episode for first-time visitors. Happy to keep it simple: I can send a one-page Chengdu fact sheet (prices, how to book the Panda Base with a passport, getting around, common mistakes) that you're free to use however you like, or join for a short chat if that suits the show better.
+
+If it's not a fit right now, no worries at all.
+
+Best,
+[your name]
+MeetChengdu (meetchengdu.com)</pre>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-fu-1">Copy</button>
+        <a class="open" href="mailto:hello@travelhubchina.com" target="_blank" rel="noopener">Open</a>
+        <label class="posted"><input type="checkbox" id="done-fu-1"> Sent</label>
+      </div>
+    </article>
+    <article class="card" data-id="fu-2">
+      <div class="head"><div class="title"><a href="mailto:jonathan.zhu@foxmail.com" target="_blank" rel="noopener">Follow-up: Did They Tell U That</a></div><div class="meta"><span class="prio">Send 12-17</span> · reply in the 12-07 thread · last follow-up</div></div>
+      <p class="ctx">No reply to the 12-07 pitch. Reply in the same Gmail thread so the original email is quoted below. This is the only follow-up; if nothing comes back, we drop it.</p>
+<pre class="reply" id="r-fu-2">Hi,
+
+Following up on my email from last week. I'd still love to talk about what first-time foreign visitors get stuck on in Chengdu (payments, Panda Base booking, finding a guide they can trust), or simply swap recommendations so our readers can find the show.
+
+If the timing's not right, no problem, and thanks for making the podcast.
+
+Best,
+[your name]
+MeetChengdu (meetchengdu.com)</pre>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-fu-2">Copy</button>
+        <a class="open" href="mailto:jonathan.zhu@foxmail.com" target="_blank" rel="noopener">Open</a>
+        <label class="posted"><input type="checkbox" id="done-fu-2"> Sent</label>
+      </div>
+    </article>
+  </section>
+
+  <section aria-labelledby="pin-h">
+    <h2 id="pin-h"><span class="chip pin">Pinterest</span> 5 pins this week (one a day)</h2>
+    <div style="display:grid;gap:14px">
+    <article class="card" data-id="pin-y1">
+      <div class="head"><div class="title">Leshan Giant Buddha Day Trip from Chengdu: Train, Tickets &amp; Tips</div><div class="meta">Day 1</div></div>
+      <dl class="pinrow">
+        <dt>Title</dt><dd id="pin-y1-t">Leshan Giant Buddha Day Trip from Chengdu: Train, Tickets &amp; Tips</dd><button class="copy small" type="button" data-copy="pin-y1-t">Copy</button>
+        <dt>Description</dt><dd id="pin-y1-d" style="white-space:pre-wrap">The world's largest ancient stone Buddha is under an hour from Chengdu by fast train. How to book with a passport, stairway or boat, and how to beat the queues. #Leshan #GiantBuddha #Chengdu #ChinaTravel
+Photo: Suicasmo, CC0, via Wikimedia Commons.</dd><button class="copy small" type="button" data-copy="pin-y1-d">Copy</button>
+        <dt>Link</dt><dd id="pin-y1-l" class="mono">https://www.meetchengdu.com/blog/leshan-giant-buddha-day-trip</dd><button class="copy small" type="button" data-copy="pin-y1-l">Copy</button>
+        <dt>Image</dt><dd class="mono"><a href="https://www.meetchengdu.com/images/leshan-giant-buddha-full.webp" target="_blank" rel="noopener">/images/leshan-giant-buddha-full.webp</a></dd><span></span>
+      </dl>
+      <div class="actions"><label class="posted"><input type="checkbox" id="done-pin-y1"> Posted</label></div>
+    </article>
+    <article class="card" data-id="pin-y2">
+      <div class="head"><div class="title">Chengdu to Chongqing: Is a Day Trip Worth It?</div><div class="meta">Day 2</div></div>
+      <dl class="pinrow">
+        <dt>Title</dt><dd id="pin-y2-t">Chengdu to Chongqing: Is a Day Trip Worth It?</dd><button class="copy small" type="button" data-copy="pin-y2-t">Copy</button>
+        <dt>Description</dt><dd id="pin-y2-d" style="white-space:pre-wrap">Chongqing is 1–1.5 hours from Chengdu by high-speed train. A one-day route (Liziba, the cableway, Hongyadong at night) and when to stay a night instead. #Chongqing #Chengdu #ChinaTravel #DayTrip
+Photo: GeoffLeng, CC BY-SA 4.0, via Wikimedia Commons.</dd><button class="copy small" type="button" data-copy="pin-y2-d">Copy</button>
+        <dt>Link</dt><dd id="pin-y2-l" class="mono">https://www.meetchengdu.com/blog/chengdu-to-chongqing-day-trip</dd><button class="copy small" type="button" data-copy="pin-y2-l">Copy</button>
+        <dt>Image</dt><dd class="mono"><a href="https://www.meetchengdu.com/images/chongqing-hongyadong-night.webp" target="_blank" rel="noopener">/images/chongqing-hongyadong-night.webp</a></dd><span></span>
+      </dl>
+      <div class="actions"><label class="posted"><input type="checkbox" id="done-pin-y2"> Posted</label></div>
+    </article>
+    <article class="card" data-id="pin-y3">
+      <div class="head"><div class="title">Chengdu Panda Base: How Foreigners Book with a Passport</div><div class="meta">Day 3</div></div>
+      <dl class="pinrow">
+        <dt>Title</dt><dd id="pin-y3-t">Chengdu Panda Base: How Foreigners Book with a Passport</dd><button class="copy small" type="button" data-copy="pin-y3-t">Copy</button>
+        <dt>Description</dt><dd id="pin-y3-d" style="white-space:pre-wrap">Book a morning session, bring your passport, arrive before opening and see the pandas while they eat. Tickets, gates and getting around the Chengdu Panda Base. #Panda #Chengdu #ChinaTravel #GiantPanda
+Photo: MspreilsCN, CC BY 4.0, via Wikimedia Commons.</dd><button class="copy small" type="button" data-copy="pin-y3-d">Copy</button>
+        <dt>Link</dt><dd id="pin-y3-l" class="mono">https://www.meetchengdu.com/blog/chengdu-panda-base-guide</dd><button class="copy small" type="button" data-copy="pin-y3-l">Copy</button>
+        <dt>Image</dt><dd class="mono"><a href="https://www.meetchengdu.com/images/panda-base-grounds.webp" target="_blank" rel="noopener">/images/panda-base-grounds.webp</a></dd><span></span>
+      </dl>
+      <div class="actions"><label class="posted"><input type="checkbox" id="done-pin-y3"> Posted</label></div>
+    </article>
+    <article class="card" data-id="pin-y4">
+      <div class="head"><div class="title">English-Speaking Guides for Western Sichuan &amp; Day Trips</div><div class="meta">Day 4</div></div>
+      <dl class="pinrow">
+        <dt>Title</dt><dd id="pin-y4-t">English-Speaking Guides for Western Sichuan &amp; Day Trips</dd><button class="copy small" type="button" data-copy="pin-y4-t">Copy</button>
+        <dt>Description</dt><dd id="pin-y4-d" style="white-space:pre-wrap">Leshan, Emei, Jiuzhaigou and the Tibetan plateau: English-speaking local guides who lead trips beyond Chengdu. #Sichuan #Jiuzhaigou #Leshan #ChinaTravel
+Photo: Suicasmo, CC0, via Wikimedia Commons.</dd><button class="copy small" type="button" data-copy="pin-y4-d">Copy</button>
+        <dt>Link</dt><dd id="pin-y4-l" class="mono">https://www.meetchengdu.com/guides/topic/western-sichuan</dd><button class="copy small" type="button" data-copy="pin-y4-l">Copy</button>
+        <dt>Image</dt><dd class="mono"><a href="https://www.meetchengdu.com/images/leshan-giant-buddha-head.webp" target="_blank" rel="noopener">/images/leshan-giant-buddha-head.webp</a></dd><span></span>
+      </dl>
+      <div class="actions"><label class="posted"><input type="checkbox" id="done-pin-y4"> Posted</label></div>
+    </article>
+    <article class="card" data-id="pin-y5">
+      <div class="head"><div class="title">Find an English-Speaking Local Guide in Chengdu</div><div class="meta">Day 5</div></div>
+      <dl class="pinrow">
+        <dt>Title</dt><dd id="pin-y5-t">Find an English-Speaking Local Guide in Chengdu</dd><button class="copy small" type="button" data-copy="pin-y5-t">Copy</button>
+        <dt>Description</dt><dd id="pin-y5-d" style="white-space:pre-wrap">44 independent English-speaking guides in Chengdu, each listed with links to their own public profiles so you can check them yourself. Pandas, food, Sanxingdui and day trips. #Chengdu #TourGuide #ChinaTravel #Panda
+Photo: Enricoroberto5, CC BY-SA 3.0, via Wikimedia Commons.</dd><button class="copy small" type="button" data-copy="pin-y5-d">Copy</button>
+        <dt>Link</dt><dd id="pin-y5-l" class="mono">https://www.meetchengdu.com/guides</dd><button class="copy small" type="button" data-copy="pin-y5-l">Copy</button>
+        <dt>Image</dt><dd class="mono"><a href="https://www.meetchengdu.com/images/panda-base-bamboo.webp" target="_blank" rel="noopener">/images/panda-base-bamboo.webp</a></dd><span></span>
+      </dl>
+      <div class="actions"><label class="posted"><input type="checkbox" id="done-pin-y5"> Posted</label></div>
+    </article>
+    </div>
+  </section>
+
+  <section aria-labelledby="cw-h">
+    <h2 id="cw-h"><span class="chip site">Last week</span> Still open from last week (5 Dec)</h2>
+    <p class="ctx">Things you post or do yourself, carried with their ticks. rd-11 is replaced by the link-free rd-11b above. Older items from 28 Nov (TripAdvisor ta-5/6, Reddit rd-7–9) have been dropped as stale; the growth tasks you've already done (chengdu-expat follow-up, Bing, Featured, Qwoted) are dropped too.</p>
+    <article class="card" data-id="ta-7">
+      <div class="head"><div class="title"><a href="https://www.tripadvisor.com/ShowTopic-g297463-i8702-k15609280-Visit_to_chengdu_late_May_2027-Chengdu_Sichuan.html" target="_blank" rel="noopener">Visit to chengdu late May 2027</a></div><div class="meta"><span class="prio">Do this</span> · Chengdu forum · 8 posts, yesterday</div></div>
+      <p class="ctx">Solo traveller, 5 days after 3 days in Chengdu; culture, history, landscapes; ChatGPT suggested Emei and "Lushan". Others covered Emei/Leshan; nobody has addressed Lushan or a quieter alternative.</p>
+<pre class="reply" id="r-ta-7">Others have covered Emei and Leshan well, so just one thing on the ChatGPT suggestion: the famous Lushan (Mount Lu) is in Jiangxi province, roughly a day's travel from Chengdu, so it doesn't really fit a 5-day trip from there. There is a Lushan county in Ya'an, Sichuan, but it isn't a major sight, so I suspect the two got mixed up.
+
+If you'd like a quieter second base after Emei and Leshan, Ya'an is worth a look. It's about an hour west of Chengdu by train:
+- Mengding Mountain (Mengdingshan), traditionally called one of the birthplaces of tea growing, with old temples and tea terraces.
+- Bifengxia Panda Base, in green mountains and much quieter than the base in Chengdu.
+- Shangli, a well-preserved old riverside village.
+
+Late May is a nice time for Emei: the summit is much cooler than the city and the forests are green. Take the bus and cable car up to the Golden Summit early in the morning for the best chance of clear views, and walk part of the way down if you enjoy hiking.</pre>
+      <div class="check"><strong>Check before posting:</strong> The Ya'an details (Mengding Mountain, Bifengxia, Shangli, about an hour by train) are from my own knowledge, not looked up this week.</div>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-ta-7">Copy</button>
+        <a class="open" href="https://www.tripadvisor.com/ShowTopic-g297463-i8702-k15609280-Visit_to_chengdu_late_May_2027-Chengdu_Sichuan.html" target="_blank" rel="noopener">Open</a>
+        <label class="posted"><input type="checkbox" id="done-ta-7"> Posted</label>
+      </div>
+    </article>
+    <article class="card" data-id="rd-10">
+      <div class="head"><div class="title">Any advice on my China budget? Would love some insight</div><div class="meta"><span class="prio">Do this</span> · r/chinatravel · posted 6 Dec, 1 comment</div></div>
+      <p class="ctx">Australian, solo, 20 days in February 2027: Chongqing, Chengdu, Beijing, Shanghai. Flights ~850 AUD, hotels ~200 AUD/night (4–5 star, central). Asks whether that's overboard and what on-the-ground costs look like.</p>
+<pre class="reply" id="r-rd-10">Your budget looks comfortable rather than overboard. A few notes:
+
+- **Check your dates against Chinese New Year:** in 2027 it falls on 6 February. The week or two around it is the busiest travel period of the year: trains and flights sell out, hotel prices jump, and some small restaurants close for a few days. If you overlap, book intercity trains the moment they go on sale (usually 15 days ahead, on Trip.com) and lock in hotels early. The upside is that the big cities get quieter and festive.
+- **Hotels:** AUD 200 a night goes a long way in China. In Chongqing and Chengdu that's international 5-star territory; Beijing and Shanghai cost more but it's still fine.
+- **On the ground, per day (rough):**
+  - Food: 100–250 RMB mixing noodles, dumplings and hot pot with the odd nicer dinner (hotel restaurants and Western food cost more).
+  - City transport: metro rides 2–7 RMB; DiDi rides across town mostly 20–50 RMB.
+  - Sights are cheap: e.g. Chengdu Panda Base 55 RMB, Forbidden City 60 RMB; the Great Wall at Mutianyu is about 40 RMB plus 100–140 for the cable car.
+  - So roughly 300–500 RMB (about AUD 65–110) a day, before intercity travel and splurges.
+- **Intercity (high-speed, 2nd class):** Chongqing–Chengdu about 100 RMB (1–1.5 h); Beijing–Shanghai about 550–700 RMB (4.5–6 h). Chengdu–Beijing is 7–8+ hours by train, so a domestic flight often makes more sense.
+- Set up Alipay (or WeChat Pay) with your card before you go; almost everything is paid by phone.
+
+Have a great trip!</pre>
+      <div class="check"><strong>Check before posting:</strong> Uses Reddit markdown (bold, bullets). Prices are approximate ranges; CNY 2027 = 6 Feb. No link.</div>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-rd-10">Copy</button>
+        <label class="posted"><input type="checkbox" id="done-rd-10"> Posted</label>
+      </div>
+    </article>
+    <article class="card" data-id="rd-12">
+      <div class="head"><div class="title">Affordable bathhouse recommendations in Chengdu?</div><div class="meta"><span class="prio">Do this</span> · r/chinatravel · 2 days ago</div></div>
+      <p class="ctx">Wants a big 洗浴中心 with hot pools, saunas, relaxation areas, ideally buffet or cinema. Can't find reliable prices; asks about 24-hour vs day/hourly tickets. Budget 250 RMB max, wants to walk in without booking.</p>
+<pre class="reply" id="r-rd-12">250 RMB is plenty for a Chengdu bathhouse. Rough idea of how it works:
+
+- **Price:** a standard ticket at a big spa complex (pools, saunas, steam rooms, lounge, nap area, usually fruit and drinks) is typically around 100–250 RMB, and most let you stay overnight on the same ticket. Some include a buffet; at others it's an add-on. Massages and treatments are always extra.
+- **Shorter visits:** hourly tickets are rare. A few hours usually costs the same as the full ticket, though some places have a cheaper daytime ticket.
+- **Walk-ins are normal.** You'll pay the counter price; the cheapest deals are vouchers on Meituan/Dianping, which may need a Chinese phone number.
+- **Finding one:** search 洗浴 or 汗蒸 in Dianping or Amap and sort by rating; the big ones advertise 自助餐 (buffet) and 影院 (cinema) in their photos. Pick somewhere with a high rating and lots of reviews.
+
+Tips: bring your passport for registration at the front desk. You get a wristband that you use for everything inside and settle when you leave. The bathing areas are separated by gender and you bathe nude; in the shared lounges, restaurant and cinema everyone wears the pyjamas they give you.</pre>
+      <div class="check"><strong>Check before posting:</strong> No specific venue named (couldn't verify current prices of individual places). No link.</div>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-rd-12">Copy</button>
+        <label class="posted"><input type="checkbox" id="done-rd-12"> Posted</label>
+      </div>
+    </article>
+    <article class="card" data-id="rd-13">
+      <div class="head"><div class="title">Affordable gyms in Chengdu that accept foreigners?</div><div class="meta"><span class="prio">If time</span> · r/chinatravel · 4 days ago, 5 comments</div></div>
+      <p class="ctx">Wants a cheap gym day pass or short-term membership; some gyms required a Chinese ID number to buy a day pass.</p>
+<pre class="reply" id="r-rd-13">That ID problem is common: many chain gyms' booking systems are built around Chinese ID numbers and a Chinese phone number. What tends to work:
+
+- **Hotel gyms:** many international hotels sell day passes to non-guests for the gym and pool (one central hotel charges 180 RMB a day, for example), and some do weekly or monthly passes. Ask at the front desk.
+- **Leke Fitness (乐刻):** a big pay-per-use chain with lots of branches in Chengdu. Booking is through their app/mini-program, which usually wants a Chinese number, but some branches will register you with a passport at the desk if you ask in person.
+- **Independent gyms, boxing gyms and CrossFit boxes** are usually more flexible than the chains, especially in areas with lots of foreigners (Tongzilin, the Hi-Tech Zone, Financial City). Ask for a 次卡 (pay-per-visit card) or 月卡 (monthly card).
+
+Bring your passport, and it helps to have this ready on your phone: 我是外国人，可以用护照办单次卡吗？("I'm a foreigner; can I buy a single-visit pass with my passport?")</pre>
+      <div class="check"><strong>Check before posting:</strong> Read the 5 existing comments first; add only what's missing. No link.</div>
+      <div class="actions">
+        <button class="copy" type="button" data-copy="r-rd-13">Copy</button>
+        <label class="posted"><input type="checkbox" id="done-rd-13"> Posted</label>
+      </div>
+    </article>
+    <article class="card" data-id="pin-x1">
+      <div class="head"><div class="title">English-Speaking Sanxingdui Museum Guides</div><div class="meta">Day 1</div></div>
+      <dl class="pinrow">
+        <dt>Title</dt><dd id="pin-x1-t">English-Speaking Sanxingdui Museum Guides</dd><button class="copy small" type="button" data-copy="pin-x1-t">Copy</button>
+        <dt>Description</dt><dd id="pin-x1-d" style="white-space:pre-wrap">The Bronze Age masks of Sanxingdui need interpreting: English-speaking guides who offer commentary at the museum near Chengdu, and how to plan the day trip. #Sanxingdui #Chengdu #ChinaTravel #Museum
+Photo: Thoslee, CC BY-SA 4.0, via Wikimedia Commons.</dd><button class="copy small" type="button" data-copy="pin-x1-d">Copy</button>
+        <dt>Link</dt><dd id="pin-x1-l" class="mono">https://www.meetchengdu.com/guides/topic/sanxingdui</dd><button class="copy small" type="button" data-copy="pin-x1-l">Copy</button>
+        <dt>Image</dt><dd class="mono"><a href="https://www.meetchengdu.com/images/sanxingdui-gold-mask.webp" target="_blank" rel="noopener">/images/sanxingdui-gold-mask.webp</a></dd><span></span>
+      </dl>
+      <div class="actions"><label class="posted"><input type="checkbox" id="done-pin-x1"> Posted</label></div>
+    </article>
+    <article class="card" data-id="pin-x2">
+      <div class="head"><div class="title">Sanxingdui Museum Tickets: Price, Booking &amp; the 18-Minute Train</div><div class="meta">Day 2</div></div>
+      <dl class="pinrow">
+        <dt>Title</dt><dd id="pin-x2-t">Sanxingdui Museum Tickets: Price, Booking &amp; the 18-Minute Train</dd><button class="copy small" type="button" data-copy="pin-x2-t">Copy</button>
+        <dt>Description</dt><dd id="pin-x2-d" style="white-space:pre-wrap">Sanxingdui tickets cost 72 RMB and are booked in advance with your passport. Discounts, opening hours, the train from Chengdu and what a day trip costs. #Sanxingdui #Chengdu #ChinaTravel #TravelTips
+Photo: Gary Todd, CC0, via Wikimedia Commons.</dd><button class="copy small" type="button" data-copy="pin-x2-d">Copy</button>
+        <dt>Link</dt><dd id="pin-x2-l" class="mono">https://www.meetchengdu.com/blog/sanxingdui-from-chengdu</dd><button class="copy small" type="button" data-copy="pin-x2-l">Copy</button>
+        <dt>Image</dt><dd class="mono"><a href="https://www.meetchengdu.com/images/sanxingdui-bronze-heads.webp" target="_blank" rel="noopener">/images/sanxingdui-bronze-heads.webp</a></dd><span></span>
+      </dl>
+      <div class="actions"><label class="posted"><input type="checkbox" id="done-pin-x2"> Posted</label></div>
+    </article>
+    <article class="card" data-id="pin-x3">
+      <div class="head"><div class="title">Chengdu Teahouse &amp; Tea Culture Guides</div><div class="meta">Day 3</div></div>
+      <dl class="pinrow">
+        <dt>Title</dt><dd id="pin-x3-t">Chengdu Teahouse &amp; Tea Culture Guides</dd><button class="copy small" type="button" data-copy="pin-x3-t">Copy</button>
+        <dt>Description</dt><dd id="pin-x3-d" style="white-space:pre-wrap">Tea in People's Park, mahjong and the slow side of Chengdu life: local English-speaking guides who share the city's teahouse culture. #Chengdu #TeaCulture #ChinaTravel #Teahouse
+Photo: Daderot, CC0, via Wikimedia Commons.</dd><button class="copy small" type="button" data-copy="pin-x3-d">Copy</button>
+        <dt>Link</dt><dd id="pin-x3-l" class="mono">https://www.meetchengdu.com/guides/topic/tea-culture</dd><button class="copy small" type="button" data-copy="pin-x3-l">Copy</button>
+        <dt>Image</dt><dd class="mono"><a href="https://www.meetchengdu.com/images/chengdu-teahouse-peoples-park.webp" target="_blank" rel="noopener">/images/chengdu-teahouse-peoples-park.webp</a></dd><span></span>
+      </dl>
+      <div class="actions"><label class="posted"><input type="checkbox" id="done-pin-x3"> Posted</label></div>
+    </article>
+    <article class="card" data-id="pin-x4">
+      <div class="head"><div class="title">Tea, Food and Neighbourhoods: Plan a Chengdu Day Around What You Love</div><div class="meta">Day 4</div></div>
+      <dl class="pinrow">
+        <dt>Title</dt><dd id="pin-x4-t">Tea, Food and Neighbourhoods: Plan a Chengdu Day Around What You Love</dd><button class="copy small" type="button" data-copy="pin-x4-t">Copy</button>
+        <dt>Description</dt><dd id="pin-x4-d" style="white-space:pre-wrap">Teahouses, Sichuan food and Chengdu's old neighbourhoods: how to choose experiences, and a local guide, by interest rather than popularity. #Chengdu #SichuanFood #Tea #ChinaTravel
+Photo: McKay Savage, CC BY 2.0, via Wikimedia Commons.</dd><button class="copy small" type="button" data-copy="pin-x4-d">Copy</button>
+        <dt>Link</dt><dd id="pin-x4-l" class="mono">https://www.meetchengdu.com/blog/tea-food-and-neighborhoods-chengdu</dd><button class="copy small" type="button" data-copy="pin-x4-l">Copy</button>
+        <dt>Image</dt><dd class="mono"><a href="https://www.meetchengdu.com/images/cover-tea-food-neighborhoods.webp" target="_blank" rel="noopener">/images/cover-tea-food-neighborhoods.webp</a></dd><span></span>
+      </dl>
+      <div class="actions"><label class="posted"><input type="checkbox" id="done-pin-x4"> Posted</label></div>
+    </article>
+    <article class="card" data-id="pin-x5">
+      <div class="head"><div class="title">English-Speaking Chengdu City Tour Guides</div><div class="meta">Day 5</div></div>
+      <dl class="pinrow">
+        <dt>Title</dt><dd id="pin-x5-t">English-Speaking Chengdu City Tour Guides</dd><button class="copy small" type="button" data-copy="pin-x5-t">Copy</button>
+        <dt>Description</dt><dd id="pin-x5-d" style="white-space:pre-wrap">People's Park, Wenshu Monastery, Kuanzhai Alley, Wuhou Shrine and hot pot: English-speaking guides for Chengdu's classic sights. #Chengdu #ChinaTravel #CityTour #Sichuan
+Photo: Prcmise, CC BY-SA 4.0, via Wikimedia Commons.</dd><button class="copy small" type="button" data-copy="pin-x5-d">Copy</button>
+        <dt>Link</dt><dd id="pin-x5-l" class="mono">https://www.meetchengdu.com/guides/topic/city-tours</dd><button class="copy small" type="button" data-copy="pin-x5-l">Copy</button>
+        <dt>Image</dt><dd class="mono"><a href="https://www.meetchengdu.com/images/cover-after-sunset-night.webp" target="_blank" rel="noopener">/images/cover-after-sunset-night.webp</a></dd><span></span>
+      </dl>
+      <div class="actions"><label class="posted"><input type="checkbox" id="done-pin-x5"> Posted</label></div>
+    </article>
+    <article class="card" data-id="gr-6">
+      <div class="head"><div class="title">Create r/MeetChengdu</div><div class="meta"><span class="prio">You (30 min)</span></div></div>
+      <p class="ctx">Follow marketing/reddit/plan.md: update your profile bio, create the community (name, description, rules and flairs are all written there), add the MC logo as the icon. Tell me when it exists.</p>
+      <div class="actions"><label class="posted"><input type="checkbox" id="done-gr-6"> Done</label></div>
+    </article>
+  </section>
+
+  <section aria-labelledby="ask-h">
+    <h2 id="ask-h"><span class="chip reddit">From you</span> Screenshots, logins and decisions</h2>
+    <article class="card" data-id="ask-11">
+      <div class="head"><div class="title">Site speed: keep the free Render server awake (UptimeRobot, about 5 minutes)</div><div class="meta"><span class="prio">This week</span> · free · instead of Render Starter</div></div>
+      <p class="ctx">Render's free server sleeps after a period with no visitors, and the next visitor (or Googlebot) then waits for it to wake up. A free pinger keeps it awake. On 12-18 pages answered in 0.5–1.8 s, so it wasn't asleep then; I'll also check Search Console's crawl stats on Saturday.<br><br>1. Sign up at uptimerobot.com (free plan; use your own email, I can't create accounts for you).<br>2. Add New Monitor → type <b>HTTP(s)</b> → name <b>MeetChengdu</b> → URL <b>https://www.meetchengdu.com/</b> → interval <b>5 minutes</b> → Create.<br>3. Nothing else is needed. It also emails you if the site goes down.<br><br>Caveats: the free Render plan has 750 server hours a month, and running all month uses about 744, so this only works while it's your only free Render service. Render could also change its rules. If the site still feels slow after that, the reliable fix is Render Starter (about $7 a month). Cloudflare page caching is a possible free extra, but it needs care after each deploy, so I'm not recommending it for now.</p>
+      <div class="actions">
+        <label class="posted"><input type="checkbox" id="done-ask-11"> Done</label>
+      </div>
+    </article>
+    <article class="card" data-id="ask-12">
+      <div class="head"><div class="title">Review the guide outreach pilot plan and messages</div><div class="meta"><span class="prio">Read</span> · marketing/outreach/guide-pilot.md · nothing sent</div></div>
+      <p class="ctx">8 Xiaohongshu guides (Fiona, Jenny, Tommy, Celine, Nick, Yanny, April, Holly), a first message and one follow-up in Chinese, discovery questions (where clients come from, platform commission, what they'd pay for), and success criteria after about 4 weeks. Suggested start: early January. Tell me what to change, or say "start".</p>
+      <div class="actions">
+        <label class="posted"><input type="checkbox" id="done-ask-12"> Done</label>
+      </div>
+    </article>
+    <article class="card" data-id="ask-6">
+      <div class="head"><div class="title">Xiaohongshu: security check in Chrome</div><div class="meta"><span class="prio">Needed</span></div></div>
+      <p class="ctx">After 4 searches Xiaohongshu asked for a QR scan with the RED app. Open xiaohongshu.com in Chrome and scan it with your phone before next Saturday, or guide sourcing stays on GoWithGuide/TripAdvisor (which are nearly exhausted).</p>
+      <div class="actions">
+        <label class="posted"><input type="checkbox" id="done-ask-6"> Done</label>
+      </div>
+    </article>
+    <article class="card" data-id="ask-7">
+      <div class="head"><div class="title">Podcast replies?</div><div class="meta"><span class="prio">Ask</span> · TravelHubChina, Did They Tell U That</div></div>
+      <p class="ctx">Any answer to the 7 Dec pitches? Forward it or tell me "none" and I'll draft follow-ups around 17 Dec.</p>
+      <div class="actions">
+        <label class="posted"><input type="checkbox" id="done-ask-7"> Answered</label>
+      </div>
+    </article>
+    <article class="card" data-id="ask-8">
+      <div class="head"><div class="title">Check Bing Webmaster Tools (screenshot)</div><div class="meta"><span class="prio">Due</span> · your request from 6 Dec</div></div>
+      <p class="ctx">Sitemaps status, the IndexNow page, URL Inspection on 2–3 pages, and Search Performance. I'll add Bing impressions and clicks to the scorecard once there's data.</p>
+      <div class="actions">
+        <label class="posted"><input type="checkbox" id="done-ask-8"> Sent</label>
+      </div>
+    </article>
+    <article class="card" data-id="ask-9">
+      <div class="head"><div class="title">3–5 Reddit posts (screenshots)</div><div class="meta"><span class="prio">Ask</span> · r/chinatravel, r/travelchina · New</div></div>
+      <p class="ctx">Not r/Chengdu (banned). Replies will be link-free.</p>
+      <div class="actions">
+        <label class="posted"><input type="checkbox" id="done-ask-9"> Sent</label>
+      </div>
+    </article>
+    <article class="card" data-id="ask-10">
+      <div class="head"><div class="title">Decisions still open</div><div class="meta"><span class="prio">Open</span></div></div>
+      <p class="ctx">(1) Is "四川英语老导游 nick" the same person as our Nick? (2) The two Susans and the two Shirleys. (3) Tour-companies pilot. (4) Keep the 7 guide names in the how-to-hire article? (5) Do you have your own Chengdu photos for guest posts?</p>
+      <div class="actions">
+        <label class="posted"><input type="checkbox" id="done-ask-10"> Answered</label>
+      </div>
+    </article>
+  </section>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script>
+const toast = document.getElementById("toast");
+let toastTimer;
+function say(msg) { toast.textContent = msg; toast.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(() => (toast.hidden = true), 1600); }
+document.addEventListener("click", ev => {
+  const btn = ev.target.closest("button.copy");
+  if (!btn) return;
+  const el = document.getElementById(btn.dataset.copy);
+  const text = el.innerText;
+  const fallback = () => { const r = document.createRange(); r.selectNodeContents(el); const s = getSelection(); s.removeAllRanges(); s.addRange(r); say("Text selected. Press Cmd+C to copy"); };
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(() => say("Copied"), fallback); else fallback();
+});
+const KEY = "meetchengdu-todo-2026-12-12";
+let state = {};
+try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (_) { state = {}; }
+// Items carried over from last week keep the ticks made on last week's page.
+const PREV_KEY = "meetchengdu-todo-2026-12-05";
+const CARRIED = ["ta-7", "rd-10", "rd-12", "rd-13", "pin-x1", "pin-x2", "pin-x3", "pin-x4", "pin-x5", "gr-6"];
+if (PREV_KEY) {
+  let prev = {};
+  try { prev = JSON.parse(localStorage.getItem(PREV_KEY) || "{}"); } catch (_) { prev = {}; }
+  CARRIED.forEach(id => { const k = "done-" + id; if (state[k] === undefined && prev[k]) state[k] = true; });
+}
+const boxes = [...document.querySelectorAll('label.posted input[type="checkbox"]')];
+function render() {
+  let done = 0;
+  boxes.forEach(b => { const c = b.closest(".card"); const on = !!state[b.id]; b.checked = on; c.classList.toggle("done", on); if (on) done++; });
+  document.getElementById("count").textContent = `${done} of ${boxes.length} done`;
+  document.getElementById("bar").style.width = `${(done / boxes.length) * 100}%`;
+}
+boxes.forEach(b => b.addEventListener("change", () => { state[b.id] = b.checked; try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (_) {} render(); }));
+render();
+</script>
