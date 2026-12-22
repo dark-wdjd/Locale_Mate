@@ -239,7 +239,7 @@ If it feels too rushed, I'd cut a night from Beijing rather than drop Chengdu.</
 
   <section aria-labelledby="cw-h">
     <h2 id="cw-h"><span class="chip site">Last week</span> Still open from last week (12 Dec)</h2>
-    <p class="ctx">Carried with their ticks. Dropped as stale: forum replies from 5 Dec (ta-7, rd-10, rd-12, rd-13) and rd-11b; pins x1–x5 (they can come back later). Done: the 3 approvals, r/MeetChengdu posts 1–2, both podcast follow-ups. Pins y1–y5 and z1–z5 removed: Pinterest is paused (12-19).</p>
+    <p class="ctx">Carried with their ticks. Dropped as stale: forum replies from 5 Dec (ta-7, rd-10, rd-12, rd-13) and rd-11b; pins x1–x5 (they can come back later). Done: the 3 approvals, r/MeetChengdu posts 1–2, both podcast follow-ups. Pins y1–y5 and z1–z5 removed: Pinterest is paused (12-19). ask-11 removed: UptimeRobot is already running (owner, 12-22).</p>
     <article class="card" data-id="ta-8">
       <div class="head"><div class="title"><a href="https://www.tripadvisor.com/ShowTopic-g294211-i642-k15610313-First_China_Trip_23_Days_Looking_for_advice_on_itinerary-China.html" target="_blank" rel="noopener">First China Trip (23 Days) – Dujiangyan + Qingcheng on the day they leave for Xi'an?</a></div><div class="meta"><span class="prio">Do this</span> · China forum · 9 posts, today</div></div>
       <p class="ctx">A couple in October 2027 asks (Q8–9) whether to fit Dujiangyan and Mount Qingcheng into the day they travel on to Xi'an, and how to get between them. Their plan: Xipu 8:30 → Dujiangyan, both sites, luggage in storage, then the 16:53 train from Lidui Park to Xi'an. Roccia said keep it as a separate day trip; nobody has answered whether their plan works.</p>
@@ -311,13 +311,6 @@ MeetChengdu – https://www.meetchengdu.com</pre>
         <label class="posted"><input type="checkbox" id="done-pt-1"> Sent</label>
       </div>
     </article>
-    <article class="card" data-id="ask-11">
-      <div class="head"><div class="title">Site speed: keep the free Render server awake (UptimeRobot, about 5 minutes)</div><div class="meta"><span class="prio">This week</span> · free · instead of Render Starter</div></div>
-      <p class="ctx">Render's free server sleeps after a period with no visitors, and the next visitor (or Googlebot) then waits for it to wake up. A free pinger keeps it awake. On 12-18 pages answered in 0.5–1.8 s, so it wasn't asleep then; I'll also check Search Console's crawl stats on Saturday.<br><br>1. Sign up at uptimerobot.com (free plan; use your own email, I can't create accounts for you).<br>2. Add New Monitor → type <b>HTTP(s)</b> → name <b>MeetChengdu</b> → URL <b>https://www.meetchengdu.com/</b> → interval <b>5 minutes</b> → Create.<br>3. Nothing else is needed. It also emails you if the site goes down.<br><br>Caveats: the free Render plan has 750 server hours a month, and running all month uses about 744, so this only works while it's your only free Render service. Render could also change its rules. If the site still feels slow after that, the reliable fix is Render Starter (about $7 a month). Cloudflare page caching is a possible free extra, but it needs care after each deploy, so I'm not recommending it for now.</p>
-      <div class="actions">
-        <label class="posted"><input type="checkbox" id="done-ask-11"> Done</label>
-      </div>
-    </article>
     <article class="card" data-id="ask-12">
       <div class="head"><div class="title">Review the guide outreach pilot plan and messages</div><div class="meta"><span class="prio">Read</span> · marketing/outreach/guide-pilot.md · nothing sent</div></div>
       <p class="ctx">8 Xiaohongshu guides (Fiona, Jenny, Tommy, Celine, Nick, Yanny, April, Holly), a first message and one follow-up in Chinese, discovery questions (where clients come from, platform commission, what they'd pay for), and success criteria after about 4 weeks. Suggested start: early January. Tell me what to change, or say "start".</p>
@@ -379,7 +372,7 @@ let state = {};
 try { state = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (_) { state = {}; }
 // Items carried over from last week keep the ticks made on last week's page.
 const PREV_KEY = "meetchengdu-todo-2026-12-12";
-const CARRIED = ["ta-8", "rd-14", "rd-15", "pt-1", "ask-11", "ask-12"];
+const CARRIED = ["ta-8", "rd-14", "rd-15", "pt-1", "ask-12"];
 if (PREV_KEY) {
   let prev = {};
   try { prev = JSON.parse(localStorage.getItem(PREV_KEY) || "{}"); } catch (_) { prev = {}; }

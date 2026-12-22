@@ -17,7 +17,8 @@ _Last updated: 2026-12-07. This file records the project state, decisions, and n
 - Approved and published the same day: Jiuzhaigou article + Sanxingdui and hub revisions (seeded 17 article rows, indexing requested for all 3, IndexNow sent incl. /guides/topic/western-sichuan). Xiaohongshu QR re-scanned by the owner, but the 用户 tab triggered the check again immediately.
 - Duplicates resolved (owner): chengdu-susan merged into susan and jason-h into jason-l (sources moved, old slugs 301 via MERGED_GUIDES in server/_core/seo.ts); the Shirleys are different people; the Xiaohongshu nick is our nick. Public guides 44 → 42.
 - Pinterest paused (owner, 12-19): ~270 impressions and 4 clicks from ~20 pins, nofollow links. No new pins; one stats check mid-January. weekly.md updated; z1–z5 and y1–y5 removed from the to-do.
-- Pending owner: guide pilot plan review (`marketing/outreach/guide-pilot.md`), UptimeRobot.
+- UptimeRobot: owner confirmed 12-22 it is already pinging the site (first byte 0.4–0.6 s on 12-22). Keep the rule: no second free Render service.
+- Pending owner: guide pilot plan review (`marketing/outreach/guide-pilot.md`).
 
 ## 🛑 2026-12-15: Qwoted and link building stopped
 - Owner decision: many backlink attempts (directories, guest-post pitches, Qwoted) produced no links, so Qwoted is dropped (the account was disabled anyway; no need to contact support) and the weekly run makes no new link-building drafts until the owner asks. The two podcast pitches sent 12-07 get one follow-up (~12-17) only if the owner wants. Focus stays on content, SEO revisions, guides, Reddit/TripAdvisor answers and Pinterest.
