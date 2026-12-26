@@ -83,6 +83,13 @@ def build(data):
         inner = "".join(card(x["id"], x["title"], x["prio"], x.get("meta", ""), x["ctx"], label="Approved") for x in data["approvals"])
         parts.append(section("ap", "For your approval", "site", 'Reply "approve" in chat (or say what to skip)', inner))
 
+    if data.get("published"):
+        rows = "".join(f'<tr><td><a href="{a(x["url"])}" target="_blank" rel="noopener">{e(x["title"])}</a></td><td>{e(x["kind"])}</td><td>{e(x["why"])}</td></tr>' for x in data["published"])
+        inner = f'''
+    <div class="card"><div class="tablewrap"><table class="mini"><tr><th>Page</th><th>Type</th><th>What changed</th></tr>{rows}</table></div>
+    <div class="actions"><label class="posted"><input type="checkbox" id="done-pb-1"> Read</label></div></div>'''
+        parts.append(section("pb", "Published", "site", "Live this week (for information)", inner, data.get("published_note", "")))
+
     if data.get("guides"):
         rows = "".join(f'<tr><td><a href="https://www.meetchengdu.com/guides/{a(g["slug"])}" target="_blank" rel="noopener">{e(g["name"])}</a></td><td>{e(g["why"])}</td></tr>' for g in data["guides"])
         inner = f'''
@@ -166,7 +173,7 @@ boxes.forEach(b => b.addEventListener("change", () => {{ state[b.id] = b.checked
 render();
 </script>
 ''')
-    return head + "".join(parts)
+    return head + "".join(parts) + "</body>\n</html>\n"
 
 
 if __name__ == "__main__":

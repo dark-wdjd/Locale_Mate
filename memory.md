@@ -1,14 +1,23 @@
 # MeetChengdu (ex-LocalMate China) — Project Memory
 
-_Last updated: 2026-12-07. This file records the project state, decisions, and next steps so work can resume at any time._
+_Last updated: 2026-12-26. This file records the project state, decisions, and next steps so work can resume at any time._
 
-## 📍 Current status (2026-12-12, after the 3rd weekly run; see the 2026-12-19 note below for the latest)
+## 📍 Current status (2026-12-12, after the 3rd weekly run; see the 2026-12-26 note below for the latest)
 - **Phase 1 (traffic).** Live: **42 public guides** (47 rows in seed-data, 5 `removed`), **16 published articles**, 5 topic pages, /for-guides. Count only non-`removed` guides (the 11-28 and 12-05 reports overcounted by 3).
 - **Scorecard (4–10 Dec):** 598 impressions (60% of the 1,000 target), 10 clicks (target 30), average position 14.2, 63 pages indexed, 5 main pages at ≤10. Own analytics: 50 guide views and 10 source clicks (5–12 Dec). The phase-2 trigger is not met yet.
 - **Published 12-12 (owner approved):** `/blog/dujiangyan-qingcheng-day-trip`, `/blog/chengdu-teahouses-mahjong` and the Panda Base guide revision (`/blog/chengdu-panda-base-guide`, new title "Chengdu Panda Base Tips…"; baseline 7 days 39 impressions / 27.4 / 0 clicks; judge around 01-02, do not edit again before mid-January). Linked from the hub (Day trips; Food, tea and evenings) and topics western-sichuan / tea-culture. Google indexing requested for all 3 (8 requests used 12-12); IndexNow for 6 URLs. The [VERIFY] notes (ticket/cable-car/tea prices) were removed; the text already says "about" and points to official channels. Re-check those prices in the quarterly fact check.
 - **Blocked accounts:** Qwoted shows "account temporarily disabled" (owner to contact support@qwoted.com; don't log in). Xiaohongshu asked for a QR security verification after 4 searches on 12-12 (owner to scan). Reddit: banned from r/Chengdu (12-10).
 - **Re-checks due:** cost article ~12-19 (30.5 → 6.5 already); panda-season ~12-26; Panda Base revision 3 weeks after it goes live; "2026"→"2027" titles in late December; Pinterest screenshot in early January; podcast follow-ups ~12-17 if no reply.
 - **Waiting on the owner:** approvals above; post ta-7/ta-8, rd-10/12/13 + rd-11b (link-free), pins x1–x5 + y1–y5, the Wei Chen podcast pitch; post the r/MeetChengdu welcome + Panda Base posts (community created 12-13); decisions (the two nicks, Susans, Shirleys, tour-company pilot, guide names in how-to-hire, own photos); Bing screenshot; Cloudflare login email; Render Starter.
+
+## 🗓️ 2026-12-26: fifth weekly run (first one without approvals)
+- Scorecard (18–24 Dec): 787 impressions, 13 clicks; 28-day queries: 64 in the top 10, 26 in the top 3, 23 at 11–20; 70 indexed; 48 public guides (+6); 10 guide views, 9 source clicks.
+- Published: `/blog/chengdu-chinese-new-year`, `/blog/240-hour-visa-free-transit-chengdu`; revised chengdu-to-chongqing-day-trip and getting-around-chengdu; corrected the holiday dates in chengdu-in-winter. No snippet tweaks (candidates edited too recently).
+- **getting-around-chengdu was never indexed** ("Discovered – currently not indexed", never crawled, 0 impressions since 28 Nov). Indexing requested 12-26 after the revision. **Check it on 01-02**; if still not crawled, add links to it from strong pages when they're next edited.
+- Decisions made in this run: no separate Chengdu–Chongqing train article and no Tianfu airport article, because existing pages target those searches (they were revised instead). Don't plan them again.
+- To do later: link the two new articles from the hub at its next edit (from ~01-09). Update the Chinese New Year article once in mid/late January when the 2027 Wuhou temple fair and Zigong dates/prices are out (that's its one edit in the window). Leshan is the next revision candidate ("chengdu to leshan train" 50.5, "how to get to leshan from chengdu" 54.5; last edited 12-05).
+- Guides: tourHQ is a new, productive source (see guide-candidates.md). Xiaohongshu worked with one search in the notes feed plus 3 profile views; keep to that pace. Don't guess pronouns in guide bios.
+- Indexing requested in Search Console: see the change log. IndexNow sent for 14 URLs. The to-do builder now has a `published` section.
 
 ## 🗂️ 2026-12-24: CLAUDE.md + desktop scheduled tasks
 - Added `CLAUDE.md` (auto-loaded by every new session in this folder). The Saturday and Wednesday runs are now desktop-app scheduled tasks (`meetchengdu-weekly`, `meetchengdu-midweek`), replacing session-only CronCreate jobs. They run while the app is open and the computer awake; a run missed while the app was closed runs at next launch.
@@ -111,6 +120,12 @@ Detailed notes for each item are in the 12-05 section below (Bing/IndexNow, gues
 | 2026-12-19 | /blog/chengdu-to-jiuzhaigou-by-train | Published (train to Huanglongjiuzhai, 90 km transfer, winter tickets; in western-sichuan topic; linked from hub) |
 | 2026-12-19 | /blog/sanxingdui-from-chengdu | Revised, URL unchanged: SEO title "How Foreigners Book (72 RMB)", short answer, step-by-step booking, quick answers. Baseline 28d 243 impr / 10.6 / 1 click. Re-check around 01-09 |
 | 2026-12-19 | /blog/chengdu-travel-guide | Revised, URL unchanged: 2027 title, at-a-glance, 3-day itinerary, where to stay, daily cost. Baseline 28d 234 impr / 50.9 / 0 clicks. Re-check around 01-09 |
+| 2026-12-26 | /guides/vincent-zhu, /guides/chenjia-cao, /guides/cici-wu, /guides/harry-tang, /guides/rui-yang, /guides/chynna-chen | Added (tourHQ); indexing requested; IndexNow |
+| 2026-12-26 | /blog/chengdu-chinese-new-year | Published (lantern show to 21 Feb 2027, temple fair, Zigong, closures); linked from chengdu-in-winter. One update due mid/late January |
+| 2026-12-26 | /blog/240-hour-visa-free-transit-chengdu | Published (official NIA rules, allowed places, clock); linked from getting-around |
+| 2026-12-26 | /blog/chengdu-to-chongqing-day-trip | Revised, URL unchanged: title "Chengdu to Chongqing by Train…", train times/fares/stations/booking section, fare corrected. Baseline 7d 43 / 6.1 / 0; 28d 200 / 12.3 / 1; "chengdu to chongqing train" 37.1. Re-check ~01-16 |
+| 2026-12-26 | /blog/getting-around-chengdu | Revised, URL unchanged: airport section (TFU vs CTU, late arrivals, Line 19), new title/description. Baseline: not indexed, 0 impressions. Re-check indexing 01-02 |
+| 2026-12-26 | /blog/chengdu-in-winter | Correction: 2027 holiday is 5–13 Feb; link to the Chinese New Year article. Baseline 7d 6 / 8.8 / 0 |
 
 - **Site:** favicon added (red "MC" badge, option C from `marketing/favicon-options.html`); Google's favicon service showed it by 11-17, search results still lagging. Images converted/recompressed to WebP (hero 271 KB → 89 KB), hero and article covers get `fetchPriority="high"`; JPGs kept for og:image and existing pins.
 - **Search Console (7 days to 11-18):** 332 impressions, 5 clicks, avg position 19.3. Best-time article ranks ~5 within days (99 impressions, 0 clicks so far; re-check CTR at ~300 impressions). Clicks came from guide-profile name searches (penny, libby) and the cost article; "meet chengdu" impressions are mostly the owner's own searches. 11-16 spike = one-day burst of odd machine-like queries at positions 44–131, ignore.

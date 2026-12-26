@@ -2,7 +2,7 @@
 
 _Maintained by the weekly routine (`/weekly`). Rules: publicly advertises English guiding in Chengdu/Sichuan; only self-published info; no private contact details; max 2 sources; no duplicates. Doubtful → "For your decision", never straight to the site._
 
-Current public guides: 42 (as of 2026-12-19; 47 rows in seed-data, 5 `removed`). Earlier counts here included the removed rows.
+Current public guides: 48 (as of 2026-12-26; 53 rows in seed-data, 5 `removed`). Earlier counts here included the removed rows.
 
 ## Added
 | Week | Slug | Account name | Platform | Why they qualify |
@@ -20,10 +20,19 @@ Current public guides: 42 (as of 2026-12-19; 47 rows in seed-data, 5 `removed`).
 | 2026-12-12 | ziva-j | Ziva J. | GoWithGuide | Public profile: licensed English-speaking guide based in Chengdu, 5 years; Chengdu, western Sichuan and Tibet |
 | 2026-12-12 | michelle-x | Michelle X. | GoWithGuide | Public profile: tour guide in Chengdu for 5+ years, fluent English; 3 five-star reviews |
 | 2026-12-12 | jason-l | Jason L. | GoWithGuide | Public profile: guide / driver-guide in Chengdu and Sichuan, English; 10 five-star reviews since 2023. Different listing from jason-h (ToursByLocals: different surname initial, background and platform) |
+| 2026-12-26 | vincent-zhu | Vincent Zhu | tourHQ | Public profile: professional guide based in Chengdu, adventure-tour background; Chengdu and Leshan; marked Licensed |
+| 2026-12-26 | chenjia-cao | Chenjia Cao (Cici) | tourHQ | Public profile: English guide from Chengdu; guests from the USA, Italy, Singapore; marked Licensed |
+| 2026-12-26 | cici-wu | Cici Wu | tourHQ | Public profile: certified private guide since 2015, Chengdu and Chongqing; marked Licensed |
+| 2026-12-26 | harry-tang | Harry Tang | tourHQ | Public profile: Chengdu native, off-the-beaten-track city guiding in English; marked Licensed. Not `huage-harry` (different person in the photos) |
+| 2026-12-26 | rui-yang | Rui Yang | tourHQ | Public profile: leads small English-speaking food and culture groups; no licence badge and none claimed |
+| 2026-12-26 | chynna-chen | Chynna Chen | tourHQ | Public profile: Chengdu native, teahouse/craft/market experiences in English; article from July 2026; no licence badge |
 
 ## For your decision
 | Found | Account name | Platform | Link | Question |
 |---|---|---|---|---|
+| 2026-12-26 | Haoqi Peng ("Melody") | tourHQ (licensed, since 2020) | https://www.tourhq.com/guide/CN22881/haoqi-peng | Same person as our `melody` (Xiaohongshu)? The photos don't settle it |
+| 2026-12-26 | Summer Wong / Summer Li | tourHQ (both licensed) | https://www.tourhq.com/guide/CN28189/summer-wong and https://www.tourhq.com/guide/CN85029/summer-li | Is either one our `summer` (TripAdvisor)? Summer Wong also does birding tours, so probably yes |
+| 2026-12-26 | 心怡 伍 (Esther) | tourHQ (licensed, 1 review) | https://www.tourhq.com/guide/CN34058 | The bio is nearly word for word Summer Wong's and even says "Summer offers…". Copied text or a shared team? Not added |
 
 ## Small operators (not individual guides; keep for a possible "tour companies" section, owner hasn't decided)
 | Found | Name | Where | Note |
@@ -54,3 +63,6 @@ Current public guides: 42 (as of 2026-12-19; 47 rows in seed-data, 5 `removed`).
 - Jason H. (ToursByLocals) and Jason L. (GoWithGuide) are one person. Kept `jason-l` (more reviews) and added the ToursByLocals profile as a second source. `jason-h` is now `removed` and redirects to /guides/jason-l.
 - The two Shirleys are different people; nothing to change.
 - 四川英语老导游 nick is our existing `nick`; not added.
+
+2026-12-26: +6 from **tourHQ** (new source: https://www.tourhq.com/china/chengdu/tour-guides, about 45 profiles; pages open with a plain request, no login). Not added: Alex Tang (birding, licensed, but the bio is one line), Ellie Tong and Lusia Lu (too little evidence), Nemo Cheung (mainly an interpreter), Maxine Xu (new to Chengdu), Linlin Wang (runs an agency), Wong Marion (French only), Amy Xiao and Cade Inchengdu (already listed as amy-x and cade-j), and several people based in other cities. Not opened yet: Chiara Chen, Lynn Dai, Ziru Zhu, Tao Ding, Jing Yang, Curry Chen, Andre Lee, Yuanxiao Zhao. private-guides.com has Haba and Libby (both already listed); not fully browsed.
+Xiaohongshu: one search (成都英语导游, notes feed) and 3 profile views, no security check. PeterXie (641f7a16…): trains English guides, no bio, doesn't advertise guiding. 熊猫基地双语讲解 (68e9000a…): bio points to 小O, so it's our `xiao-o`'s second account. 是Lily吖 (5fb918a4…): based in Chongqing, mostly posts looking for guides and drivers. Not opened: 椰椰 (6405b00f…, "成都导游/Local guide"), 嘟嘟 (5bffff6b…, foreign-language guide, Indonesian guests).

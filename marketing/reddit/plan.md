@@ -139,7 +139,8 @@ If you've been recently and something's changed, tell me and I'll update it.
 | 2026-12-13 | Post 1 welcome | Posted, added as community highlight (Announcement) |
 | 2026-12-13 | Post 2 Panda Base | Posted 12-13; visible after a short delay (new sub + link). If a future post doesn't show, check Mod Queue first |
 | 2026-12-19 | Post 3 AMA | Drafted in the 12-19 to-do (plain voice) |
-| next | Post 4 guide licence | Week of 12-26 (confirm the QR-code question first) |
+| 2026-12-26 | Post 4 guide licence | Drafted in the 12-26 to-do; the QR-code question is still unconfirmed, and the post says so |
+| next | Chengdu lantern show 2027 (timely until 21 Feb, from /blog/chengdu-chinese-new-year) | Week of 01-02, ahead of the §5 table |
 
 ## 5. Weeks 3–8: one post a week
 
