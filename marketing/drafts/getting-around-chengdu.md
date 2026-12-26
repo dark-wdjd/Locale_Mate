@@ -1,15 +1,15 @@
 ---
 slug: getting-around-chengdu
-title: "Getting Around Chengdu as a Foreigner (2026)"
-seoTitle: "Getting Around Chengdu 2026: Metro, DiDi, Taxis & Paying"
-seoDescription: How to get around Chengdu as a foreign visitor: paying for the metro, using DiDi and taxis, shared bikes, both airports and the main train stations.
+title: "Getting Around Chengdu: Metro, DiDi and Both Airports"
+seoTitle: "Getting Around Chengdu: Metro, DiDi & Airport to City"
+seoDescription: "How to get around Chengdu as a visitor: metro fares, DiDi and taxis, and getting from Tianfu or Shuangliu airport to the city, including late at night."
 excerpt: A practical guide to the metro, DiDi, taxis and shared bikes in Chengdu for foreign visitors, plus how to get in from both airports and which train station you need.
 category: Trip planning
 coverImageUrl: /images/chengdu-metro-train.webp
 targetQuery: getting around chengdu / chengdu metro foreigners / didi chengdu / chengdu airport to city
 relatedArticles: [chengdu-travel-guide, first-48-hours-in-chengdu, chengdu-panda-base-guide]
 status: published 2026-11-28
-lastChecked: 2026-11-28
+lastChecked: 2026-12-26
 ---
 
 ## The short answer
@@ -68,16 +68,44 @@ Chengdu is flat and full of bike lanes, and shared bikes are everywhere.
 - Open **Alipay**, search for **Hello Bike** or **Meituan Bike** (美团单车), and scan the code on the bike. Both work inside Alipay with a foreign account; the standalone Meituan app needs a Chinese number.
 - A short ride costs a few yuan. Park in marked areas to avoid an extra fee.
 
-## Getting in from the airports
+## From the airport to the city
 
-Chengdu has **two airports**, so check which one your flight uses.
+Chengdu has **two airports**, about an hour apart, so check the code on your ticket. Since July 2026 both have handled flights from Hong Kong, Macau and Taiwan, so the route alone won't tell you which one you're using.
 
-| Airport | Distance from the centre | By metro | Notes |
-|---|---|---|---|
-| **Tianfu (TFU)** | About 50 km south-east | **Line 18** to Chengdu South Railway Station in about 35 minutes (about 10 RMB), then change for the centre | Line 19 also links Tianfu with Shuangliu airport |
-| **Shuangliu (CTU)** | About 16 km south-west | **Line 10** into the city in about 15–20 minutes | Much closer; a DiDi or taxi is quick and cheap |
+| | **Tianfu (TFU)** | **Shuangliu (CTU)** |
+|---|---|---|
+| Distance from the centre | About 50 km south-east | About 16 km south-west |
+| Metro | Line 18 | Line 10 |
+| Metro to Chunxi Road | 55–60 minutes, about 11–12 RMB | 35–40 minutes, about 5–6 RMB |
+| DiDi | About 150–200 RMB, more at busy times | About 50–80 RMB |
+| After the metro closes | Airport bus (25 RMB at night), taxi or DiDi | Night Bus 1 to Chunxi Road (2 RMB), taxi or DiDi |
 
-From Tianfu, a DiDi or taxi to the city centre is convenient with luggage but takes about an hour and costs much more than from Shuangliu.
+![Travellers on the metro platform at Chengdu Tianfu airport](/images/chengdu-tianfu-airport-metro.webp)
+
+*The metro station at Tianfu airport. Photo: [Nord794ub](https://commons.wikimedia.org/wiki/File:2025_Chengdu_Tianfu_Airport_04.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.*
+
+### From Tianfu airport (TFU)
+
+Take **Line 18** towards South Railway Station (火车南站). The express takes about **35 minutes** and the all-stops train about 45 to 50. Change there to Line 1 for Tianfu Square.
+
+With heavy bags or a family, DiDi is easier. It takes about an hour.
+
+### From Shuangliu airport (CTU)
+
+Take **Line 10** and change at Taipingyuan to Line 3 for Chunxi Road. A DiDi or taxi is quick and cheap from here, so it's often worth it after a long flight.
+
+### Landing late at night
+
+- **Shuangliu:** the last Line 10 trains towards the centre leave at about **23:15**. After that, **Night Bus 1** runs to Chunxi Road from 21:00 to 04:30, every 40 to 70 minutes.
+- **Tianfu:** published last-train times for Line 18 vary between about 23:00 and 23:30, and the express may stop earlier, so check the day's timetable. After that, use the airport bus towards Chunxi Road, the official taxi queue or DiDi.
+
+Allow an hour or more for immigration and bags. If you land after about 22:00, assume you'll miss the metro.
+
+### Getting between the two airports
+
+**Line 19** links Tianfu with Shuangliu's Terminal 2. Check the destination on the front of the train, because it shares part of its track with Line 18.
+
+Arriving without a visa? See [who can use 240-hour visa-free transit in Chengdu](/blog/240-hour-visa-free-transit-chengdu).
 
 ## Train stations
 
@@ -114,7 +142,8 @@ If you'd rather not deal with transport at all, an English-speaking guide can ar
 - China for Travelers, DiDi for foreigners in China 2026 (international app, foreign phone number and card): https://chinafortravelers.com/guides/didi-for-foreigners-china/
 - Unlock China, bike sharing in China 2026 (Hello Bike and Meituan Bike inside Alipay): https://www.unlockchina.co/china-bike-sharing-foreigners/
 - Trip.com, Chengdu airports guide 2026 (Tianfu vs Shuangliu; Line 18 and Line 19): https://www.trip.com/blog/chengdu-airports/
-- TripChina.me, Chengdu airport to city: CTU vs TFU (Line 10 and Line 18 times and fares): https://tripchina.me/chengdu-airport-to-city-transport-guide/
+- TripChina.me, Chengdu airport to city: CTU vs TFU (times, fares, night buses and DiDi estimates; Sept–Dec 2026): https://tripchina.me/chengdu-airport-to-city-transport-guide/
 - Travel China Guide, Chengdu train stations (which trains use East, South, West and North): https://www.travelchinaguide.com/cityguides/sichuan/chengdu/train/
+- LyrikTrip, Tianfu and Shuangliu airports (last trains, Night Bus 1, Line 19, flight changes in July 2026; updated 23 Dec 2026): https://www.lyriktrip.com/guides/chengdu-tianfu-vs-shuangliu-airport
 - Chengdu taxi fares: Travellerspoint Chengdu guide (8 RMB flag fall, 9 RMB in some models, 1.9 RMB/km daytime): https://guide.travellerspoint.com/Chengdu/
 - Cover photo: a Chengdu Metro train at Futian station, May 2026, by [酥段𝟕𝟎𝟎𝟎𝟑](https://commons.wikimedia.org/wiki/File:Chengdu_Metro_SFM121-S3004_at_Futian_Station_%28May_2026%29.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via Wikimedia Commons.

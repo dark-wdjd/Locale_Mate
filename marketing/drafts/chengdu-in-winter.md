@@ -9,14 +9,14 @@ coverImageUrl: /images/chengdu-winter-hotpot.webp
 targetQuery: chengdu in winter / chengdu in november / chengdu in december / chengdu in january / is november a good time to visit chengdu
 relatedArticles: [best-time-to-visit-chengdu-panda-base, chengdu-travel-guide, tea-food-and-neighborhoods-chengdu]
 status: published 2026-11-20
-lastChecked: 2026-11-20
+lastChecked: 2026-12-26
 ---
 
 ## The short answer
 
 Yes, winter is a good time to visit Chengdu, as long as you know what to expect. The city is **cool, damp and often grey** from November to February, and buildings feel colder inside than you might be used to. In return you get **fewer crowds, active pandas, golden ginkgo trees, early plum blossoms and the best hot pot weather of the year**.
 
-The one period to plan around is **Spring Festival (Chinese New Year)**, when travel across China peaks. In 2027 the public holiday runs from **5 to 12 February**.
+The one period to plan around is **Spring Festival (Chinese New Year)**, when travel across China peaks. In 2027 the public holiday runs from **5 to 13 February**.
 
 ## Winter weather, month by month
 
@@ -63,7 +63,7 @@ Winter is when Chengdu's food culture makes the most sense: long, steaming hot p
 
 ### Spring Festival and lanterns
 
-If you're in Sichuan around Chinese New Year, the region's lantern shows are spectacular. The biggest is the **Zigong Lantern Festival**, a few hours south of Chengdu, which in recent years has opened in late January and run past the Lantern Festival itself (**20 February** in 2027). Expect crowds and book transport early.
+If you're in Sichuan around Chinese New Year, the region's lantern shows are spectacular. The biggest is the **Zigong Lantern Festival**, a few hours south of Chengdu, which in recent years has opened in late January and run past the Lantern Festival itself (**20 February** in 2027). Chengdu has its own big lantern show too, open until 21 February. See [Chinese New Year in Chengdu 2027](/blog/chengdu-chinese-new-year) for dates, transport and what closes.
 
 ### Snow, if you want it
 
@@ -74,7 +74,7 @@ You won't find much snow in Chengdu, but it's not far away:
 
 ## Dates to avoid
 
-- **Spring Festival: 5–12 February 2027.** Trains, flights and big sights are at their busiest, and some small restaurants and shops close for a few days. It's festive, but plan and book ahead.
+- **Spring Festival: 5–13 February 2027.** Trains, flights and big sights are at their busiest, and some small restaurants and shops close for a few days. It's festive, but plan and book ahead.
 - **New Year's Day (1 January)** is busier than usual, though nothing like Spring Festival.
 
 Outside those dates, November, December and January are some of the quietest months to visit.
@@ -89,7 +89,7 @@ Outside those dates, November, December and January are some of the quietest mon
 
 ## Quick checklist
 
-- [ ] Avoiding 5–12 February 2027 (or booking early if you're coming for Spring Festival).
+- [ ] Avoiding 5–13 February 2027 (or booking early if you're coming for Spring Festival).
 - [ ] Panda Base morning session booked with your passport (opens 8:00 in winter).
 - [ ] Layers you can keep on indoors.
 - [ ] Late November or early December if you want to see the ginkgo.
@@ -112,6 +112,6 @@ If you'd like a local to show you the teahouses, ginkgo temples and hot pot spot
 - China Highlights, Xiling Snow Mountain (about 100 km from Chengdu; largest ski resort in southwest China; mid-December to February): https://www.chinahighlights.com/chengdu/attraction/xiling-ski-resort.htm
 - China Dragon Travel, Mount Emei Golden Summit weather (snow from December to February): https://www.chinadragontravel.com/emei-mountain-golden-summit-jinding-weather/
 - China Highlights, Lantern Festival 2027 (20 February; Zigong's lantern show): https://www.chinahighlights.com/festivals/lantern-festival.htm
-- Travel China Guide, Chinese New Year 2027 (public holiday 5–12 February): https://www.travelchinaguide.com/essential/holidays/chinese-new-year.htm
+- State Council, public holidays for 2027 (Spring Festival 5–13 February): https://english.www.gov.cn/policies/latestreleases/202611/06/content_WS6aed74dcc6d00ca5f9a0e22e.html
 - Panda Base winter opening time: see the sources in our Chengdu Panda Base guide.
 - Cover photo: a split "yuanyang" hot pot in Chengdu, by [Jpatokal](https://commons.wikimedia.org/wiki/File:Chengdu_double_hotpot.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.
