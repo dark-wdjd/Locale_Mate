@@ -1,6 +1,6 @@
 # Reddit community plan: r/MeetChengdu
 
-_Written 2026-10-21. **2026-12-13: the owner created r/MeetChengdu** (topic Places & Travel; 4 rules: Respect others, No spam or paid promotion (edited to allow disclosed guides), Questions welcome, Don't post private info; MC icon + Anshun Bridge banner from `marketing/reddit/assets/`, banner credit "Anshun Bridge by Daniel Lu, CC BY-SA 4.0" goes in the description). Posts 1 and 2 were rewritten in a plain human voice on 12-13 (below); the old versions are replaced._
+_Written 2026-10-21. **2026-12-13: the owner created r/MeetChengdu** (topic Places & Travel; 4 rules: Respect others, No spam or paid promotion (edited to allow disclosed guides), Questions welcome, Don't post private info; MC icon + Anshun Bridge banner from `marketing/community/reddit/assets/`, banner credit "Anshun Bridge by Daniel Lu, CC BY-SA 4.0" goes in the description). Posts 1 and 2 were rewritten in a plain human voice on 12-13 (below); the old versions are replaced._
 
 > ⚠️ **2026-12-10: the owner's account was permanently banned from r/Chengdu** after a disclosed bar-crawl reply that linked /blog/after-sunset-fun-in-chengdu. The owner sent one polite appeal through modmail (draft below in chat). Rules from now on:
 > - **Never post or comment in r/Chengdu**, and never use another account there (ban evasion can get the account suspended site-wide).
@@ -120,7 +120,7 @@ If you've been recently and something's changed, tell me and I'll update it.
 **Title:** `How to check if a tour guide in China is licensed (the new guide ID card with a QR code)`
 **Flair:** `Find a Guide`
 
-> Source: the "Know what 'licensed' means in China" section of `marketing/drafts/how-to-hire-english-speaking-guide-chengdu.md`. Key points:
+> Source: the "Know what 'licensed' means in China" section of `marketing/content/drafts/how-to-hire-english-speaking-guide-chengdu.md`. Key points:
 > - China introduced a new **guide identity card** on 30 June 2025; **old cards were no longer valid from 1 January 2026**
 > - Front: photo, name, grade, certificate number, **guiding language**; colour shows the grade (green/blue/orange/red)
 > - Back: a **QR code you can scan** to check the electronic certificate

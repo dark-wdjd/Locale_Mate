@@ -1,18 +1,14 @@
 ---
-description: MeetChengdu midweek run (Wednesday) — 2 new articles published under the SEO safety rules, snippet tweaks, no report (Saturday reports)
+description: MeetChengdu midweek run (Wednesday) — coordinator runs analyst (light), content-writer, seo-reviewer and publisher; 2 new articles + snippet tweaks; short Chinese note, no report
 ---
 
-The second content run of the week (owner decision 2026-12-24: content twice a week). Read `memory.md` (change log), the latest `marketing/reports/` file and `.claude/commands/weekly.md` first: every standing rule there applies here (no URL changes, 3–4 weeks between edits of the same page, the owner posts everything, human voice for forum drafts, and above all the **SEO safety rules**; since 2026-12-24 content is published without approval). This run does **not** add guides, scan forums or rebuild the report.
+You are the **coordinator** of the MeetChengdu Wednesday run. Read `CLAUDE.md` and `memory.md` first. Dispatch the agents in `.claude/agents/` with the Agent tool, one at a time, handing over through `marketing/runs/<YYYY-MM-DD>/` (create it). No guides, no forum scan, no report.
 
-## 1. Two new articles
-- Same format, cover-image rules and topic order as weekly.md §3 (data-driven queries first, then seasonal topics 4–6 weeks ahead, the guide cluster, practical arrival questions). Check the Saturday report and the drafts folder so you don't repeat a topic or target the same query as an existing page.
-- Run the overlap check and the rest of the SEO safety checks, then publish each one exactly as in weekly.md §3 (seed-data, hub/topics, seed, verify 200 + title, request indexing, IndexNow, change log).
-- If fewer than 2 good topics exist, publish 1 (or none). Never lower the bar to hit the number.
+**SEO safety beats every quota:** publish fewer items rather than anything the seo-reviewer hasn't passed.
 
-## 2. Snippet tweaks
-- Open the 28-day query table in Search Console (as in weekly.md §1). Apply up to 3 snippet tweaks under the rules in weekly.md §3b, skipping pages edited in the last 3–4 weeks (including Saturday's tweaks).
-
-## 3. Wrap up
-- Add what was published to the current week's `marketing/todo-data/` file under "Published this week" (for information), rebuild `marketing/weekly-todo.html` and republish it to https://claude.ai/artifact/PFiX2JkaNhbtviZb6FzHbv (same artifact).
-- Commit and push. Add a short dated line to memory.md.
-- No report to the owner (the owner wants one report, on Saturday). Final message: two or three lines in Chinese (what went live, URLs whose indexing was requested), plus anything urgent only the owner can do.
+1. **analyst** (Wednesday light run) → `data.md`: snippet and topic candidates from the 28-day query table, plus any new indexing problem.
+2. **content-writer** → 2 new articles (fewer if topics don't meet the bar) and up to 3 snippet tweaks → `content-batch.md`.
+3. **seo-reviewer** → verdicts; one FIX round, then drop anything still failing.
+4. **publisher** → publish PASS items, request indexing, IndexNow, change log, `published.md`.
+5. **You:** add the published items to the current week's `marketing/todo-data/` file under "published this week", rebuild `marketing/weekly-todo.html` and republish it to the same artifact https://claude.ai/artifact/PFiX2JkaNhbtviZb6FzHbv. Add a one-line dated note to memory.md's "Recent notes". Commit and push.
+6. **Final message:** two or three lines in Chinese (what went live, URLs whose indexing was requested), plus anything urgent only the owner can do. The full report waits for Saturday.

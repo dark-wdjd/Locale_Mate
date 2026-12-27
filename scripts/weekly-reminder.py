@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """SessionStart hook: remind the owner to run /weekly if this week's run is missing.
 
-A "week" starts on Saturday. If no report in marketing/reports/ is dated on or
+A "week" starts on Saturday. If no report in marketing/seo/reports/ is dated on or
 after the most recent Saturday (today, if today is Saturday), print a reminder
 as hook JSON: systemMessage for the owner, additionalContext for Claude.
 Prints nothing otherwise. Never fails the session.
@@ -14,7 +14,7 @@ import sys
 
 try:
     root = os.environ.get("CLAUDE_PROJECT_DIR") or os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    reports = os.path.join(root, "marketing", "reports")
+    reports = os.path.join(root, "marketing", "seo", "reports")
     today = datetime.date.today()
     last_sat = today - datetime.timedelta(days=(today.weekday() - 5) % 7)
 
@@ -33,7 +33,7 @@ try:
             "hookSpecificOutput": {
                 "hookEventName": "SessionStart",
                 "additionalContext": (
-                    f"Weekly routine reminder: no report in marketing/reports/ dated on or after "
+                    f"Weekly routine reminder: no report in marketing/seo/reports/ dated on or after "
                     f"{last_sat.isoformat()} (latest: {latest}). At the start of your first reply, "
                     f"remind the owner (in Chinese) that this week's /weekly run hasn't happened yet."
                 ),

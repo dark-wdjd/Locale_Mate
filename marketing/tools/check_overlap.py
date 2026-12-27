@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pre-publish overlap check for a new article draft (SEO safety rule, 2026-12-24).
 
-Usage: python3 marketing/tools/check_overlap.py marketing/drafts/<slug>.md
+Usage: python3 marketing/tools/check_overlap.py marketing/content/drafts/<slug>.md
 
 Compares the draft's title, seoTitle and targetQuery with every published article
 (scripts/seed-data.json) and every other draft's targetQuery. Prints the closest
@@ -36,7 +36,7 @@ for a in json.loads((ROOT / "scripts/seed-data.json").read_text())["articles"]:
     if a["slug"] == fm.get("slug") or a.get("status") != "published":
         continue
     others.append((a["slug"], words(" ".join([a["title"], a.get("seoTitle") or ""]))))
-for p in (ROOT / "marketing/drafts").glob("*.md"):
+for p in (ROOT / "marketing/content/drafts").glob("*.md"):
     if p.resolve() == draft:
         continue
     o = front_matter(p)
