@@ -1,6 +1,6 @@
-# Guide outreach pilot (DRAFT for the owner's review, 2026-12-18)
+# Guide outreach pilot (owner sends in January 2027; revised 2026-12-27)
 
-Status: **plan only, nothing sent.** The owner decides whether and when to start (suggested: early January 2027, after the 2027 title update). This is a small pilot, not phase 2.
+Status: **approved by the owner; the owner sends the messages in January 2027** (revised 2026-12-27). This is a small pilot, not phase 2. Messages ask only for corrections, an optional tip and permission; questions about payment and links come later, only once a guide is clearly engaged (§4.4).
 
 ## 1. Goal
 
@@ -16,18 +16,18 @@ We do **not** promise clients, traffic numbers or rankings.
 
 ## 2. Who (8 guides, all on Xiaohongshu)
 
-Picked for strong public evidence, different specialties, and a natural hook. Before messaging, the owner checks that each one posted in the last ~2 months; skip anyone inactive.
+Picked for strong public evidence, different specialties, and a natural hook. All 8 are messaged (a smaller group gives too noisy a reply rate; owner decision 2026-12-27). Before messaging, the owner checks that each one posted in the last ~2 months (skip anyone inactive) and googles **"Chengdu tour guide <English name>"**: if our page shows up on the first page, keep the search line in the message; if not, drop that line for that guide. The 小红书 links open the profile (log in first); the xhslink ones redirect to it.
 
-| Guide | Profile | Why them / hook |
-|---|---|---|
-| Fiona | /guides/fiona | Licensed, Panda Base focus; named in our how-to-hire article |
-| Jenny | /guides/jenny | Sanxingdui + pandas; named in how-to-hire |
-| Tommy | /guides/tommy | Wide range of day trips; named in how-to-hire |
-| Celine | /guides/celine | Licensed Panda Base docent; tip for the Panda Base guide |
-| Nick | /guides/nick | Dujiangyan specialist; tip for the new Dujiangyan article |
-| Yanny | /guides/yanny | Intermediate-grade guide, posts a work diary |
-| April | /guides/april | Dujiangyan, Leshan; detailed tour diaries |
-| Holly | /guides/holly | "Explore China with Holly" series; active creator |
+| Guide | 小红书 (click to message) | Our page | Why them / hook |
+|---|---|---|---|
+| Fiona (成都英语导游Fiona) | https://www.xiaohongshu.com/user/profile/5e1c851f00000000010023d4 | https://www.meetchengdu.com/guides/fiona | Licensed, Panda Base focus; named in our how-to-hire article |
+| Jenny (成都英语导游镜子Jenny) | https://www.xiaohongshu.com/user/profile/65afbd64000000000e02508a | https://www.meetchengdu.com/guides/jenny | Sanxingdui + pandas; named in how-to-hire |
+| Tommy (Tommy Chengdu 成都英语导游) | https://www.xiaohongshu.com/user/profile/62d2773c000000000303c8a6 | https://www.meetchengdu.com/guides/tommy | Wide range of day trips; named in how-to-hire |
+| Celine (熊猫基地中英文讲解CELINE) | https://www.xiaohongshu.com/user/profile/6133929b000000001f0382db | https://www.meetchengdu.com/guides/celine | Licensed Panda Base docent; tip for the Panda Base guide |
+| Nick (都江堰导游尼克Nick) | https://www.xiaohongshu.com/user/profile/67c5a867000000000a03d007 | https://www.meetchengdu.com/guides/nick | Dujiangyan specialist; tip for the new Dujiangyan article |
+| Yanny (四川中级英文导游yanny) | https://xhslink.com/m/3eaM0Iww7YN | https://www.meetchengdu.com/guides/yanny | Intermediate-grade guide, posts a work diary |
+| April (成都英语导游April) | https://xhslink.com/m/1uFaQlInDNF | https://www.meetchengdu.com/guides/april | Dujiangyan, Leshan; detailed tour diaries |
+| Holly (Holly the guide) | https://www.xiaohongshu.com/user/profile/5936b73182ec395031c90f96 | https://www.meetchengdu.com/guides/holly | "Explore China with Holly" series; active creator |
 
 Not in the pilot: ToursByLocals / GoWithGuide guides (those platforms don't allow contact outside the platform), TripAdvisor-only listings, anyone already marked as uncertain in guide-candidates.md.
 
@@ -43,9 +43,9 @@ Not in the pilot: ToursByLocals / GoWithGuide guides (those platforms don't allo
 ### 4.1 First message
 
 ```
-你好[名字]，我是 MeetChengdu 的[你的名字]。我们做了一个给外国游客看的英文成都旅行网站，里面有一个英语导游名录，信息都来自导游自己公开发的内容。网站免费，不收佣金，游客直接联系导游本人。
+你好[名字]，我是 MeetChengdu 的[你的名字]。我们做了一个给外国游客看的英文成都旅行网站，里面有一个英语导游名录，信息都来自导游自己公开发的内容。网站刚起步，完全免费，游客直接联系导游本人。
 
-我们根据你小红书上公开的介绍，给你做了一个英文主页（在 meetchengdu.com 搜你的英文名就能看到，需要的话我发截图给你）。想请你帮忙看一眼：有没有写错的地方，或者想补充、修改的，比如照片、擅长的线路。如果你不希望被收录，跟我说一声，我马上删掉。
+我们根据你小红书上公开的介绍，给你做了一个英文主页（在 meetchengdu.com 搜你的英文名就能看到，需要的话我发截图给你）。外国游客在 Google 搜 "Chengdu tour guide" 加上你的英文名，大概率也能看到这个页面。想请你帮忙看一眼：有没有写错的地方，或者想补充、修改的，比如照片、擅长的线路。如果你不希望被收录，跟我说一声，我马上删掉。
 
 另外有个小请求：你带外国客人这么久，有没有一条最想告诉第一次来成都的外国人的小建议？我们想放进网站的攻略里，会写上你的名字，并链接到你的主页。
 
