@@ -19,6 +19,9 @@ _Last updated: 2026-12-26. This file records the project state, decisions, and n
 - Guides: tourHQ is a new, productive source (see guide-candidates.md). Xiaohongshu worked with one search in the notes feed plus 3 profile views; keep to that pace. Don't guess pronouns in guide bios.
 - Indexing requested in Search Console: see the change log. IndexNow sent for 14 URLs. The to-do builder now has a `published` section.
 
+## 📨 2026-12-27: guide pilot started
+- The owner sent the first pilot message to Fiona, Jenny, Tommy and Celine on 12-27; Nick, Yanny, April and Holly follow on 12-28. Log: `marketing/outreach/guide-pilot.md` §6. One follow-up each after 5–7 days if there's no reply (first batch due ~01-02/03). Weekly runs: ask the owner for replies, apply corrections within days, credit tips by name in the right article, remove anyone who asks the same week.
+
 ## 🗂️ 2026-12-24: CLAUDE.md + desktop scheduled tasks
 - Added `CLAUDE.md` (auto-loaded by every new session in this folder). The Saturday and Wednesday runs are now desktop-app scheduled tasks (`meetchengdu-weekly`, `meetchengdu-midweek`), replacing session-only CronCreate jobs. They run while the app is open and the computer awake; a run missed while the app was closed runs at next launch.
 

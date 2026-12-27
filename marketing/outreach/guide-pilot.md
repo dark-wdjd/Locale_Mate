@@ -104,3 +104,8 @@ If they have their own website or an active Instagram/Facebook/TripAdvisor page,
 
 | Date | Guide | Sent | Reply | Outcome (correction / tip / link / payment view / removal) |
 |---|---|---|---|---|
+| 2026-12-27 | Fiona | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
+| 2026-12-27 | Jenny | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
+| 2026-12-27 | Tommy | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
+| 2026-12-27 | Celine | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
+| 2026-12-28 (planned) | Nick, Yanny, April, Holly | first message (owner sends) | — | |
