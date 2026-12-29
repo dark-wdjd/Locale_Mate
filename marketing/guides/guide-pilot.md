@@ -67,6 +67,7 @@ For Fiona, Jenny and Tommy, add one line after the first paragraph:
 ### 4.3 When they reply
 
 - **Corrections or photos:** update the profile within a few days and tell them it's done. They can also use "认领或纠错" (Claim or correct) at the bottom of every page; those requests go into the admin review queue.
+- **Claimed:** once a guide has personally replied and agreed to be listed or checked their profile, mark it as claimed (owner, 2026-12-29).
 - **Tip:** thank them; tell them which article it will appear in and send a screenshot once it's live.
 - **Wants removal:** remove it the same week and confirm. No discussion.
 
@@ -106,9 +107,9 @@ If they have their own website or an active Instagram/Facebook/TripAdvisor page,
 |---|---|---|---|---|
 | 2026-12-27 | Fiona | first message | 2026-12-28 | Sent a self-introduction and a **tip** (see §7). **Asked** whether to leave an email or phone number, and whether there is a listing fee once clients come. No follow-up needed |
 | 2026-12-27 | Jenny | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
-| 2026-12-27 | Tommy | first message | 2026-12-27 (same day) | Agrees to be listed; no corrections. **Tip received** (see §7). No follow-up needed |
+| 2026-12-27 | Tommy | first message | 2026-12-27 (same day) | Agrees to be listed; no corrections. **Tip received** (see §7). No follow-up needed; marked as claimed 2026-12-29 |
 | 2026-12-27 | Celine | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
-| 2026-12-28 | Nick | first message | 2026-12-29 | Likes the site. **Correction:** remove the western Sichuan tag; only guides at Dujiangyan (batch: `marketing/runs/2026-12-29/guides-batch.md`). Tip received but general (see §7). No follow-up needed |
+| 2026-12-28 | Nick | first message | 2026-12-29 | Likes the site. **Correction:** remove the western Sichuan tag; only guides at Dujiangyan (batch: `marketing/runs/2026-12-29/guides-batch.md`). Tip received but general (see §7). No follow-up needed; marked as claimed 2026-12-29 |
 | 2026-12-28 | Yanny | first message | — | follow-up due 2027-01-02 to 01-04 if no reply |
 | 2026-12-28 | April | first message | — | follow-up due 2027-01-02 to 01-04 if no reply |
 | 2026-12-28 | Holly | first message | 2026-12-28 (same day) | Happy to be listed. **Wants added:** licence, English qualifications, WhatsApp/WeChat contact, new photo. **Tip received** (see §7). No follow-up needed; marked as claimed 2026-12-28 |

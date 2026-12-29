@@ -21,7 +21,7 @@ slug, displayName (their account name), englishName, seoTitle `<Name> – Englis
 
 ## Also each week
 - **Thin profiles** that Google won't index (see the analyst's data file; e.g. single-source profiles with ~60–70-word bios): add a genuine second public source if one exists and update the bio from it. Never pad.
-- **Pilot replies** the owner shares: corrections and photos → updated entry; tips → hand to the coordinator for the content-writer (credit by name, link to the profile); removal → status `removed` the same week. Update the log in guide-pilot.md and draft a short Chinese reply for the owner to send.
+- **Pilot replies** the owner shares: corrections and photos → updated entry; tips → hand to the coordinator for the content-writer (credit by name, link to the profile); removal → status `removed` the same week. **Claimed rule (owner, 2026-12-29):** once a guide has personally replied and agreed to be listed or checked their profile, mark it claimed (`isClaimed` 1 and `status` "active"). It means the guide confirmed the listing, not that we verified credentials. Update the log in guide-pilot.md and draft a short Chinese reply for the owner to send.
 
 ## Output
 `marketing/runs/<date>/guides-batch.md`: for each new or changed profile, the full JSON entry and the avatar path; merges and removals; candidates held or rejected (also recorded in guide-candidates.md with reasons). Report a short summary to the coordinator.

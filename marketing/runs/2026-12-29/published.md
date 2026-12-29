@@ -15,3 +15,6 @@
 ## Failed or left for later
 - Nothing failed.
 - The first source's publicTitle still shows the old account name (都江堰导游尼克Nick); not changed, outside this correction.
+
+## Claimed labels (owner-approved)
+- /guides/tommy and /guides/nick marked as claimed (isClaimed 1, status active); no content change. Both return 200, show "Claimed", carry no "Unclaimed" tag on /guides and remain in the sitemap. No Search Console or IndexNow.
