@@ -18,3 +18,9 @@
 
 ## Claimed labels (owner-approved)
 - /guides/tommy and /guides/nick marked as claimed (isClaimed 1, status active); no content change. Both return 200, show "Claimed", carry no "Unclaimed" tag on /guides and remain in the sitemap. No Search Console or IndexNow.
+
+## Fiona profile update (owner-approved)
+- https://www.meetchengdu.com/guides/fiona: four years of experience (as told by Fiona), contact details, claimed label (longBio, status, isClaimed, lastVerifiedAt). URL, title and images unchanged. Review: marketing/seo/reviews/2026-12-29.md (PASS).
+- Verified: 200 with the expected title; rendered page shows the four-years line, the number, the email and "Claimed"; still on /guides with no "Unclaimed" tag; still in the sitemap.
+- Search Console: indexing requested (page already indexed). IndexNow: HTTP 200.
+- Nothing failed.

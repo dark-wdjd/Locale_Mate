@@ -105,7 +105,7 @@ If they have their own website or an active Instagram/Facebook/TripAdvisor page,
 
 | Date | Guide | Sent | Reply | Outcome (correction / tip / link / payment view / removal) |
 |---|---|---|---|---|
-| 2026-12-27 | Fiona | first message | 2026-12-28 | Sent a self-introduction and a **tip** (see §7). **Asked** whether to leave an email or phone number, and whether there is a listing fee once clients come. No follow-up needed |
+| 2026-12-27 | Fiona | first message | 2026-12-28 | Sent a self-introduction and a **tip** (see §7). **Asked** whether to leave an email or phone number, and whether there is a listing fee once clients come. No follow-up needed; sent contact details 12-28; marked as claimed 2026-12-29 |
 | 2026-12-27 | Jenny | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
 | 2026-12-27 | Tommy | first message | 2026-12-27 (same day) | Agrees to be listed; no corrections. **Tip received** (see §7). No follow-up needed; marked as claimed 2026-12-29 |
 | 2026-12-27 | Celine | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
@@ -144,7 +144,7 @@ If they have their own website or an active Instagram/Facebook/TripAdvisor page,
 
 > **A local guide's tip:** "Don't try to see everything in just one day! Chengdu is far more than just pandas. ... If you want to soak up its laid-back local lifestyle, set aside more time, slow down, and come ready with a tolerance for spicy food!" — [Fiona](/guides/fiona), English-speaking guide in Chengdu
 
-- Profile, not published yet: add "Fiona told us about four years of guiding experience." Add contact details only if Fiona sends them and agrees to them being public.
+- Profile, not published yet: add "Fiona told us about four years of guiding experience." Fiona sent an email address and one number for phone, WeChat and WhatsApp; the owner decided on 2026-12-29 to show them all. Update: `marketing/runs/2026-12-29/guides-batch-fiona.md`.
 - Fees: the answer is free, no commission (same as /for-guides). Interest in fees and clients makes Fiona a good candidate for the §4.4 questions later; ask a few at a time.
 
 ### Nick (2026-12-29): general welcome line, practical tip requested
