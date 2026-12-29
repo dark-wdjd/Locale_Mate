@@ -106,6 +106,32 @@ If they have their own website or an active Instagram/Facebook/TripAdvisor page,
 |---|---|---|---|---|
 | 2026-12-27 | Fiona | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
 | 2026-12-27 | Jenny | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
-| 2026-12-27 | Tommy | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
+| 2026-12-27 | Tommy | first message | 2026-12-27 (same day) | Agrees to be listed; no corrections. **Tip received** (see §7). No follow-up needed |
 | 2026-12-27 | Celine | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
-| 2026-12-28 (planned) | Nick, Yanny, April, Holly | first message (owner sends) | — | |
+| 2026-12-28 | Nick | first message | — | follow-up due 2027-01-02 to 01-04 if no reply |
+| 2026-12-28 | Yanny | first message | — | follow-up due 2027-01-02 to 01-04 if no reply |
+| 2026-12-28 | April | first message | — | follow-up due 2027-01-02 to 01-04 if no reply |
+| 2026-12-28 | Holly | first message | 2026-12-28 (same day) | Happy to be listed. **Wants added:** licence, English qualifications, WhatsApp/WeChat contact, new photo. **Tip received** (see §7). No follow-up needed |
+
+## 7. Tips received
+
+### Tommy (2026-12-27): Panda Base, West Gate
+- Original: 「去熊猫基地游玩，从西大门进入景区，人少熊猫多」
+- Goes in: `/blog/chengdu-panda-base-guide`, section "Getting there", right after the South Gate / West Gate paragraph. Not before **2027-01-02** (page last revised 2026-12-12). Take the 3-week ranking check first, then make this one small edit. If Celine's Panda Base tip has arrived by then, add both in the same edit.
+- Draft (translated, attributed as Tommy's opinion):
+
+> **A local guide's tip:** "Go in through the West Gate. There are fewer people and more pandas." — [Tommy](/guides/tommy), English-speaking guide in Chengdu
+
+- Check before publishing: web guides (searched 2026-12-27) broadly agree that the West Gate is quieter, but disagree on whether pandas near it are out at opening or only from about 9:00. The owner is asking Tommy what time he goes; add the time only if he answers.
+- Status: waiting for the 01-02 run. After it's live, the owner sends Tommy a screenshot.
+
+### Holly (2026-12-28): Dujiangyan, plus profile changes
+- Original tip: 「第一次来成都除了熊猫和茶馆，最推荐去都江堰水利工程。成都因水而兴，都始于都江堰。如果希望对成都有一些深入的了解，都江堰一定要去。」
+- Goes in: `/blog/dujiangyan-qingcheng-day-trip`, end of "What you're seeing". Not before **2027-01-02** (published 2026-12-12). If Nick's tip has arrived by then, add both in the same edit.
+- Draft (translated, attributed as Holly's opinion):
+
+> **A local guide's tip:** "On a first trip to Chengdu, after the pandas and the teahouses, the place I'd recommend most is the Dujiangyan irrigation system. Chengdu grew up around its water, and that all began at Dujiangyan. If you want to understand the city more deeply, you have to go." — [Holly](/guides/holly), English-speaking guide in Chengdu
+
+- Profile update: `marketing/runs/2026-12-28/guides-batch.md` (qualifications, contact, photo).
+- Contact: WhatsApp and WeChat on the same number. Holly confirmed on 2026-12-28 that both can be public.
+- Photo: second photo received 2026-12-28 with the face visible (Punta Arenas, red jacket). Cropped avatar ready at `marketing/runs/2026-12-28/Holly.webp`; it replaces `client/public/guide_profile/Holly.webp` when the profile update is published.

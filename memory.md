@@ -7,10 +7,10 @@ _Last updated: 2026-12-27. Current state, standing decisions and recent notes on
 - **Latest scorecard (18–24 Dec):** 787 impressions, 13 clicks; 28-day queries: 64 in the top 10, 26 in the top 3, 23 at 11–20; 70 indexed.
 - **How work runs:** Saturday `/weekly` and Wednesday `/midweek` (desktop scheduled tasks). Content is published without approval under the SEO safety rules; the owner gets one report on Saturday and spends their own time on Reddit.
 - **Multi-agent workflow (decided 2026-12-27, plan A):** a coordinator (the main session) plus six agents in `.claude/agents/`: analyst, content-writer, seo-reviewer, publisher, guides, community. See "Who does what" below.
-- **Guide pilot:** first messages sent 12-27 (Fiona, Jenny, Tommy, Celine), the rest on 12-28. Log in `marketing/guides/guide-pilot.md`.
+- **Guide pilot:** first messages sent to all 8 (12-27: Fiona, Jenny, Tommy, Celine; 12-28: Nick, Yanny, April, Holly). Tommy replied 12-27, Holly 12-28 (profile changes pending, see guide-pilot.md §7). Log in `marketing/guides/guide-pilot.md`.
 
 ## ⏳ Re-checks due
-- 01-02: getting-around-chengdu indexing (if still not crawled, link it from strong pages at their next edit); Panda Base revision (12-12) 3-week check; first pilot follow-ups (01-02/03).
+- 01-02: getting-around-chengdu indexing (if still not crawled, link it from strong pages at their next edit); Panda Base revision (12-12) 3-week check; first pilot follow-ups (01-02/03; not Tommy, who replied 12-27). After the Panda Base check, add Tommy's West Gate tip to chengdu-panda-base-guide (text and placement: guide-pilot.md §7). Add Holly's Dujiangyan tip to dujiangyan-qingcheng-day-trip the same day (also §7).
 - ~01-09: hub page editable again (link the Chinese New Year and 240-hour articles); judge the Sanxingdui and hub revisions (12-19).
 - Mid/late January: Chinese New Year article update when 2027 temple fair and Zigong details are out; Pinterest stats screenshot; Reddit links allowed again in other subs (mid-January at the earliest).
 - 12-31: drop the two podcast pitches if there's no answer.
@@ -42,7 +42,7 @@ _Last updated: 2026-12-27. Current state, standing decisions and recent notes on
 - Indexing requested in Search Console: see marketing/seo/change-log.md. IndexNow sent for 14 URLs. The to-do builder now has a `published` section.
 
 ## 📨 2026-12-27: guide pilot started
-- The owner sent the first pilot message to Fiona, Jenny, Tommy and Celine on 12-27; Nick, Yanny, April and Holly follow on 12-28. Log: `marketing/guides/guide-pilot.md` §6. One follow-up each after 5–7 days if there's no reply (first batch due ~01-02/03). Weekly runs: ask the owner for replies, apply corrections within days, credit tips by name in the right article, remove anyone who asks the same week.
+- The owner sent the first pilot message to Fiona, Jenny, Tommy and Celine on 12-27; Nick, Yanny, April and Holly were sent on 12-28. Log: `marketing/guides/guide-pilot.md` §6. One follow-up each after 5–7 days if there's no reply (first batch due ~01-02/03). Weekly runs: ask the owner for replies, apply corrections within days, credit tips by name in the right article, remove anyone who asks the same week.
 
 ## 🗂️ 2026-12-24: CLAUDE.md + desktop scheduled tasks
 - Added `CLAUDE.md` (auto-loaded by every new session in this folder). The Saturday and Wednesday runs are now desktop-app scheduled tasks (`meetchengdu-weekly`, `meetchengdu-midweek`), replacing session-only CronCreate jobs. They run while the app is open and the computer awake; a run missed while the app was closed runs at next launch.
