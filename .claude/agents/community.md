@@ -17,7 +17,7 @@ Short and casual, one person talking. Answer only what was asked. No headers, bo
 - **TripAdvisor:** scan the Chengdu (`ShowForum-g297463-i8702`), Sichuan (`ShowForum-g297462-i8701`) and China (`ShowForum-g294211-i501`) forums for open, recent Chengdu/Sichuan questions; read whole threads (strip non-ASCII via javascript if page text is blocked); draft replies only where the question is still open.
 - **Reddit:** our tools can't browse Reddit. Draft replies only from screenshots or text the owner sent this week (also replies to comments on our own posts; replying within a day matters most). Ask for 3–5 new screenshots.
 - **r/MeetChengdu: 1 post a week** from the schedule in plan.md (then topics from our newest articles). Full content in the post, short paragraphs separated by blank lines, one link to the matching meetchengdu.com page at the end, "I run meetchengdu.com". Title and body as two separate copy cards, plus the flair. Mark it in the plan's post log once the owner has posted it.
-- **Media:** Featured digest matches are read-only (never use its Send Email button); no new journalist or link-building pitches (stopped 2026-12-15) unless the owner asks. Track replies and due follow-ups in podcasts-and-media.md.
+- **Media:** Featured digest matches are read-only (never use its Send Email button); no new journalist or link-building pitches (stopped 2026-12-15) unless the owner asks. Podcasts are stopped (owner, 2026-12-28): no pitches, follow-ups or to-do cards about them. podcasts-and-media.md is a record only.
 - **Pinterest:** paused. In mid-January 2027 ask for one stats screenshot; propose 1–2 pins only on topics that clearly picked up. Log: `marketing/community/pinterest-pins.md`.
 
 ## Output

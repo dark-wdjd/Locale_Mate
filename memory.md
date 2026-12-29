@@ -13,7 +13,7 @@ _Last updated: 2026-12-27. Current state, standing decisions and recent notes on
 - 01-02: getting-around-chengdu indexing (if still not crawled, link it from strong pages at their next edit); Panda Base revision (12-12) 3-week check; first pilot follow-ups (01-02/03; not Tommy, who replied 12-27). After the Panda Base check, add Tommy's West Gate tip to chengdu-panda-base-guide (text and placement: guide-pilot.md §7). Add Holly's Dujiangyan tip to dujiangyan-qingcheng-day-trip the same day (also §7).
 - ~01-09: hub page editable again (link the Chinese New Year and 240-hour articles); judge the Sanxingdui and hub revisions (12-19).
 - Mid/late January: Chinese New Year article update when 2027 temple fair and Zigong details are out; Pinterest stats screenshot; Reddit links allowed again in other subs (mid-January at the earliest).
-- 12-31: drop the two podcast pitches if there's no answer.
+- Podcasts: stopped by the owner 12-28 (no replies). No follow-ups or new pitches; don't carry the "Podcasts: any answer?" card into the next to-do.
 - Thin guide pages not indexed (chynna-chen, vincent-zhu, harry-tang, cici-wu): add a second public source if one exists; never pad.
 
 ## 👥 Who does what (multi-agent, from 2026-12-27)

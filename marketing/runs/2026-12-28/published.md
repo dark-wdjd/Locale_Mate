@@ -17,3 +17,6 @@ Commits: afde152 (photo), 4072b52 (seed-data, pilot log, memory, run files).
 ## Left for later
 - Panda Base and Dujiangyan tips: not before 2027-01-02.
 - No failures.
+
+## Later the same day
+- /guides/holly marked as claimed (status label only, owner-approved). Verified: 200, page shows "Claimed", directory card has no "Unclaimed" tag, still in sitemap. No new indexing request or IndexNow (already sent today, content unchanged).

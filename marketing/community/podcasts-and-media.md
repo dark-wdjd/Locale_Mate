@@ -1,15 +1,17 @@
 # Podcasts and media pitches (from the Featured daily workflow and other sources)
 
+**Podcasts stopped (owner, 2026-12-28):** nobody replied, so no more follow-ups, no new podcast pitches and no podcast items in the to-do. If a host writes back later, the owner decides. The notes below are kept as a record.
+
 Rules: the owner sends every email (hello@ is receive-only, so they send from Gmail). Pitch only China/Chengdu-travel matches. Follow up once after ~10 days with no reply, then drop it.
 
 | Date | Target | Contact | Source | Status | Next |
 |---|---|---|---|---|---|
-| 2026-12-07 | TravelHubChina Audio (podcast for first-time China visitors; host Harris Wang, Xi'an; 4 episodes) | hello@travelhubchina.com | Featured 12-07 | **Sent 12-07** (pitch: Chengdu episode or fact sheet + offer to link the show) | No reply by 12-15. Follow-up drafted in the to-do (send 12-17, owner confirmed 12-15); drop if no answer by ~12-31 |
-| 2026-12-07 | Did They Tell U That (English podcast on Chengdu/Sichuan life; host "A.I.", Chengdu returnee; 28 episodes) | jonathan.zhu@foxmail.com | Featured 12-07 | **Sent 12-07** (pitch: guest episode on what first-time visitors get stuck on, or mutual links) | No reply by 12-15. Follow-up drafted in the to-do (send 12-17, owner confirmed 12-15); drop if no answer by ~12-31 |
+| 2026-12-07 | TravelHubChina Audio (podcast for first-time China visitors; host Harris Wang, Xi'an; 4 episodes) | hello@travelhubchina.com | Featured 12-07 | **Sent 12-07** (pitch: Chengdu episode or fact sheet + offer to link the show) | Dropped 2026-12-28: no reply to the pitch or the follow-up |
+| 2026-12-07 | Did They Tell U That (English podcast on Chengdu/Sichuan life; host "A.I.", Chengdu returnee; 28 episodes) | jonathan.zhu@foxmail.com | Featured 12-07 | **Sent 12-07** (pitch: guest episode on what first-time visitors get stuck on, or mutual links) | Dropped 2026-12-28: no reply to the pitch or the follow-up |
 | 2026-12-07 | Verge Magazine (travel/life abroad, paid freelance pitches by email) | via the contribute page | Featured 12-07 | Not pitched | Needs original writing (and possibly the owner's own photos); check their AI policy first |
 
-| 2026-12-12 | China Travel Podcast with Wei Chen (English; slow travel through China city by city; 113 episodes, latest 21 Nov) | podcasts@paris2tokyo.com | Featured 12-10 | Draft in the 12-12 to-do (pitch: a Chengdu/Sichuan episode) | Owner sends |
-| 2026-12-12 | Chasing China (English; expat life in China; host Zarah; 41 episodes, latest 20 Nov) | chasingchina@web.de | Featured 12-09 | Optional, weaker fit (expat life, not travel) | Only if the owner wants |
+| 2026-12-12 | China Travel Podcast with Wei Chen (English; slow travel through China city by city; 113 episodes, latest 21 Nov) | podcasts@paris2tokyo.com | Featured 12-10 | Draft in the 12-12 to-do (pitch: a Chengdu/Sichuan episode) | Dropped 2026-12-28: podcasts stopped |
+| 2026-12-12 | Chasing China (English; expat life in China; host Zarah; 41 episodes, latest 20 Nov) | chasingchina@web.de | Featured 12-09 | Optional, weaker fit (expat life, not travel) | Dropped 2026-12-28: podcasts stopped |
 
 Skipped 8–12 Dec: Pandas in Transit (student chat podcast), LaGua AI · China Inside, 背包客旅行家, Japan/Bhutan/Mongolia travel shows, generic travel bylines and awards.
 

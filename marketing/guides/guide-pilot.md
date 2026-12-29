@@ -111,7 +111,7 @@ If they have their own website or an active Instagram/Facebook/TripAdvisor page,
 | 2026-12-28 | Nick | first message | — | follow-up due 2027-01-02 to 01-04 if no reply |
 | 2026-12-28 | Yanny | first message | — | follow-up due 2027-01-02 to 01-04 if no reply |
 | 2026-12-28 | April | first message | — | follow-up due 2027-01-02 to 01-04 if no reply |
-| 2026-12-28 | Holly | first message | 2026-12-28 (same day) | Happy to be listed. **Wants added:** licence, English qualifications, WhatsApp/WeChat contact, new photo. **Tip received** (see §7). No follow-up needed |
+| 2026-12-28 | Holly | first message | 2026-12-28 (same day) | Happy to be listed. **Wants added:** licence, English qualifications, WhatsApp/WeChat contact, new photo. **Tip received** (see §7). No follow-up needed; marked as claimed 2026-12-28 |
 
 ## 7. Tips received
 

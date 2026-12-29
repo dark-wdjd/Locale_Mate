@@ -32,3 +32,4 @@ _Every published article, revision and snippet tweak, with its baseline. Use it 
 | 2026-12-26 | /blog/getting-around-chengdu | Revised, URL unchanged: airport section (TFU vs CTU, late arrivals, Line 19), new title/description. Baseline: not indexed, 0 impressions. Re-check indexing 01-02 |
 | 2026-12-26 | /blog/chengdu-in-winter | Correction: 2027 holiday is 5–13 Feb; link to the Chinese New Year article. Baseline 7d 6 / 8.8 / 0 |
 | 2026-12-28 | /guides/holly | Profile update from the guide's own reply, URL and title unchanged: qualifications (as stated by Holly), WhatsApp/WeChat number (public with permission), shortBio tidy, new photo; indexing requested; IndexNow. No baseline taken. Re-check around 01-18 |
+| 2026-12-28 | /guides/holly | Status label only, no content change: marked as claimed (isClaimed 1, status active), approved by the owner |
