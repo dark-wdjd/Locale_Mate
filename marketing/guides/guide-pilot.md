@@ -104,11 +104,11 @@ If they have their own website or an active Instagram/Facebook/TripAdvisor page,
 
 | Date | Guide | Sent | Reply | Outcome (correction / tip / link / payment view / removal) |
 |---|---|---|---|---|
-| 2026-12-27 | Fiona | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
+| 2026-12-27 | Fiona | first message | 2026-12-28 | Sent a self-introduction and a **tip** (see §7). **Asked** whether to leave an email or phone number, and whether there is a listing fee once clients come. No follow-up needed |
 | 2026-12-27 | Jenny | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
 | 2026-12-27 | Tommy | first message | 2026-12-27 (same day) | Agrees to be listed; no corrections. **Tip received** (see §7). No follow-up needed |
 | 2026-12-27 | Celine | first message | — | follow-up due 2027-01-02 to 01-03 if no reply |
-| 2026-12-28 | Nick | first message | — | follow-up due 2027-01-02 to 01-04 if no reply |
+| 2026-12-28 | Nick | first message | 2026-12-29 | Likes the site. **Correction:** remove the western Sichuan tag; only guides at Dujiangyan (batch: `marketing/runs/2026-12-29/guides-batch.md`). Tip received but general (see §7). No follow-up needed |
 | 2026-12-28 | Yanny | first message | — | follow-up due 2027-01-02 to 01-04 if no reply |
 | 2026-12-28 | April | first message | — | follow-up due 2027-01-02 to 01-04 if no reply |
 | 2026-12-28 | Holly | first message | 2026-12-28 (same day) | Happy to be listed. **Wants added:** licence, English qualifications, WhatsApp/WeChat contact, new photo. **Tip received** (see §7). No follow-up needed; marked as claimed 2026-12-28 |
@@ -135,3 +135,19 @@ If they have their own website or an active Instagram/Facebook/TripAdvisor page,
 - Profile update: `marketing/runs/2026-12-28/guides-batch.md` (qualifications, contact, photo).
 - Contact: WhatsApp and WeChat on the same number. Holly confirmed on 2026-12-28 that both can be public.
 - Photo: second photo received 2026-12-28 with the face visible (Punta Arenas, red jacket). Cropped avatar ready at `marketing/runs/2026-12-28/Holly.webp`; it replaces `client/public/guide_profile/Holly.webp` when the profile update is published.
+
+### Fiona (2026-12-28): slow down, plus a self-introduction
+- Original (in English): "Hello and welcome to Chengdu! I'm Fiona, an open-minded English tour guide born in the 2000s with four years of experience. I'm outgoing and love chatting with visitors. If this is your first time here, I have one tip: don't try to see everything in just one day! Chengdu is far more than just pandas. It's home to hot pot and countless local delicacies. If you want to soak up its laid-back local lifestyle, set aside more time, slow down, and come ready with a tolerance for spicy food!"
+- Goes in: `/blog/first-48-hours-in-chengdu`, end of "Start with pace, not a checklist". No edit to this page in the change log; publish in the **2027-01-02** run with the other tips.
+- Draft (Fiona's own words, shortened with ellipses):
+
+> **A local guide's tip:** "Don't try to see everything in just one day! Chengdu is far more than just pandas. ... If you want to soak up its laid-back local lifestyle, set aside more time, slow down, and come ready with a tolerance for spicy food!" — [Fiona](/guides/fiona), English-speaking guide in Chengdu
+
+- Profile, not published yet: add "Fiona told us about four years of guiding experience." Add contact details only if Fiona sends them and agrees to them being public.
+- Fees: the answer is free, no commission (same as /for-guides). Interest in fees and clients makes Fiona a good candidate for the §4.4 questions later; ask a few at a time.
+
+### Nick (2026-12-29): general welcome line, practical tip requested
+- Original (in English): "Welcome to Chengdu. Experience it firsthand. There is beauty in the famous sights, and also hidden along your journey." Nick added that it may not be very practical.
+- Not used as an article tip: it doesn't help a reader plan. The owner is asking for one practical Dujiangyan tip (best time to arrive, which entrance, what people miss).
+- If it arrives before the **2027-01-02** run: add it to `/blog/dujiangyan-qingcheng-day-trip` in the same edit as Holly's tip, linking to /guides/nick. If not, publish Holly's alone and keep Nick's for that page's next edit (3-4 weeks later).
+- Open question to Nick: keep the "City classics" tag, or remove it too?

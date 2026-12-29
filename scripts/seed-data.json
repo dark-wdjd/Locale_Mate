@@ -621,11 +621,11 @@
     },
     {
       "slug": "nick",
-      "displayName": "都江堰导游尼克Nick",
+      "displayName": "都江堰双语导游尼克Nick",
       "englishName": "Nick",
       "seoTitle": "Nick – English Guide for Dujiangyan",
       "shortBio": "A bilingual guide based in Dujiangyan, focused entirely on English-language tours of the UNESCO water-engineering site.",
-      "longBio": "Nick's public Xiaohongshu profile describes him as a bilingual guide based in Dujiangyan (都江堰双语讲解). His posts document English-narrated tours of the site's key structures — Baopingkou, Feishayan, and Yuzui — for visitors from Spain and Canada, alongside practical updates on park closures, ticket promotions, and seasonal conditions.",
+      "longBio": "On Xiaohongshu, Nick is a bilingual guide based in Dujiangyan (都江堰双语讲解). Posts on the account document English-narrated tours of the site's key structures — Baopingkou, Feishayan, and Yuzui — for visitors from Spain and Canada, alongside practical updates on park closures, ticket promotions, and seasonal conditions.\n\nNick told us the tours currently cover the Dujiangyan scenic area only, and that guests are met at the entrance. For other parts of Sichuan, look for another guide.",
       "city": "Chengdu",
       "languages": "English, Mandarin",
       "status": "unclaimed",
@@ -633,12 +633,11 @@
       "isFeatured": 0,
       "isEditorsPick": 0,
       "avatarUrl": "/guide_profile/Nick.webp",
-      "lastVerifiedAt": "2026-08-23T20:00:00.000Z",
+      "lastVerifiedAt": "2026-12-29T12:00:00.000Z",
       "tags": [
         "city-classics",
         "english",
-        "private-tour",
-        "western-sichuan"
+        "private-tour"
       ],
       "sources": [
         {

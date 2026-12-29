@@ -33,3 +33,4 @@ _Every published article, revision and snippet tweak, with its baseline. Use it 
 | 2026-12-26 | /blog/chengdu-in-winter | Correction: 2027 holiday is 5–13 Feb; link to the Chinese New Year article. Baseline 7d 6 / 8.8 / 0 |
 | 2026-12-28 | /guides/holly | Profile update from the guide's own reply, URL and title unchanged: qualifications (as stated by Holly), WhatsApp/WeChat number (public with permission), shortBio tidy, new photo; indexing requested; IndexNow. No baseline taken. Re-check around 01-18 |
 | 2026-12-28 | /guides/holly | Status label only, no content change: marked as claimed (isClaimed 1, status active), approved by the owner |
+| 2026-12-29 | /guides/nick | Correction from the guide's own reply, URL and title unchanged: western Sichuan tag removed, longBio says Dujiangyan only with guests met at the entrance, current account name; indexing requested; IndexNow. No baseline taken. Re-check around 01-19 |
