@@ -147,8 +147,13 @@ If they have their own website or an active Instagram/Facebook/TripAdvisor page,
 - Profile, not published yet: add "Fiona told us about four years of guiding experience." Fiona sent an email address and one number for phone, WeChat and WhatsApp; the owner decided on 2026-12-29 to show them all. Update: `marketing/runs/2026-12-29/guides-batch-fiona.md`.
 - Fees: the answer is free, no commission (same as /for-guides). Interest in fees and clients makes Fiona a good candidate for the §4.4 questions later; ask a few at a time.
 
-### Nick (2026-12-29): general welcome line, practical tip requested
-- Original (in English): "Welcome to Chengdu. Experience it firsthand. There is beauty in the famous sights, and also hidden along your journey." Nick added that it may not be very practical.
-- Not used as an article tip: it doesn't help a reader plan. The owner is asking for one practical Dujiangyan tip (best time to arrive, which entrance, what people miss).
-- If it arrives before the **2027-01-02** run: add it to `/blog/dujiangyan-qingcheng-day-trip` in the same edit as Holly's tip, linking to /guides/nick. If not, publish Holly's alone and keep Nick's for that page's next edit (3-4 weeks later).
-- Open question to Nick: keep the "City classics" tag, or remove it too?
+### Nick (2026-12-29 and 12-30): pick up a map before you go in
+- First line (12-29, not used, too general): "Welcome to Chengdu. Experience it firsthand. There is beauty in the famous sights, and also hidden along your journey."
+- Practical tip (12-30), original: 「对于那些自己去逛的游客来说，在入园检票前，可以去到景区的游客中心门口的架子上去拿一张景区地图看，上面有全局的路线导览和核心精华景点的简单介绍，如果想要简单了解一下水利工程的核心部分，这个地图会帮到他们的」
+- Goes in: `/blog/dujiangyan-qingcheng-day-trip`, section "What to see at Dujiangyan", next to the paragraph saying the engineering isn't obvious from the paths. Same edit as Holly's tip, in the **2027-01-02** run.
+- Draft (translated, attributed as Nick's advice):
+
+> **A local guide's tip:** "If you're visiting on your own, take a map from the rack at the visitor centre entrance before you go through the ticket check. It shows the whole route and briefly explains the main sights, so it helps if you want a simple picture of how the irrigation system works." — [Nick](/guides/nick), English-speaking guide at Dujiangyan
+
+- Nick didn't say whether the map is free or has English on it. The owner is asking; add either only if Nick confirms.
+- "City classics" tag: Nick wants it removed (batch: `marketing/runs/2026-12-30/guides-batch-nick.md`). No contact details sent.

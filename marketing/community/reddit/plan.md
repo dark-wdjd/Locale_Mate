@@ -182,3 +182,9 @@ If you've been recently and something's changed, tell me and I'll update it.
 - [ ] Write Post 4 in full (after the QR code question is confirmed)
 - [ ] Write the Sanxingdui article (site version first, then the Reddit version)
 - [ ] Monthly review: send me screenshots of Insights and I'll adjust the plan
+
+## 9. The owner's real experiences (use only what is written here)
+
+| Recorded | Place | What the owner told us |
+|---|---|---|
+| 2026-12-30 | Mount Emei, in winter | Has been. Did not see the sunrise (reason not given; don't say fog, or that they tried). Remembers most: icy steps and monkeys grabbing things. Year, weather and whether they stayed overnight: details not given yet |

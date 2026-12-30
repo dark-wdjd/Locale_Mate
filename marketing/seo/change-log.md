@@ -37,3 +37,4 @@ _Every published article, revision and snippet tweak, with its baseline. Use it 
 | 2026-12-29 | /guides/tommy | Status label only, no content change: marked as claimed (isClaimed 1, status active), approved by the owner |
 | 2026-12-29 | /guides/nick | Status label only, no content change: marked as claimed (isClaimed 1, status active), approved by the owner |
 | 2026-12-29 | /guides/fiona | Profile update from the guide's own replies, URL and title unchanged: four years of experience (as told by Fiona), WhatsApp/WeChat number and email (owner-approved), marked as claimed (isClaimed 1, status active); indexing requested; IndexNow. No baseline taken. Re-check around 01-19 |
+| 2026-12-30 | /guides/nick | Tag-only correction at the guide's request: city-classics tag removed (leaves /guides/topic/city-tours); no text, title or URL change. No indexing request or IndexNow. Re-check stays around 01-19 |
