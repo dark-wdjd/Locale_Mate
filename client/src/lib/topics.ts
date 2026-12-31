@@ -32,7 +32,7 @@ export const TOPICS: Topic[] = [
       "You can visit the Chengdu Panda Base on your own, but an English-speaking guide or licensed docent can explain which panda is which and how the breeding programme works, and plan your route around feeding time so you see the pandas while they're active.",
       DIRECTORY_NOTE,
     ],
-    articleSlugs: ["chengdu-panda-base-guide", "best-time-to-visit-chengdu-panda-base", "english-speaking-guide-chengdu-cost"],
+    articleSlugs: ["chengdu-panda-base-guide", "best-time-to-visit-chengdu-panda-base", "english-speaking-guide-chengdu-cost", "panda-volunteer-chengdu"],
     faq: [
       {
         q: "Do I need a guide for the Chengdu Panda Base?",
@@ -128,7 +128,7 @@ export const TOPICS: Topic[] = [
       "Most first-time visitors spend a day or two on Chengdu's classics: People's Park and its teahouses, Wenshu Monastery, Kuanzhai Alley and Jinli, Wuhou Shrine, Du Fu Thatched Cottage, and a hot pot dinner. The guides below publicly describe English-language city tours.",
       DIRECTORY_NOTE,
     ],
-    articleSlugs: ["first-48-hours-in-chengdu", "getting-around-chengdu", "chengdu-travel-guide"],
+    articleSlugs: ["first-48-hours-in-chengdu", "getting-around-chengdu", "chengdu-travel-guide", "chengdu-museums"],
     faq: [
       {
         q: "How many days do I need in Chengdu?",
@@ -158,6 +158,8 @@ export const ARTICLE_TOPIC: Record<string, string> = {
   "dujiangyan-qingcheng-day-trip": "western-sichuan",
   "chengdu-teahouses-mahjong": "tea-culture",
   "chengdu-to-jiuzhaigou-by-train": "western-sichuan",
+  "panda-volunteer-chengdu": "pandas",
+  "chengdu-museums": "city-tours",
 };
 
 // Always worth reading before contacting any guide.

@@ -8,7 +8,7 @@ category: Trip planning
 coverImageUrl: /images/panda-base-trio-autumn.webp
 targetQuery: best time to visit chengdu panda base / best season to visit the panda base / when are panda cubs born chengdu
 relatedArticles: [chengdu-panda-base-guide, first-48-hours-in-chengdu, chengdu-travel-guide]
-status: published 2026-11-15; revised 2026-12-05 (title/description test, winter section, dead source removed)
+status: published 2026-11-15; revised 2026-12-05 (title/description test, winter section, dead source removed); corrected 2026-12-31 (2027 holiday 5-13 February)
 lastChecked: 2026-12-05
 ---
 
@@ -59,7 +59,7 @@ A caveat: whether any cubs are on view depends on that year's births and on the 
 The Panda Base is one of China's most popular attractions with domestic visitors too. These are its busiest periods:
 
 - **National Day Golden Week: 1–7 October.** Tickets sell out and queues are long. If you're visiting in October, come after the 8th.
-- **Spring Festival (Chinese New Year).** In 2027 the public holiday runs from **5 to 12 February**.
+- **Spring Festival (Chinese New Year).** In 2027 the public holiday runs from **5 to 13 February**.
 - **Summer school holidays: July and August.** Combined with the heat, this is the toughest time to visit.
 - **Labour Day: 1–5 May.** Busy, though less than Golden Week.
 
@@ -93,6 +93,6 @@ If you'd like someone to explain what you're seeing (which panda is which, and h
 - Chengdu Giant Panda Breeding Research Foundation, "Pandas are Very Active in Winter!": https://www.pandafoundation.cn/en/News/PNews/2016-11-04/3976.html
 - Climates to Travel, Chengdu climate (monthly averages; April and October most comfortable): https://www.climatestotravel.com/climate/china/chengdu
 - China Travel, Chengdu weather by month (rainy season June–September; July and August wettest): https://www.chinatravel.com/chengdu/weather
-- Travel China Guide, Chinese New Year 2027 (6 February; public holiday 5–12 February): https://www.travelchinaguide.com/essential/holidays/chinese-new-year.htm
+- State Council, public holidays for 2027 (Spring Festival 5–13 February): https://english.www.gov.cn/policies/latestreleases/202611/06/content_WS6aed74dcc6d00ca5f9a0e22e.html
 - Opening hours: see the sources in our Chengdu Panda Base guide.
 - Cover photo: three giant pandas eating bamboo at the Chengdu Panda Base in autumn, by [chensiyuan](https://commons.wikimedia.org/wiki/File:1_panda_trio_sichuan_china_2011.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), via Wikimedia Commons.
