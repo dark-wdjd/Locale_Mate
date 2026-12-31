@@ -1,17 +1,19 @@
 # MeetChengdu — Project Memory
 
-_Last updated: 2026-12-27. Current state, standing decisions and recent notes only. Rules every session must follow are in `CLAUDE.md`. Older history: `archive/memory-history-2026.md`. Tech facts: `docs/project-reference.md`. Every edit to a page: `marketing/seo/change-log.md`._
+_Last updated: 2026-12-31. Current state, standing decisions and recent notes only. Rules every session must follow are in `CLAUDE.md`. Older history: `archive/memory-history-2026.md`. Tech facts: `docs/project-reference.md`. Every edit to a page: `marketing/seo/change-log.md`._
 
 ## 📍 Current status (after the 12-26 run)
-- **Phase 1 (traffic).** 48 public guides, 18 published articles, 5 topic pages, /for-guides. Phase-2 trigger (≥1,000 impressions and ≥30 clicks a week in Search Console, 4 weeks running) not met yet.
+- **Phase 1 (traffic).** 48 public guides, 20 published articles, 5 topic pages, /for-guides. Phase-2 trigger (≥1,000 impressions and ≥30 clicks a week in Search Console, 4 weeks running) not met yet.
 - **Latest scorecard (18–24 Dec):** 787 impressions, 13 clicks; 28-day queries: 64 in the top 10, 26 in the top 3, 23 at 11–20; 70 indexed.
 - **How work runs:** Saturday `/weekly` and Wednesday `/midweek` (desktop scheduled tasks). Content is published without approval under the SEO safety rules; the owner gets one report on Saturday and spends their own time on Reddit.
 - **Multi-agent workflow (decided 2026-12-27, plan A):** a coordinator (the main session) plus six agents in `.claude/agents/`: analyst, content-writer, seo-reviewer, publisher, guides, community. See "Who does what" below.
 - **Guide pilot:** first messages sent to all 8 (12-27: Fiona, Jenny, Tommy, Celine; 12-28: Nick, Yanny, April, Holly). Tommy replied 12-27, Holly 12-28 (profile updated and marked as claimed), Fiona 12-28 (contact details added, claimed), Nick 12-29 (Dujiangyan only, claimed; practical tip received 12-30). Log in `marketing/guides/guide-pilot.md`.
 
 ## ⏳ Re-checks due
-- 01-02: getting-around-chengdu indexing (if still not crawled, link it from strong pages at their next edit); Panda Base revision (12-12) 3-week check; first pilot follow-ups (01-02/03; not Tommy, who replied 12-27). After the Panda Base check, add Tommy's West Gate tip to chengdu-panda-base-guide (text and placement: guide-pilot.md §7). Add Holly's and Nick's Dujiangyan tips to dujiangyan-qingcheng-day-trip the same day (also §7). Add Fiona's tip to first-48-hours-in-chengdu in the same run (also §7).
-- ~01-09: hub page editable again (link the Chinese New Year and 240-hour articles); judge the Sanxingdui and hub revisions (12-19).
+- 01-02: Panda Base revision (12-12) 3-week check; first pilot follow-ups (01-02/03; not Tommy, who replied 12-27). After the Panda Base check, add Tommy's West Gate tip to chengdu-panda-base-guide (text and placement: guide-pilot.md §7). Add Holly's and Nick's Dujiangyan tips to dujiangyan-qingcheng-day-trip the same day (also §7). Add Fiona's tip to first-48-hours-in-chengdu in the same run (also §7).
+- ~01-09: hub page editable again (link the Chinese New Year, 240-hour, panda-volunteer and museums articles; the last two under "What to see in Chengdu"); judge the Sanxingdui and hub revisions (12-19).
+- ~01-20: best-time-to-visit-chengdu-panda-base locked until then (date correction 12-31).
+- Late April 2027: re-check facts in panda-volunteer-chengdu (Dujiangyan base reopening) and chengdu-museums (Jinsha due to reopen after 30 April).
 - Mid/late January: Chinese New Year article update when 2027 temple fair and Zigong details are out; Pinterest stats screenshot; Reddit links allowed again in other subs (mid-January at the earliest).
 - Podcasts: stopped by the owner 12-28 (no replies). No follow-ups or new pitches; don't carry the "Podcasts: any answer?" card into the next to-do.
 - Thin guide pages not indexed (chynna-chen, vincent-zhu, harry-tang, cici-wu): add a second public source if one exists; never pad.
@@ -31,6 +33,10 @@ _Last updated: 2026-12-27. Current state, standing decisions and recent notes on
 `marketing/reports/` → `marketing/seo/reports/` · `marketing/drafts/` → `marketing/content/drafts/` · `marketing/content-plan.md` → `marketing/content/` · `marketing/guide-candidates.md`, `guide-english-titles.md`, `outreach/guide-pilot.md` → `marketing/guides/` · `marketing/community-playbook.md`, `reddit/`, `pins.md` (now `pinterest-pins.md`), `outreach/podcasts-and-media.md` → `marketing/community/` · stale files (growth-plan, seo-audit, weekly-system, guest-posts, chengdu-expat-followup, replies-2026-11-08, favicon options, reply-queue) → `archive/`.
 
 # Recent notes (newest first)
+
+## 🗓️ 2026-12-30/31: midweek run
+- Published 12-31: `/blog/panda-volunteer-chengdu`, `/blog/chengdu-museums`; corrected the 2027 holiday dates on the best-time panda page. No snippet tweaks (no eligible candidate). Indexing requested and IndexNow sent for all three. getting-around-chengdu's "Discovered – not indexed" problem has cleared.
+- For the Saturday report: /guides title wording needs the owner's approval (code change); other proposals (Dujiangyan closure line, Wolong row in the 240-hour article) are in `marketing/runs/2026-12-30/content-batch.md`. Unattended seeding: use `caffeinate -is`.
 
 ## 🗓️ 2026-12-26: fifth weekly run (first one without approvals)
 - Scorecard (18–24 Dec): 787 impressions, 13 clicks; 28-day queries: 64 in the top 10, 26 in the top 3, 23 at 11–20; 70 indexed; 48 public guides (+6); 10 guide views, 9 source clicks.
